@@ -20,6 +20,7 @@ export const EvidencePanel: React.FC<EvidencePanelProps> = ({
   const [reports, setReports] = useState<DamageReport[]>([])
   const [kind, setKind] = useState<'move_in' | 'move_out'>('move_in')
   const [file, setFile] = useState<File | null>(null)
+  const [verifyMap, setVerifyMap] = useState<Record<string, boolean>>({})
   const [busy, setBusy] = useState(false)
 
   const loadAll = async () => {
@@ -81,15 +82,52 @@ export const EvidencePanel: React.FC<EvidencePanelProps> = ({
     }
   }
 
+  const handleVerifyIntegrity = async () => {
+    setBusy(true)
+    try {
+      const res = await apiFetch<{
+        verified: boolean
+        items: Array<{ id: string; intact: boolean }>
+      }>(`/agreements/${agreement._id}/evidence/verify`)
+      const map: Record<string, boolean> = {}
+      for (const item of res.items) {
+        map[item.id] = item.intact
+      }
+      setVerifyMap(map)
+      onNotify(
+        res.verified
+          ? 'All stored evidence matches its SHA-256 hash'
+          : 'Warning: one or more stored images failed SHA-256 integrity verification',
+        res.verified ? 'success' : 'error'
+      )
+    } catch (err) {
+      onNotify(err instanceof Error ? err.message : 'Integrity check failed', 'error')
+    } finally {
+      setBusy(false)
+    }
+  }
+
   return (
     <div className="card bg-base-100 shadow-sm border border-base-300 p-4 space-y-4">
       <div className="flex flex-wrap justify-between items-center gap-2">
         <h3 className="font-bold text-base">Evidence & Advisory AI Report</h3>
-        {digest && (
-          <div className="text-xs font-mono bg-base-200 px-2 py-1 rounded">
-            Digest: {digest.slice(0, 16)}...
-          </div>
-        )}
+        <div className="flex items-center gap-2">
+          {digest && (
+            <div className="text-xs font-mono bg-base-200 px-2 py-1 rounded">
+              Digest: {digest.slice(0, 16)}...
+            </div>
+          )}
+          {items.length > 0 && (
+            <button
+              type="button"
+              disabled={busy}
+              className="btn btn-xs btn-outline"
+              onClick={handleVerifyIntegrity}
+            >
+              Verify SHA-256
+            </button>
+          )}
+        </div>
       </div>
 
       {user.role !== 'arbiter' && agreement.status === 'active' && (
@@ -125,9 +163,17 @@ export const EvidencePanel: React.FC<EvidencePanelProps> = ({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         {items.map((ev) => (
           <div key={ev._id} className="border border-base-300 rounded p-2 text-xs space-y-1">
-            <div className="flex justify-between">
+            <div className="flex justify-between items-center">
               <span className="badge badge-xs uppercase">{ev.kind}</span>
-              <span className="opacity-60">{ev.mimeType}</span>
+              <div className="flex items-center gap-1">
+                {verifyMap[ev._id] === true && (
+                  <span className="badge badge-xs badge-success">Intact</span>
+                )}
+                {verifyMap[ev._id] === false && (
+                  <span className="badge badge-xs badge-error">Tampered</span>
+                )}
+                <span className="opacity-60">{ev.mimeType}</span>
+              </div>
             </div>
             <img
               src={ev.url}

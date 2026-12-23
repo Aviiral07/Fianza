@@ -136,6 +136,44 @@ const getEvidenceDigest = asyncHandler(async (req, res) => {
   return res.json({ digest, count: evidence.length });
 });
 
+const verifyEvidence = asyncHandler(async (req, res) => {
+  const agreement = await Agreement.findById(req.params.id).lean();
+  if (!agreement || !isPartyOrArbiter(agreement, req.user)) {
+    throw new AppError(404, 'Agreement not found');
+  }
+
+  const evidence = await Evidence.find({ agreement: agreement._id })
+    .sort({ createdAt: 1, _id: 1 })
+    .lean();
+
+  const items = [];
+  for (const ev of evidence) {
+    let actualSha256 = null;
+    let intact = false;
+    try {
+      const resp = await fetch(ev.url);
+      if (resp.ok) {
+        const buf = Buffer.from(await resp.arrayBuffer());
+        actualSha256 = crypto.createHash('sha256').update(buf).digest('hex');
+        intact = actualSha256 === ev.sha256;
+      }
+    } catch {
+      intact = false;
+    }
+    items.push({
+      id: ev._id,
+      kind: ev.kind,
+      expectedSha256: ev.sha256,
+      actualSha256,
+      intact,
+    });
+  }
+
+  const verified = items.every((item) => item.intact);
+  const digest = computeEvidenceDigest(evidence);
+  return res.json({ verified, digest, items });
+});
+
 const createDamageReport = asyncHandler(async (req, res) => {
   const agreement = await Agreement.findById(req.params.id).lean();
   if (!agreement || !isParty(agreement, req.user._id)) {
@@ -185,6 +223,7 @@ module.exports = {
   uploadEvidence,
   listEvidence,
   getEvidenceDigest,
+  verifyEvidence,
   createDamageReport,
   getDamageReports,
 };

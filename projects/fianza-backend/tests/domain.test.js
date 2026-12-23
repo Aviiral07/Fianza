@@ -5,6 +5,7 @@ const crypto = require('node:crypto');
 const { sniffImageMagicBytes } = require('../src/utils/imageSniffer');
 const { computeEvidenceDigest } = require('../src/utils/evidenceDigest');
 const { validateAssessmentPayload } = require('../src/services/aiAssessment');
+const { parseCoinGeckoAlgoInr } = require('../src/routes/rateRoutes');
 
 test('sniffImageMagicBytes accepts JPEG/PNG/GIF/WebP and rejects SVG/text', () => {
   const jpeg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0, 0, 0, 0, 0, 0, 0, 0]);
@@ -78,4 +79,10 @@ test('validateAssessmentPayload enforces schema and bounds', () => {
     }),
     false
   );
+});
+
+test('parseCoinGeckoAlgoInr validates live rate payload', () => {
+  assert.equal(parseCoinGeckoAlgoInr({ algorand: { inr: 14.75 } }), 14.75);
+  assert.equal(parseCoinGeckoAlgoInr({ algorand: { inr: -1 } }), null);
+  assert.equal(parseCoinGeckoAlgoInr({}), null);
 });

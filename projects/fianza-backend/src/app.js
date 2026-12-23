@@ -11,6 +11,7 @@ const authRoutes = require('./routes/authRoutes');
 const walletRoutes = require('./routes/walletRoutes');
 const agreementRoutes = require('./routes/agreementRoutes');
 const uploadRoutes = require('./routes/uploadRoutes');
+const rateRoutes = require('./routes/rateRoutes');
 
 function createApp() {
   const config = getConfig();
@@ -54,6 +55,7 @@ function createApp() {
   app.use('/api/wallet', walletRoutes);
   app.use('/api/agreements', agreementRoutes);
   app.use('/api/uploads', uploadRoutes);
+  app.use('/api/rates', rateRoutes);
 
   app.use((req, res) => {
     res.status(404).json({ message: 'Not found' });

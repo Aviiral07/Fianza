@@ -17,6 +17,7 @@ const {
   uploadEvidence,
   listEvidence,
   getEvidenceDigest,
+  verifyEvidence,
   createDamageReport,
   getDamageReports,
 } = require('../controllers/evidenceController');
@@ -54,6 +55,7 @@ router.post('/:id/escrow', requireRole('landlord'), linkEscrow);
 router.post('/:id/evidence', uploadLimiter, imageUpload.single('image'), uploadEvidence);
 router.get('/:id/evidence', listEvidence);
 router.get('/:id/evidence/digest', getEvidenceDigest);
+router.get('/:id/evidence/verify', verifyEvidence);
 
 router.post('/:id/damage-report', aiLimiter, createDamageReport);
 router.get('/:id/damage-report', getDamageReports);

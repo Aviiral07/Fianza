@@ -1,8 +1,9 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { AlgorandClient, microAlgo } from '@algorandfoundation/algokit-utils'
 import { useWallet } from '@txnlab/use-wallet-react'
 import { FianzaEscrowClient, StateSummary } from '../../contracts/FianzaEscrow'
 import { Agreement, FianzaUser } from '../../types/fianza'
+import { apiFetch } from '../../utils/api'
 import {
   formatMicroAlgoToAlgo,
   formatMicroAlgoToInr,
@@ -50,7 +51,24 @@ export const SettlementPanel: React.FC<SettlementPanelProps> = ({
   const [deductionAlgo, setDeductionAlgo] = useState('0')
   const [arbiterTenantAlgo, setArbiterTenantAlgo] = useState('0')
   const [inrRate, setInrRate] = useState('15')
+  const [rateSource, setRateSource] = useState<'live' | 'manual'>('manual')
   const [busy, setBusy] = useState(false)
+
+  const fetchLiveRate = async () => {
+    try {
+      const data = await apiFetch<{ inrPerAlgo: number }>('/rates/algo-inr')
+      if (data.inrPerAlgo > 0) {
+        setInrRate(String(data.inrPerAlgo))
+        setRateSource('live')
+      }
+    } catch {
+      // Keep manual fallback if offline or rate-limited
+    }
+  }
+
+  useEffect(() => {
+    fetchLiveRate()
+  }, [])
 
   if (!appId || !summary) return null
 
@@ -94,15 +112,23 @@ export const SettlementPanel: React.FC<SettlementPanelProps> = ({
       <div className="flex flex-wrap justify-between items-center gap-2">
         <h3 className="font-bold text-base">Settlement & Dispute Resolution</h3>
         <label className="flex items-center gap-2 text-xs">
-          <span>INR / ALGO (estimate only):</span>
+          <span>
+            INR / ALGO ({rateSource === 'live' ? 'Live CoinGecko' : 'Manual'}, estimate only):
+          </span>
           <input
             type="number"
             min="0"
-            step="0.1"
+            step="0.01"
             className="input input-bordered input-xs w-20"
             value={inrRate}
-            onChange={(e) => setInrRate(e.target.value)}
+            onChange={(e) => {
+              setInrRate(e.target.value)
+              setRateSource('manual')
+            }}
           />
+          <button type="button" className="btn btn-xs btn-ghost" onClick={fetchLiveRate}>
+            Refresh
+          </button>
         </label>
       </div>
 
