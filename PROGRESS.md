@@ -1,6 +1,6 @@
 # Fianza Progress
 
-- Phase: 5 (CI, Docs, Hygiene)
-- Done: Phase 1 (contract + 20 pytest), Phase 2 (backend core + 5 tests), Phase 3 (backend domain + 8 tests), Phase 4 (frontend modular rebuild, TS client, 6 vitest)
-- Next: CI workflows (SHA-pinned, least-privilege), .algokit.toml, LICENSE, SECURITY.md, README rewrite, move audit docx to docs/, final gate
+- Phase: Complete (1-5)
+- Done: All 5 phases implemented, tested, and committed; all 3 CI gates verified locally
+- Next: Owner deploys new contract to TestNet and sets VITE_APP_ID / VITE_API_URL
 - Blockers: None

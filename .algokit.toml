@@ -7,3 +7,4 @@ projects_root_path = 'projects'
 
 [project.run]
 build = ['fianza-contracts', 'fianza-frontend']
+test = ['fianza-contracts', 'fianza-frontend', 'fianza-backend']

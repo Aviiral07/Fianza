@@ -1,0 +1,9 @@
+[algokit]
+min_version = "v2.0.0"
+
+[project]
+type = "backend"
+name = "fianza-backend"
+
+[project.run]
+test = { commands = ["npm test"], description = "Run backend unit tests" }
