@@ -9,6 +9,7 @@ const { createOriginGuard } = require('./middleware/originGuard');
 const errorHandler = require('./middleware/errorHandler');
 const authRoutes = require('./routes/authRoutes');
 const walletRoutes = require('./routes/walletRoutes');
+const agreementRoutes = require('./routes/agreementRoutes');
 const uploadRoutes = require('./routes/uploadRoutes');
 
 function createApp() {
@@ -51,6 +52,7 @@ function createApp() {
 
   app.use('/api/auth', authRoutes);
   app.use('/api/wallet', walletRoutes);
+  app.use('/api/agreements', agreementRoutes);
   app.use('/api/uploads', uploadRoutes);
 
   app.use((req, res) => {
