@@ -5,6 +5,10 @@ min_version = "v2.0.0"
 type = "contract"
 name = "fianza-contracts"
 
+[project.run]
+build = { commands = ["python -m smart_contracts build"], description = "Build Fianza smart contracts" }
+test = { commands = ["pytest -q"], description = "Run smart contract unit tests" }
+
 [project.deploy]
 command = "poetry run python -m smart_contracts deploy"
 environment_secrets = []

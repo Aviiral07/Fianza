@@ -3,7 +3,7 @@
   "sources": [
     "../../fianza_escrow/contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAIA;;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;AAAA;;;;;;;;;AAiBK;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAGoB;AAAA;AAAA;AAAA;AAAA;;AAAA;AACzB;;;AACmB;AAAA;AAAP;AACJ;AAAA;;AAAA;AACG;;AAAA;;;AACC;AAAoB;AAApB;AACA;AAA4B;AAA5B;AACA;AAAyB;;AAAzB;AAVP;;;;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAgBoB;AAAA;AAAA;AACzB;;;AACmB;AAAA;AAAP;AACJ;;AAAoB;;AAApB;AACM;;;AACN;AAAA;AACA;AAAA;AAAA;AACA;AAAoB;AAApB;AAVH;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAaA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAGU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;;AAAA;AAAA;AAAd;AAAP;AACA;AAAA;AAAA;AALH;;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAWU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACS;AAAA;AAAA;AAAA;AACA;AAAA;;AAAA;AAAA;AACT;;;;;AAAA;;;AAGQ;;;;;AAHR;AAKA;AAAoB;AAApB;AACA;AAA4B;AAA5B;AAbH;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAmBU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACA;AAAoB;AAApB;AALH;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAWoB;AAAA;AAAA;AACd;;;AACQ;;AALd;;AAAA;AAAA;AAAA;AAAA;AAAA;AAMM;AAAU;AAAV;AAAX;;;AACmB;;;;;;;;;;AAPd;;;AAQM;AAAU;AAAV;AAAX;;;AACmB;;;;;;;;;;;;AATd;;;AAUU;;AAVV;;;AAeoB;AAAA;AAAA;AACd;;;AACQ;AALd;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;;;AAWiB;AAAA;AAAA;AACX;;;AACQ;;AALd;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AA2DA;;AAAA;AAAA;AAAA;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;AAAA;;;;;;AAAA;;;AAAA;;;;AAAA;AAiBK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAQc;;AACJ;;AAAU;;AAAV;AAAP;AACO;;AAAW;;AAAX;AAAP;AACO;;AAAA;;AAAA;AAAP;AACO;;AAAA;;AAAA;AAAP;AACO;;AAAA;;AAAA;AAAP;AACA;;AAAA;AACO;;AAAY;;AAAZ;AAAP;AAEA;AAAA;AAAA;AACA;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;AAA2B;AAA3B;AACA;;AAAA;AAAA;AACA;;AAAuB;AAAvB;AACA;;AAAsB;AAAtB;AACA;AAAoB;AAApB;AAzBH;AAAA;AA2BA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAA;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAA;;AAAA;AAAP;AAEI;;AAAA;;AAAsB;AAAtB;AAAmC;;AAAnC;AADJ;AAGO;;AAAA;;AAAA;AAAP;AAEI;AAAA;;AAAoB;;AAApB;AADJ;AAGO;AAAA;;AAAkB;AAAA;;AAAA;AAAA;AAAlB;AAAA;AAAP;AACO;;AAAA;;AAA8B;;AAA9B;AAAP;AACO;;AAAA;;AAAoB;;AAApB;AAAP;AAEM;;AAEF;AAAA;;AAAA;AAAe;AAAA;;AAAA;AAAA;;AAAA;AAAf;AADJ;AAIA;AAAA;AAAA;AACA;AAAoB;AAApB;AArBH;AAAA;AAuBA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AAEI;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAA;;;AAAmC;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAnC;;;;AADJ;AAGwB;AAAA;;AAAA;AAAA;;AACjB;AAAP;AAEA;;AAAA;;AAAA;AACwC;;AAA9B;AAAA;AAAV;;;;;;AAAA;AAAA;AAAA;AAVH;AAAA;;;;;AAcU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AAES;AAAA;AAAA;AAAA;AACT;AAA2B;AAA3B;AACA;AAAoB;;AAApB;AACU;AAAA;AAAA;AAAA;AAAV;AAAA;;;AARH;AAAA;AAUA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACO;;AAA2B;AAAA;;AAAA;AAAA;AAA3B;AAAP;AACoB;AAAA;AAAA;AAAA;AAAb;;AAAA;AAAP;AAEW;;AAA0B;;;;AAA1B;AACX;;AAAA;;AAAA;AACA;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;AAAoB;AAApB;AACqD;AAA3C;;AAAA;AAAA;AAAA;AAAA;AAAV;;;;;;AAAA;AAAA;AAAA;AAZH;AAAA;AAgBU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AAES;AAAA;AAAA;AAAA;AACG;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;;AAAA;AACH;AAAA;;AAAA;AAAA;AAET;AAA2B;AAA3B;AACR;;;AACY;AAAoB;;AAApB;AAIM;AAAA;AAAA;AAAA;AAAV;;AAAA;;;AACU;AAAA;AAAA;AAAA;AAAV;AAAA;;;AAhBH;AAAA;AAaO;AAAoB;;AAApB;;;;AAKP;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACO;;AAA2B;AAAA;;AAAA;AAAA;AAA3B;AAAP;AAEW;;AAA0B;;AAA1B;AACX;;;;;;;;;;;;;;;;;;;;;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;AAAoB;;AAApB;AAC6B;AAAnB;AAAA;AAAV;;;;;;AAAA;AAAA;AAAA;AAVH;AAAA;AAcU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACO;;AAA0B;AAAA;;AAAA;AAAA;AAA1B;AAAP;AAES;AAAA;AAAA;AAAA;AACG;AAAA;;AAAA;AAAA;AACH;AAAA;;AAAA;AAET;AAA2B;AAA3B;AACA;AAAoB;;AAApB;AAEU;AAAA;AAAA;AAAA;AAAV;;AAAA;;;AACU;AAAA;AAAA;AAAA;AAAV;AAAA;;;AAdH;AAAA;AAkBU;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AAEI;;AAA2B;AAAA;;AAAA;AAAA;AAAuB;;AAAvB;AAA3B;AADJ;AAIS;AAAA;AAAA;AAAA;AACT;AAA2B;AAA3B;AACA;AAAoB;;AAApB;AACU;AAAA;AAAA;AAAA;AAAV;AAAA;;;AAXH;AAAA;AAaA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAqB;;AAArB;AAAP;AACO;;AAAc;AAAA;;AAAA;AAAA;AAAd;AAAP;AAES;AAAA;AAAA;AAAA;AACF;AAAA;AAAP;AACkB;;AAAA;AAElB;AAA2B;AAA3B;AACA;AAAoB;;AAApB;AAEU;AAAA;AAAA;AAAA;AAAV;;AAAA;;;AACU;AAAA;AAAA;AAAA;AAAV;AAAA;;;AAbH;AAAA;AAiBU;AAAA;AAAA;AAAA;AAAqB;;AAArB;AAAP;AACO;;AAA0B;AAAA;;AAAA;AAAA;AAA1B;AAAP;AAES;AAAA;AAAA;AAAA;AACO;AAAU;AAAV;AACE;AAAA;;AAAA;AAElB;AAA2B;AAA3B;AACA;AAAoB;;AAApB;AAEU;AAAA;AAAA;AAAA;AAAV;;AAAA;;;AACU;AAAA;AAAA;AAAA;AAAV;AAAA;;;AAbH;AAAA;AAiBU;AAAA;AAAA;AAAA;AAFV;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAO0B;AAAA;AAAA;AAAA;AAAZ;AACe;AAAA;AAAA;AAAA;AACF;AAAA;AAAA;AAAA;AACC;AAAA;;AAAA;AAAA;AACM;AAAA;;AAAA;AAAA;AAAZ;AACW;AAAA;AAAA;AAAA;AAAZ;AACQ;AAAA;;AAAA;AAAA;AAAZ;AACY;AAAA;;AAAA;AAAA;AAAZ;AACW;AAAA;;AAAA;AAAA;AAAZ;AATN;;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAFV;;AAAA;AAAA;AAAA;AAAA;AAAA;AAcD;;;AACJ;;AAAA;;;AACY;;;;;;;;;AAAA;;;AAAmD;;;AAAnD;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -11,1378 +11,2454 @@
       "params": {},
       "block": "main",
       "stack_in": [],
-      "op": "intcblock 0 1 2"
+      "op": "intcblock 0 1 32 2 2592000"
     },
-    "6": {
-      "op": "bytecblock \"status\" \"deposit_amount\" \"landlord\" \"move_in_cid\" \"tenant\" 0x151f7c75 0x0000 0x0008554e46554e444544"
+    "11": {
+      "op": "bytecblock \"status\" \"funded_amount\" \"tenant\" \"landlord\" \"deadline\" \"deduction\" \"lease_end\" \"arbiter\" \"deposit_amount\" \"move_in_hash\" 0x151f7c75"
     },
-    "77": {
-      "op": "txn NumAppArgs",
-      "defined_out": [
-        "tmp%0#1"
-      ],
-      "stack_out": [
-        "tmp%0#1"
-      ]
-    },
-    "79": {
-      "op": "bz main___algopy_default_create@17",
-      "stack_out": []
-    },
-    "82": {
+    "120": {
       "op": "txn OnCompletion",
       "defined_out": [
-        "tmp%2#0"
+        "tmp%0#1"
       ],
       "stack_out": [
-        "tmp%2#0"
+        "tmp%0#1"
       ]
     },
-    "84": {
+    "122": {
       "op": "!",
       "defined_out": [
-        "tmp%3#0"
+        "tmp%1#1"
       ],
       "stack_out": [
-        "tmp%3#0"
+        "tmp%1#1"
       ]
     },
-    "85": {
+    "123": {
       "op": "assert",
       "stack_out": []
     },
-    "86": {
+    "124": {
       "op": "txn ApplicationID",
       "defined_out": [
-        "tmp%4#0"
+        "tmp%2#0"
       ],
       "stack_out": [
-        "tmp%4#0"
+        "tmp%2#0"
       ]
     },
-    "88": {
-      "op": "assert",
+    "126": {
+      "op": "bz main_create_NoOp@18",
       "stack_out": []
     },
-    "89": {
-      "op": "pushbytess 0x2efd7413 0xa6a26fb1 0xe2ba40d1 0xba23d718 0x7c3fd89d 0x874bdfc0 0x65c38d5c 0x303dbc64 // method \"set_landlord(address)string\", method \"fund_deposit()string\", method \"store_cid(string)string\", method \"release_deposit()string\", method \"raise_dispute()string\", method \"get_status()string\", method \"get_deposit_amount()uint64\", method \"get_cid()string\"",
+    "129": {
+      "op": "pushbytess 0x8cf7e403 0xe3039691 0xb38b4eb2 0x2bb13302 0xdbfc86f9 0xb0600494 0x67bf007c 0x9bc3b860 0x1a426d90 0x70f84a75 0x29a2dd5a 0xbd65b495 // method \"fund_deposit(pay)void\", method \"store_move_in_hash(byte[32])void\", method \"release_full()void\", method \"propose_settlement(uint64,byte[32])void\", method \"accept_settlement()void\", method \"dispute_settlement(byte[32])void\", method \"claim_unanswered()void\", method \"claim_after_grace()void\", method \"arbiter_resolve(uint64)void\", method \"resolve_stalled_dispute()void\", method \"get_status()uint64\", method \"get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64)\"",
       "defined_out": [
-        "Method(fund_deposit()string)",
-        "Method(get_cid()string)",
-        "Method(get_deposit_amount()uint64)",
-        "Method(get_status()string)",
-        "Method(raise_dispute()string)",
-        "Method(release_deposit()string)",
-        "Method(set_landlord(address)string)",
-        "Method(store_cid(string)string)"
+        "Method(accept_settlement()void)",
+        "Method(arbiter_resolve(uint64)void)",
+        "Method(claim_after_grace()void)",
+        "Method(claim_unanswered()void)",
+        "Method(dispute_settlement(byte[32])void)",
+        "Method(fund_deposit(pay)void)",
+        "Method(get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64))",
+        "Method(get_status()uint64)",
+        "Method(propose_settlement(uint64,byte[32])void)",
+        "Method(release_full()void)",
+        "Method(resolve_stalled_dispute()void)",
+        "Method(store_move_in_hash(byte[32])void)"
       ],
       "stack_out": [
-        "Method(set_landlord(address)string)",
-        "Method(fund_deposit()string)",
-        "Method(store_cid(string)string)",
-        "Method(release_deposit()string)",
-        "Method(raise_dispute()string)",
-        "Method(get_status()string)",
-        "Method(get_deposit_amount()uint64)",
-        "Method(get_cid()string)"
+        "Method(fund_deposit(pay)void)",
+        "Method(store_move_in_hash(byte[32])void)",
+        "Method(release_full()void)",
+        "Method(propose_settlement(uint64,byte[32])void)",
+        "Method(accept_settlement()void)",
+        "Method(dispute_settlement(byte[32])void)",
+        "Method(claim_unanswered()void)",
+        "Method(claim_after_grace()void)",
+        "Method(arbiter_resolve(uint64)void)",
+        "Method(resolve_stalled_dispute()void)",
+        "Method(get_status()uint64)",
+        "Method(get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64))"
       ]
     },
-    "131": {
+    "191": {
       "op": "txna ApplicationArgs 0",
       "defined_out": [
-        "Method(fund_deposit()string)",
-        "Method(get_cid()string)",
-        "Method(get_deposit_amount()uint64)",
-        "Method(get_status()string)",
-        "Method(raise_dispute()string)",
-        "Method(release_deposit()string)",
-        "Method(set_landlord(address)string)",
-        "Method(store_cid(string)string)",
-        "tmp%6#0"
+        "Method(accept_settlement()void)",
+        "Method(arbiter_resolve(uint64)void)",
+        "Method(claim_after_grace()void)",
+        "Method(claim_unanswered()void)",
+        "Method(dispute_settlement(byte[32])void)",
+        "Method(fund_deposit(pay)void)",
+        "Method(get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64))",
+        "Method(get_status()uint64)",
+        "Method(propose_settlement(uint64,byte[32])void)",
+        "Method(release_full()void)",
+        "Method(resolve_stalled_dispute()void)",
+        "Method(store_move_in_hash(byte[32])void)",
+        "tmp%4#0"
       ],
       "stack_out": [
-        "Method(set_landlord(address)string)",
-        "Method(fund_deposit()string)",
-        "Method(store_cid(string)string)",
-        "Method(release_deposit()string)",
-        "Method(raise_dispute()string)",
-        "Method(get_status()string)",
-        "Method(get_deposit_amount()uint64)",
-        "Method(get_cid()string)",
-        "tmp%6#0"
+        "Method(fund_deposit(pay)void)",
+        "Method(store_move_in_hash(byte[32])void)",
+        "Method(release_full()void)",
+        "Method(propose_settlement(uint64,byte[32])void)",
+        "Method(accept_settlement()void)",
+        "Method(dispute_settlement(byte[32])void)",
+        "Method(claim_unanswered()void)",
+        "Method(claim_after_grace()void)",
+        "Method(arbiter_resolve(uint64)void)",
+        "Method(resolve_stalled_dispute()void)",
+        "Method(get_status()uint64)",
+        "Method(get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64))",
+        "tmp%4#0"
       ]
     },
-    "134": {
-      "op": "match set_landlord fund_deposit store_cid release_deposit raise_dispute get_status get_deposit_amount get_cid",
+    "194": {
+      "op": "match fund_deposit store_move_in_hash release_full propose_settlement accept_settlement dispute_settlement claim_unanswered claim_after_grace arbiter_resolve resolve_stalled_dispute get_status get_state_summary",
       "stack_out": []
     },
-    "152": {
+    "220": {
       "op": "err"
     },
-    "153": {
-      "block": "main___algopy_default_create@17",
+    "221": {
+      "block": "main_create_NoOp@18",
       "stack_in": [],
-      "op": "txn OnCompletion",
+      "op": "pushbytes 0xaf090014 // method \"create_agreement(address,address,uint64,uint64)void\"",
       "defined_out": [
-        "tmp%7#0"
+        "Method(create_agreement(address,address,uint64,uint64)void)"
       ],
       "stack_out": [
-        "tmp%7#0"
+        "Method(create_agreement(address,address,uint64,uint64)void)"
       ]
     },
-    "155": {
-      "op": "!",
+    "227": {
+      "op": "txna ApplicationArgs 0",
       "defined_out": [
-        "tmp%8#0"
+        "Method(create_agreement(address,address,uint64,uint64)void)",
+        "tmp%5#0"
       ],
       "stack_out": [
-        "tmp%8#0"
+        "Method(create_agreement(address,address,uint64,uint64)void)",
+        "tmp%5#0"
       ]
     },
-    "156": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%8#0",
-        "tmp%9#0"
-      ],
-      "stack_out": [
-        "tmp%8#0",
-        "tmp%9#0"
-      ]
-    },
-    "158": {
-      "op": "!",
-      "defined_out": [
-        "tmp%10#0",
-        "tmp%8#0"
-      ],
-      "stack_out": [
-        "tmp%8#0",
-        "tmp%10#0"
-      ]
-    },
-    "159": {
-      "op": "&&",
-      "defined_out": [
-        "tmp%11#0"
-      ],
-      "stack_out": [
-        "tmp%11#0"
-      ]
-    },
-    "160": {
-      "op": "return",
-      "defined_out": [],
+    "230": {
+      "op": "match create_agreement",
       "stack_out": []
     },
-    "161": {
-      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.set_landlord[routing]",
-      "params": {},
-      "block": "set_landlord",
-      "stack_in": [],
-      "op": "txna ApplicationArgs 1"
+    "234": {
+      "op": "err"
     },
-    "164": {
+    "235": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.create_agreement[routing]",
+      "params": {},
+      "block": "create_agreement",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0"
+      ]
+    },
+    "238": {
       "op": "dup",
       "defined_out": [
-        "landlord#0"
+        "tenant#0",
+        "tenant#0 (copy)"
       ],
       "stack_out": [
-        "landlord#0",
-        "landlord#0"
+        "tenant#0",
+        "tenant#0 (copy)"
       ]
     },
-    "165": {
+    "239": {
       "op": "len",
       "defined_out": [
-        "landlord#0",
-        "len%0#0"
+        "len%0#0",
+        "tenant#0"
       ],
       "stack_out": [
-        "landlord#0",
+        "tenant#0",
         "len%0#0"
       ]
     },
-    "166": {
-      "op": "pushint 32",
+    "240": {
+      "op": "intc_2 // 32",
       "defined_out": [
         "32",
-        "landlord#0",
-        "len%0#0"
+        "len%0#0",
+        "tenant#0"
       ],
       "stack_out": [
-        "landlord#0",
+        "tenant#0",
         "len%0#0",
         "32"
       ]
     },
-    "168": {
+    "241": {
       "op": "==",
       "defined_out": [
         "eq%0#0",
-        "landlord#0"
+        "tenant#0"
       ],
       "stack_out": [
-        "landlord#0",
+        "tenant#0",
         "eq%0#0"
       ]
     },
-    "169": {
+    "242": {
       "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
       "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
       "stack_out": [
+        "tenant#0"
+      ]
+    },
+    "243": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "arbiter#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0"
+      ]
+    },
+    "246": {
+      "op": "dup",
+      "defined_out": [
+        "arbiter#0",
+        "arbiter#0 (copy)",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "arbiter#0 (copy)"
+      ]
+    },
+    "247": {
+      "op": "len",
+      "defined_out": [
+        "arbiter#0",
+        "len%1#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "len%1#0"
+      ]
+    },
+    "248": {
+      "op": "intc_2 // 32",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "len%1#0",
+        "32"
+      ]
+    },
+    "249": {
+      "op": "==",
+      "defined_out": [
+        "arbiter#0",
+        "eq%1#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "eq%1#0"
+      ]
+    },
+    "250": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0"
+      ]
+    },
+    "251": {
+      "op": "txna ApplicationArgs 3",
+      "defined_out": [
+        "arbiter#0",
+        "tenant#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "tmp%4#0"
+      ]
+    },
+    "254": {
+      "op": "dup",
+      "defined_out": [
+        "arbiter#0",
+        "tenant#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)"
+      ]
+    },
+    "255": {
+      "op": "len",
+      "defined_out": [
+        "arbiter#0",
+        "len%2#0",
+        "tenant#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "tmp%4#0",
+        "len%2#0"
+      ]
+    },
+    "256": {
+      "op": "pushint 8",
+      "defined_out": [
+        "8",
+        "arbiter#0",
+        "len%2#0",
+        "tenant#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "tmp%4#0",
+        "len%2#0",
+        "8"
+      ]
+    },
+    "258": {
+      "op": "==",
+      "defined_out": [
+        "arbiter#0",
+        "eq%2#0",
+        "tenant#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "tmp%4#0",
+        "eq%2#0"
+      ]
+    },
+    "259": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "tmp%4#0"
+      ]
+    },
+    "260": {
+      "op": "btoi",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0"
+      ]
+    },
+    "261": {
+      "op": "txna ApplicationArgs 4",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "tenant#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "tmp%6#0"
+      ]
+    },
+    "264": {
+      "op": "dup",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "tenant#0",
+        "tmp%6#0",
+        "tmp%6#0 (copy)"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "tmp%6#0",
+        "tmp%6#0 (copy)"
+      ]
+    },
+    "265": {
+      "op": "len",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "len%3#0",
+        "tenant#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "tmp%6#0",
+        "len%3#0"
+      ]
+    },
+    "266": {
+      "op": "pushint 8",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "tmp%6#0",
+        "len%3#0",
+        "8"
+      ]
+    },
+    "268": {
+      "op": "==",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "eq%3#0",
+        "tenant#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "tmp%6#0",
+        "eq%3#0"
+      ]
+    },
+    "269": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "tmp%6#0"
+      ]
+    },
+    "270": {
+      "op": "btoi",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0"
+      ]
+    },
+    "271": {
+      "op": "txn Sender",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0"
       ]
     },
-    "170": {
-      "op": "intc_0 // 0",
+    "273": {
+      "op": "dig 4",
       "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0",
-        "0"
+        "tenant#0 (copy)"
       ]
     },
-    "171": {
-      "op": "bytec_0 // \"status\"",
+    "275": {
+      "op": "global ZeroAddress",
       "defined_out": [
-        "\"status\"",
-        "0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tenant#0 (copy)",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "tenant#0 (copy)",
+        "tmp%1#1"
+      ]
+    },
+    "277": {
+      "op": "!=",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "tmp%2#1"
+      ]
+    },
+    "278": {
+      "error": "Tenant cannot be zero address",
+      "op": "assert // Tenant cannot be zero address",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0"
-      ],
-      "stack_out": [
-        "landlord#0",
-        "0",
-        "\"status\""
       ]
     },
-    "172": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "exists#0",
-        "landlord#0",
-        "status#0"
-      ],
-      "stack_out": [
-        "landlord#0",
-        "status#0",
-        "exists#0"
-      ]
-    },
-    "173": {
-      "op": "dup",
-      "stack_out": [
-        "landlord#0",
-        "status#0",
-        "exists#0",
-        "exists#0 (copy)"
-      ]
-    },
-    "174": {
-      "op": "uncover 2",
-      "defined_out": [
-        "exists#0",
-        "landlord#0",
-        "status#0"
-      ],
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "exists#0",
-        "status#0"
-      ]
-    },
-    "176": {
-      "op": "swap",
-      "defined_out": [
-        "exists#0",
-        "landlord#0",
-        "status#0"
-      ],
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "exists#0"
-      ]
-    },
-    "177": {
-      "op": "bz set_landlord_after_if_else@3",
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ]
-    },
-    "180": {
-      "op": "dup",
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "status#0"
-      ]
-    },
-    "181": {
-      "op": "!",
-      "defined_out": [
-        "exists#0",
-        "landlord#0",
-        "status#0",
-        "tmp%0#1"
-      ],
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "tmp%0#1"
-      ]
-    },
-    "182": {
-      "error": "Already funded",
-      "op": "assert // Already funded",
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ]
-    },
-    "183": {
-      "block": "set_landlord_after_if_else@3",
-      "stack_in": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ],
-      "op": "bytec_2 // \"landlord\"",
-      "defined_out": [
-        "\"landlord\""
-      ],
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "\"landlord\""
-      ]
-    },
-    "184": {
+    "279": {
       "op": "dig 3",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "arbiter#0 (copy)"
+      ]
+    },
+    "281": {
+      "op": "global ZeroAddress",
       "defined_out": [
-        "\"landlord\"",
-        "landlord#0"
+        "arbiter#0",
+        "arbiter#0 (copy)",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%3#1"
       ],
       "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0",
-        "exists#0",
-        "status#0",
-        "\"landlord\"",
+        "arbiter#0 (copy)",
+        "tmp%3#1"
+      ]
+    },
+    "283": {
+      "op": "!=",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%4#1"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "tmp%4#1"
+      ]
+    },
+    "284": {
+      "error": "Arbiter cannot be zero address",
+      "op": "assert // Arbiter cannot be zero address",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0"
       ]
     },
-    "186": {
-      "op": "app_global_put",
+    "285": {
+      "op": "dig 4",
       "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0",
-        "exists#0",
-        "status#0"
+        "tenant#0 (copy)"
       ]
     },
-    "187": {
+    "287": {
       "op": "dig 1",
       "defined_out": [
-        "exists#0",
-        "landlord#0"
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "landlord#0 (copy)",
+        "lease_end#0",
+        "tenant#0",
+        "tenant#0 (copy)"
       ],
       "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0",
-        "exists#0",
-        "status#0",
-        "exists#0"
+        "tenant#0 (copy)",
+        "landlord#0 (copy)"
       ]
     },
-    "189": {
-      "op": "bnz set_landlord_after_if_else@5",
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ]
-    },
-    "192": {
-      "op": "bytec_0 // \"status\"",
+    "289": {
+      "op": "!=",
       "defined_out": [
-        "\"status\"",
-        "exists#0",
-        "landlord#0"
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%5#1"
       ],
       "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0",
-        "exists#0",
-        "status#0",
-        "\"status\""
+        "tmp%5#1"
       ]
     },
-    "193": {
-      "op": "intc_0 // 0",
+    "290": {
+      "error": "Tenant must differ from landlord",
+      "op": "assert // Tenant must differ from landlord",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0"
+      ]
+    },
+    "291": {
+      "op": "dig 3",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "arbiter#0 (copy)"
+      ]
+    },
+    "293": {
+      "op": "dig 1",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "arbiter#0 (copy)",
+        "landlord#0 (copy)"
+      ]
+    },
+    "295": {
+      "op": "!=",
       "defined_out": [
-        "\"status\"",
-        "0",
-        "exists#0",
-        "landlord#0"
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%6#1"
       ],
       "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
         "landlord#0",
-        "exists#0",
-        "status#0",
-        "\"status\"",
-        "0"
+        "tmp%6#1"
       ]
     },
-    "194": {
+    "296": {
+      "error": "Arbiter must differ from landlord",
+      "op": "assert // Arbiter must differ from landlord",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0"
+      ]
+    },
+    "297": {
+      "op": "dig 3",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "arbiter#0 (copy)"
+      ]
+    },
+    "299": {
+      "op": "dig 5",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "arbiter#0 (copy)",
+        "tenant#0 (copy)"
+      ]
+    },
+    "301": {
+      "op": "!=",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%7#1"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "tmp%7#1"
+      ]
+    },
+    "302": {
+      "error": "Arbiter must differ from tenant",
+      "op": "assert // Arbiter must differ from tenant",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0"
+      ]
+    },
+    "303": {
+      "op": "dig 2",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "deposit_amount#0 (copy)",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "deposit_amount#0 (copy)"
+      ]
+    },
+    "305": {
+      "error": "Deposit amount must be positive",
+      "op": "assert // Deposit amount must be positive",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0"
+      ]
+    },
+    "306": {
+      "op": "dig 1",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "lease_end#0 (copy)",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "lease_end#0 (copy)"
+      ]
+    },
+    "308": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "lease_end#0 (copy)",
+        "tenant#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "lease_end#0 (copy)",
+        "tmp%9#0"
+      ]
+    },
+    "310": {
+      "op": ">",
+      "defined_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0",
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "tmp%10#0"
+      ]
+    },
+    "311": {
+      "error": "Lease end must be in the future",
+      "op": "assert // Lease end must be in the future",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0"
+      ]
+    },
+    "312": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "arbiter#0",
+        "deposit_amount#0",
+        "landlord#0",
+        "lease_end#0",
+        "tenant#0"
+      ],
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "landlord#0",
+        "\"landlord\""
+      ]
+    },
+    "313": {
+      "op": "swap",
+      "stack_out": [
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "\"landlord\"",
+        "landlord#0"
+      ]
+    },
+    "314": {
       "op": "app_global_put",
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0"
       ]
     },
-    "195": {
-      "op": "bytec_1 // \"deposit_amount\"",
+    "315": {
+      "op": "bytec_2 // \"tenant\"",
       "defined_out": [
-        "\"deposit_amount\"",
-        "exists#0",
-        "landlord#0"
+        "\"tenant\"",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "tenant#0"
       ],
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
+        "tenant#0",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "\"tenant\""
+      ]
+    },
+    "316": {
+      "op": "uncover 4",
+      "stack_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "\"tenant\"",
+        "tenant#0"
+      ]
+    },
+    "318": {
+      "op": "app_global_put",
+      "stack_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0"
+      ]
+    },
+    "319": {
+      "op": "bytec 7 // \"arbiter\"",
+      "defined_out": [
+        "\"arbiter\"",
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0"
+      ],
+      "stack_out": [
+        "arbiter#0",
+        "deposit_amount#0",
+        "lease_end#0",
+        "\"arbiter\""
+      ]
+    },
+    "321": {
+      "op": "uncover 3",
+      "stack_out": [
+        "deposit_amount#0",
+        "lease_end#0",
+        "\"arbiter\"",
+        "arbiter#0"
+      ]
+    },
+    "323": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deposit_amount#0",
+        "lease_end#0"
+      ]
+    },
+    "324": {
+      "op": "bytec 8 // \"deposit_amount\"",
+      "defined_out": [
+        "\"deposit_amount\"",
+        "deposit_amount#0",
+        "lease_end#0"
+      ],
+      "stack_out": [
+        "deposit_amount#0",
+        "lease_end#0",
         "\"deposit_amount\""
       ]
     },
-    "196": {
-      "op": "intc_0 // 0",
+    "326": {
+      "op": "uncover 2",
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
+        "lease_end#0",
         "\"deposit_amount\"",
+        "deposit_amount#0"
+      ]
+    },
+    "328": {
+      "op": "app_global_put",
+      "stack_out": [
+        "lease_end#0"
+      ]
+    },
+    "329": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "lease_end#0"
+      ],
+      "stack_out": [
+        "lease_end#0",
+        "\"funded_amount\""
+      ]
+    },
+    "330": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0",
+        "lease_end#0"
+      ],
+      "stack_out": [
+        "lease_end#0",
+        "\"funded_amount\"",
         "0"
       ]
     },
-    "197": {
+    "331": {
       "op": "app_global_put",
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
+        "lease_end#0"
       ]
     },
-    "198": {
-      "op": "bytec_3 // \"move_in_cid\"",
+    "332": {
+      "op": "bytec 6 // \"lease_end\"",
       "defined_out": [
-        "\"move_in_cid\"",
-        "exists#0",
-        "landlord#0"
+        "\"lease_end\"",
+        "lease_end#0"
       ],
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "\"move_in_cid\""
+        "lease_end#0",
+        "\"lease_end\""
       ]
     },
-    "199": {
-      "op": "bytec 6 // 0x0000",
-      "defined_out": [
-        "\"move_in_cid\"",
-        "0x0000",
-        "exists#0",
-        "landlord#0"
-      ],
+    "334": {
+      "op": "swap",
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "\"move_in_cid\"",
-        "0x0000"
+        "\"lease_end\"",
+        "lease_end#0"
       ]
     },
-    "201": {
+    "335": {
       "op": "app_global_put",
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ]
+      "stack_out": []
     },
-    "202": {
-      "block": "set_landlord_after_if_else@5",
-      "stack_in": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ],
-      "op": "pushbytes 0x151f7c75000c4c616e646c6f726420736574",
+    "336": {
+      "op": "bytec 5 // \"deduction\"",
       "defined_out": [
-        "0x151f7c75000c4c616e646c6f726420736574"
+        "\"deduction\""
       ],
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
-        "0x151f7c75000c4c616e646c6f726420736574"
+        "\"deduction\""
       ]
     },
-    "222": {
-      "op": "log",
+    "338": {
+      "op": "intc_0 // 0",
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
+        "\"deduction\"",
+        "0"
       ]
     },
-    "223": {
+    "339": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "340": {
+      "op": "bytec 4 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\""
+      ],
+      "stack_out": [
+        "\"deadline\""
+      ]
+    },
+    "342": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"deadline\"",
+        "0"
+      ]
+    },
+    "343": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "344": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\""
+      ],
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "345": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"status\"",
+        "0"
+      ]
+    },
+    "346": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "347": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
       ],
       "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0",
         "1"
       ]
     },
-    "224": {
+    "348": {
       "op": "return",
-      "stack_out": [
-        "landlord#0",
-        "exists#0",
-        "status#0"
-      ]
+      "stack_out": []
     },
-    "225": {
+    "349": {
       "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.fund_deposit[routing]",
       "params": {},
       "block": "fund_deposit",
       "stack_in": [],
-      "op": "intc_0 // 0",
+      "op": "txn GroupIndex",
       "defined_out": [
-        "0"
+        "tmp%0#0"
       ],
       "stack_out": [
-        "0"
+        "tmp%0#0"
       ]
     },
-    "226": {
-      "op": "bytec_0 // \"status\"",
-      "defined_out": [
-        "\"status\"",
-        "0"
-      ],
-      "stack_out": [
-        "0",
-        "\"status\""
-      ]
-    },
-    "227": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "exists#0",
-        "status#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "exists#0"
-      ]
-    },
-    "228": {
-      "op": "bz fund_deposit_after_if_else@3",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "231": {
-      "op": "dup",
-      "stack_out": [
-        "status#0",
-        "status#0"
-      ]
-    },
-    "232": {
-      "op": "!",
-      "defined_out": [
-        "status#0",
-        "tmp%0#1"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%0#1"
-      ]
-    },
-    "233": {
-      "error": "Already funded",
-      "op": "assert // Already funded",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "234": {
-      "block": "fund_deposit_after_if_else@3",
-      "stack_in": [
-        "status#0"
-      ],
-      "op": "bytec 4 // \"tenant\"",
-      "defined_out": [
-        "\"tenant\""
-      ],
-      "stack_out": [
-        "status#0",
-        "\"tenant\""
-      ]
-    },
-    "236": {
-      "op": "txn Sender",
-      "defined_out": [
-        "\"tenant\"",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "status#0",
-        "\"tenant\"",
-        "tmp%1#1"
-      ]
-    },
-    "238": {
-      "op": "app_global_put",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "239": {
-      "op": "gtxn 0 Amount",
-      "defined_out": [
-        "pay#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "pay#0"
-      ]
-    },
-    "242": {
-      "op": "dup",
-      "defined_out": [
-        "pay#0",
-        "pay#0 (copy)"
-      ],
-      "stack_out": [
-        "status#0",
-        "pay#0",
-        "pay#0 (copy)"
-      ]
-    },
-    "243": {
-      "error": "Must send ALGO",
-      "op": "assert // Must send ALGO",
-      "stack_out": [
-        "status#0",
-        "pay#0"
-      ]
-    },
-    "244": {
-      "op": "bytec_1 // \"deposit_amount\"",
-      "defined_out": [
-        "\"deposit_amount\"",
-        "pay#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "pay#0",
-        "\"deposit_amount\""
-      ]
-    },
-    "245": {
-      "op": "swap",
-      "stack_out": [
-        "status#0",
-        "\"deposit_amount\"",
-        "pay#0"
-      ]
-    },
-    "246": {
-      "op": "app_global_put",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "247": {
-      "op": "bytec_0 // \"status\"",
-      "defined_out": [
-        "\"status\""
-      ],
-      "stack_out": [
-        "status#0",
-        "\"status\""
-      ]
-    },
-    "248": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "\"status\"",
-        "1"
-      ],
-      "stack_out": [
-        "status#0",
-        "\"status\"",
-        "1"
-      ]
-    },
-    "249": {
-      "op": "app_global_put",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "250": {
-      "op": "pushbytes 0x151f7c75000646554e444544",
-      "defined_out": [
-        "0x151f7c75000646554e444544"
-      ],
-      "stack_out": [
-        "status#0",
-        "0x151f7c75000646554e444544"
-      ]
-    },
-    "264": {
-      "op": "log",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "265": {
-      "op": "intc_1 // 1",
-      "stack_out": [
-        "status#0",
-        "1"
-      ]
-    },
-    "266": {
-      "op": "return",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "267": {
-      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.store_cid[routing]",
-      "params": {},
-      "block": "store_cid",
-      "stack_in": [],
-      "op": "txna ApplicationArgs 1",
-      "defined_out": [
-        "cid#0"
-      ],
-      "stack_out": [
-        "cid#0"
-      ]
-    },
-    "270": {
-      "op": "dup",
-      "defined_out": [
-        "cid#0",
-        "cid#0 (copy)"
-      ],
-      "stack_out": [
-        "cid#0",
-        "cid#0 (copy)"
-      ]
-    },
-    "271": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "cid#0",
-        "cid#0 (copy)"
-      ],
-      "stack_out": [
-        "cid#0",
-        "cid#0 (copy)",
-        "0"
-      ]
-    },
-    "272": {
-      "error": "invalid array length header",
-      "op": "extract_uint16 // on error: invalid array length header",
-      "defined_out": [
-        "aggregate%array_length%0#0",
-        "cid#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "aggregate%array_length%0#0"
-      ]
-    },
-    "273": {
-      "op": "intc_2 // 2",
-      "defined_out": [
-        "2",
-        "aggregate%array_length%0#0",
-        "cid#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "aggregate%array_length%0#0",
-        "2"
-      ]
-    },
-    "274": {
-      "op": "+",
-      "defined_out": [
-        "add%0#0",
-        "cid#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "add%0#0"
-      ]
-    },
-    "275": {
-      "op": "dig 1",
-      "stack_out": [
-        "cid#0",
-        "add%0#0",
-        "cid#0 (copy)"
-      ]
-    },
-    "277": {
-      "op": "len",
-      "defined_out": [
-        "add%0#0",
-        "cid#0",
-        "len%0#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "add%0#0",
-        "len%0#0"
-      ]
-    },
-    "278": {
-      "op": "==",
-      "defined_out": [
-        "cid#0",
-        "eq%0#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "eq%0#0"
-      ]
-    },
-    "279": {
-      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
-      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
-      "stack_out": [
-        "cid#0"
-      ]
-    },
-    "280": {
-      "op": "intc_0 // 0",
-      "stack_out": [
-        "cid#0",
-        "0"
-      ]
-    },
-    "281": {
-      "op": "bytec_0 // \"status\"",
-      "defined_out": [
-        "\"status\"",
-        "0",
-        "cid#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "0",
-        "\"status\""
-      ]
-    },
-    "282": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "cid#0",
-        "maybe_exists%0#0",
-        "maybe_value%0#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "maybe_value%0#0",
-        "maybe_exists%0#0"
-      ]
-    },
-    "283": {
-      "error": "check self.status exists",
-      "op": "assert // check self.status exists",
-      "stack_out": [
-        "cid#0",
-        "maybe_value%0#0"
-      ]
-    },
-    "284": {
+    "351": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
-        "cid#0",
-        "maybe_value%0#0"
+        "tmp%0#0"
       ],
       "stack_out": [
-        "cid#0",
-        "maybe_value%0#0",
+        "tmp%0#0",
         "1"
       ]
-    },
-    "285": {
-      "op": "==",
-      "defined_out": [
-        "cid#0",
-        "tmp%0#1"
-      ],
-      "stack_out": [
-        "cid#0",
-        "tmp%0#1"
-      ]
-    },
-    "286": {
-      "error": "Escrow must be FUNDED",
-      "op": "assert // Escrow must be FUNDED",
-      "stack_out": [
-        "cid#0"
-      ]
-    },
-    "287": {
-      "op": "txn Sender",
-      "defined_out": [
-        "cid#0",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "cid#0",
-        "tmp%1#1"
-      ]
-    },
-    "289": {
-      "op": "intc_0 // 0",
-      "stack_out": [
-        "cid#0",
-        "tmp%1#1",
-        "0"
-      ]
-    },
-    "290": {
-      "op": "bytec 4 // \"tenant\"",
-      "defined_out": [
-        "\"tenant\"",
-        "0",
-        "cid#0",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "cid#0",
-        "tmp%1#1",
-        "0",
-        "\"tenant\""
-      ]
-    },
-    "292": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "cid#0",
-        "maybe_exists%1#0",
-        "maybe_value%1#0",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "cid#0",
-        "tmp%1#1",
-        "maybe_value%1#0",
-        "maybe_exists%1#0"
-      ]
-    },
-    "293": {
-      "error": "check self.tenant exists",
-      "op": "assert // check self.tenant exists",
-      "stack_out": [
-        "cid#0",
-        "tmp%1#1",
-        "maybe_value%1#0"
-      ]
-    },
-    "294": {
-      "op": "==",
-      "defined_out": [
-        "cid#0",
-        "tmp%2#1"
-      ],
-      "stack_out": [
-        "cid#0",
-        "tmp%2#1"
-      ]
-    },
-    "295": {
-      "error": "Only tenant can store CID",
-      "op": "assert // Only tenant can store CID",
-      "stack_out": [
-        "cid#0"
-      ]
-    },
-    "296": {
-      "op": "bytec_3 // \"move_in_cid\"",
-      "defined_out": [
-        "\"move_in_cid\"",
-        "cid#0"
-      ],
-      "stack_out": [
-        "cid#0",
-        "\"move_in_cid\""
-      ]
-    },
-    "297": {
-      "op": "swap",
-      "stack_out": [
-        "\"move_in_cid\"",
-        "cid#0"
-      ]
-    },
-    "298": {
-      "op": "app_global_put",
-      "stack_out": []
-    },
-    "299": {
-      "op": "pushbytes 0x151f7c75000a4349442073746f726564",
-      "defined_out": [
-        "0x151f7c75000a4349442073746f726564"
-      ],
-      "stack_out": [
-        "0x151f7c75000a4349442073746f726564"
-      ]
-    },
-    "317": {
-      "op": "log",
-      "stack_out": []
-    },
-    "318": {
-      "op": "intc_1 // 1",
-      "stack_out": [
-        "1"
-      ]
-    },
-    "319": {
-      "op": "return",
-      "stack_out": []
-    },
-    "320": {
-      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.release_deposit[routing]",
-      "params": {},
-      "block": "release_deposit",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0"
-      ],
-      "stack_out": [
-        "0"
-      ]
-    },
-    "321": {
-      "op": "bytec_0 // \"status\"",
-      "defined_out": [
-        "\"status\"",
-        "0"
-      ],
-      "stack_out": [
-        "0",
-        "\"status\""
-      ]
-    },
-    "322": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "maybe_exists%0#0",
-        "maybe_value%0#0"
-      ],
-      "stack_out": [
-        "maybe_value%0#0",
-        "maybe_exists%0#0"
-      ]
-    },
-    "323": {
-      "error": "check self.status exists",
-      "op": "assert // check self.status exists",
-      "stack_out": [
-        "maybe_value%0#0"
-      ]
-    },
-    "324": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "1",
-        "maybe_value%0#0"
-      ],
-      "stack_out": [
-        "maybe_value%0#0",
-        "1"
-      ]
-    },
-    "325": {
-      "op": "==",
-      "defined_out": [
-        "tmp%0#1"
-      ],
-      "stack_out": [
-        "tmp%0#1"
-      ]
-    },
-    "326": {
-      "error": "Escrow must be FUNDED",
-      "op": "assert // Escrow must be FUNDED",
-      "stack_out": []
-    },
-    "327": {
-      "op": "txn Sender",
-      "defined_out": [
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "tmp%1#1"
-      ]
-    },
-    "329": {
-      "op": "intc_0 // 0",
-      "stack_out": [
-        "tmp%1#1",
-        "0"
-      ]
-    },
-    "330": {
-      "op": "bytec_2 // \"landlord\"",
-      "defined_out": [
-        "\"landlord\"",
-        "0",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "tmp%1#1",
-        "0",
-        "\"landlord\""
-      ]
-    },
-    "331": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "maybe_exists%1#0",
-        "maybe_value%1#0",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "tmp%1#1",
-        "maybe_value%1#0",
-        "maybe_exists%1#0"
-      ]
-    },
-    "332": {
-      "error": "check self.landlord exists",
-      "op": "assert // check self.landlord exists",
-      "stack_out": [
-        "tmp%1#1",
-        "maybe_value%1#0"
-      ]
-    },
-    "333": {
-      "op": "==",
-      "defined_out": [
-        "tmp%2#0"
-      ],
-      "stack_out": [
-        "tmp%2#0"
-      ]
-    },
-    "334": {
-      "error": "Only landlord can release",
-      "op": "assert // Only landlord can release",
-      "stack_out": []
-    },
-    "335": {
-      "op": "intc_0 // 0",
-      "stack_out": [
-        "0"
-      ]
-    },
-    "336": {
-      "op": "bytec_1 // \"deposit_amount\"",
-      "defined_out": [
-        "\"deposit_amount\"",
-        "0"
-      ],
-      "stack_out": [
-        "0",
-        "\"deposit_amount\""
-      ]
-    },
-    "337": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "amount#0",
-        "maybe_exists%2#0"
-      ],
-      "stack_out": [
-        "amount#0",
-        "maybe_exists%2#0"
-      ]
-    },
-    "338": {
-      "error": "check self.deposit_amount exists",
-      "op": "assert // check self.deposit_amount exists",
-      "stack_out": [
-        "amount#0"
-      ]
-    },
-    "339": {
-      "op": "intc_0 // 0",
-      "stack_out": [
-        "amount#0",
-        "0"
-      ]
-    },
-    "340": {
-      "op": "bytec 4 // \"tenant\"",
-      "defined_out": [
-        "\"tenant\"",
-        "0",
-        "amount#0"
-      ],
-      "stack_out": [
-        "amount#0",
-        "0",
-        "\"tenant\""
-      ]
-    },
-    "342": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "amount#0",
-        "maybe_exists%3#0",
-        "tenant#0"
-      ],
-      "stack_out": [
-        "amount#0",
-        "tenant#0",
-        "maybe_exists%3#0"
-      ]
-    },
-    "343": {
-      "error": "check self.tenant exists",
-      "op": "assert // check self.tenant exists",
-      "stack_out": [
-        "amount#0",
-        "tenant#0"
-      ]
-    },
-    "344": {
-      "op": "itxn_begin"
-    },
-    "345": {
-      "op": "itxn_field Receiver"
-    },
-    "347": {
-      "op": "itxn_field Amount",
-      "stack_out": []
-    },
-    "349": {
-      "op": "intc_1 // pay",
-      "defined_out": [
-        "pay"
-      ],
-      "stack_out": [
-        "pay"
-      ]
-    },
-    "350": {
-      "op": "itxn_field TypeEnum",
-      "stack_out": []
     },
     "352": {
-      "op": "pushint 1000",
+      "op": "-",
       "defined_out": [
-        "1000"
+        "payment#0"
       ],
       "stack_out": [
-        "1000"
+        "payment#0"
       ]
     },
-    "355": {
-      "op": "itxn_field Fee",
-      "stack_out": []
+    "353": {
+      "op": "dup",
+      "defined_out": [
+        "payment#0",
+        "payment#0 (copy)"
+      ],
+      "stack_out": [
+        "payment#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "354": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "356": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "pay",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "gtxn_type%0#0",
+        "pay"
+      ]
     },
     "357": {
-      "op": "itxn_submit"
+      "op": "==",
+      "defined_out": [
+        "gtxn_type_matches%0#0",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "gtxn_type_matches%0#0"
+      ]
     },
     "358": {
-      "op": "bytec_0 // \"status\"",
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
       "stack_out": [
-        "\"status\""
+        "payment#0"
       ]
     },
     "359": {
       "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "payment#0"
+      ],
       "stack_out": [
-        "\"status\"",
+        "payment#0",
         "0"
       ]
     },
     "360": {
-      "op": "app_global_put",
-      "stack_out": []
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "0",
+        "\"status\""
+      ]
     },
     "361": {
-      "op": "bytec_1 // \"deposit_amount\"",
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "payment#0"
+      ],
       "stack_out": [
-        "\"deposit_amount\""
+        "payment#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
       ]
     },
     "362": {
-      "op": "intc_0 // 0",
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
       "stack_out": [
-        "\"deposit_amount\"",
-        "0"
+        "payment#0",
+        "maybe_value%0#0"
       ]
     },
     "363": {
-      "op": "app_global_put",
-      "stack_out": []
-    },
-    "364": {
-      "op": "pushbytes 0x151f7c75000852454c4541534544",
+      "op": "!",
       "defined_out": [
-        "0x151f7c75000852454c4541534544"
+        "payment#0",
+        "tmp%0#1"
       ],
       "stack_out": [
-        "0x151f7c75000852454c4541534544"
+        "payment#0",
+        "tmp%0#1"
+      ]
+    },
+    "364": {
+      "error": "Escrow is not in CREATED state",
+      "op": "assert // Escrow is not in CREATED state",
+      "stack_out": [
+        "payment#0"
+      ]
+    },
+    "365": {
+      "op": "txn Sender",
+      "defined_out": [
+        "payment#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%1#0"
+      ]
+    },
+    "367": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "payment#0",
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "368": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "payment#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%1#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "369": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "370": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "payment#0",
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "371": {
+      "op": "swap",
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ]
+    },
+    "372": {
+      "op": "dig 1",
+      "defined_out": [
+        "maybe_value%1#0",
+        "maybe_value%1#0 (copy)",
+        "payment#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%1#0",
+        "maybe_value%1#0 (copy)"
+      ]
+    },
+    "374": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%2#0"
+      ]
+    },
+    "375": {
+      "error": "Only tenant can fund deposit",
+      "op": "assert // Only tenant can fund deposit",
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "376": {
+      "op": "dig 1",
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "378": {
+      "op": "gtxns GroupIndex",
+      "defined_out": [
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%3#0"
       ]
     },
     "380": {
-      "op": "log",
-      "stack_out": []
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%3#0",
+        "1"
+      ]
     },
     "381": {
+      "op": "+",
+      "defined_out": [
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%4#0"
+      ]
+    },
+    "382": {
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%4#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%4#0",
+        "tmp%5#0"
+      ]
+    },
+    "384": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%6#0"
+      ]
+    },
+    "385": {
+      "error": "Payment must immediately precede app call",
+      "op": "assert // Payment must immediately precede app call",
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "386": {
+      "op": "dig 1",
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "388": {
+      "op": "gtxns Sender",
+      "defined_out": [
+        "maybe_value%1#0",
+        "payment#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "maybe_value%1#0",
+        "tmp%7#0"
+      ]
+    },
+    "390": {
+      "op": "==",
+      "defined_out": [
+        "payment#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%8#0"
+      ]
+    },
+    "391": {
+      "error": "Payment sender must be tenant",
+      "op": "assert // Payment sender must be tenant",
+      "stack_out": [
+        "payment#0"
+      ]
+    },
+    "392": {
+      "op": "dup",
+      "stack_out": [
+        "payment#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "393": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "payment#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%9#0"
+      ]
+    },
+    "395": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "payment#0",
+        "tmp%10#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%9#0",
+        "tmp%10#0"
+      ]
+    },
+    "397": {
+      "op": "==",
+      "defined_out": [
+        "payment#0",
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%11#0"
+      ]
+    },
+    "398": {
+      "error": "Payment receiver must be app address",
+      "op": "assert // Payment receiver must be app address",
+      "stack_out": [
+        "payment#0"
+      ]
+    },
+    "399": {
+      "op": "dup",
+      "stack_out": [
+        "payment#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "400": {
+      "op": "gtxns Amount",
+      "defined_out": [
+        "payment#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0"
+      ]
+    },
+    "402": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "0"
+      ]
+    },
+    "403": {
+      "op": "bytec 8 // \"deposit_amount\"",
+      "defined_out": [
+        "\"deposit_amount\"",
+        "0",
+        "payment#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "0",
+        "\"deposit_amount\""
+      ]
+    },
+    "405": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%3#0",
+        "maybe_value%3#0",
+        "payment#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "406": {
+      "error": "check self.deposit_amount exists",
+      "op": "assert // check self.deposit_amount exists",
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "407": {
+      "op": "dup2",
+      "defined_out": [
+        "maybe_value%3#0",
+        "maybe_value%3#0 (copy)",
+        "payment#0",
+        "tmp%12#0",
+        "tmp%12#0 (copy)"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%12#0 (copy)",
+        "maybe_value%3#0 (copy)"
+      ]
+    },
+    "408": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%3#0",
+        "payment#0",
+        "tmp%12#0",
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%13#0"
+      ]
+    },
+    "409": {
+      "error": "Payment must match deposit_amount",
+      "op": "assert // Payment must match deposit_amount",
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "410": {
+      "op": "dig 2",
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "412": {
+      "op": "gtxns CloseRemainderTo",
+      "defined_out": [
+        "maybe_value%3#0",
+        "payment#0",
+        "tmp%12#0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%14#0"
+      ]
+    },
+    "414": {
+      "op": "global ZeroAddress",
+      "defined_out": [
+        "maybe_value%3#0",
+        "payment#0",
+        "tmp%12#0",
+        "tmp%14#0",
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%14#0",
+        "tmp%15#0"
+      ]
+    },
+    "416": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%3#0",
+        "payment#0",
+        "tmp%12#0",
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%16#0"
+      ]
+    },
+    "417": {
+      "error": "close_remainder_to must be zero",
+      "op": "assert // close_remainder_to must be zero",
+      "stack_out": [
+        "payment#0",
+        "tmp%12#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "418": {
+      "op": "uncover 2",
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "payment#0"
+      ]
+    },
+    "420": {
+      "op": "gtxns RekeyTo",
+      "defined_out": [
+        "maybe_value%3#0",
+        "tmp%12#0",
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%17#0"
+      ]
+    },
+    "422": {
+      "op": "global ZeroAddress",
+      "defined_out": [
+        "maybe_value%3#0",
+        "tmp%12#0",
+        "tmp%17#0",
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%17#0",
+        "tmp%18#0"
+      ]
+    },
+    "424": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%3#0",
+        "tmp%12#0",
+        "tmp%19#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "tmp%19#0"
+      ]
+    },
+    "425": {
+      "error": "rekey_to must be zero",
+      "op": "assert // rekey_to must be zero",
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "426": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "app#0",
+        "maybe_value%3#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "app#0"
+      ]
+    },
+    "428": {
+      "op": "dup",
+      "defined_out": [
+        "app#0",
+        "app#0 (copy)",
+        "maybe_value%3#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "app#0",
+        "app#0 (copy)"
+      ]
+    },
+    "429": {
+      "op": "acct_params_get AcctBalance",
+      "defined_out": [
+        "app#0",
+        "check%0#0",
+        "maybe_value%3#0",
+        "tmp%12#0",
+        "value%0#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "app#0",
+        "value%0#0",
+        "check%0#0"
+      ]
+    },
+    "431": {
+      "error": "account funded",
+      "op": "assert // account funded",
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "app#0",
+        "value%0#0"
+      ]
+    },
+    "432": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "value%0#0",
+        "app#0"
+      ]
+    },
+    "433": {
+      "op": "acct_params_get AcctMinBalance",
+      "defined_out": [
+        "check%1#0",
+        "maybe_value%3#0",
+        "tmp%12#0",
+        "value%0#0",
+        "value%1#0"
+      ],
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "value%0#0",
+        "value%1#0",
+        "check%1#0"
+      ]
+    },
+    "435": {
+      "error": "account funded",
+      "op": "assert // account funded",
+      "stack_out": [
+        "tmp%12#0",
+        "maybe_value%3#0",
+        "value%0#0",
+        "value%1#0"
+      ]
+    },
+    "436": {
+      "op": "uncover 3",
+      "stack_out": [
+        "maybe_value%3#0",
+        "value%0#0",
+        "value%1#0",
+        "tmp%12#0"
+      ]
+    },
+    "438": {
+      "op": "+",
+      "defined_out": [
+        "maybe_value%3#0",
+        "tmp%22#0",
+        "value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%3#0",
+        "value%0#0",
+        "tmp%22#0"
+      ]
+    },
+    "439": {
+      "op": ">=",
+      "defined_out": [
+        "maybe_value%3#0",
+        "tmp%23#0"
+      ],
+      "stack_out": [
+        "maybe_value%3#0",
+        "tmp%23#0"
+      ]
+    },
+    "440": {
+      "error": "Fund minimum balance reserve first",
+      "op": "assert // Fund minimum balance reserve first",
+      "stack_out": [
+        "maybe_value%3#0"
+      ]
+    },
+    "441": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%3#0",
+        "\"funded_amount\""
+      ]
+    },
+    "442": {
+      "op": "swap",
+      "stack_out": [
+        "\"funded_amount\"",
+        "maybe_value%3#0"
+      ]
+    },
+    "443": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "444": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "445": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "\"status\"",
+        "1"
+      ]
+    },
+    "446": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "447": {
       "op": "intc_1 // 1",
       "stack_out": [
         "1"
       ]
     },
-    "382": {
+    "448": {
       "op": "return",
       "stack_out": []
     },
-    "383": {
-      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.raise_dispute[routing]",
+    "449": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.store_move_in_hash[routing]",
       "params": {},
-      "block": "raise_dispute",
+      "block": "store_move_in_hash",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1"
+    },
+    "452": {
+      "op": "dup",
+      "defined_out": [
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "evidence_hash#0"
+      ]
+    },
+    "453": {
+      "op": "len",
+      "defined_out": [
+        "evidence_hash#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "len%0#0"
+      ]
+    },
+    "454": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "evidence_hash#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "455": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "eq%0#0"
+      ]
+    },
+    "456": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "457": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "evidence_hash#0",
+        "0"
+      ]
+    },
+    "458": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "459": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "evidence_hash#0",
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "460": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "evidence_hash#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "461": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "evidence_hash#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "1"
+      ]
+    },
+    "462": {
+      "op": "==",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%0#1"
+      ]
+    },
+    "463": {
+      "error": "Escrow must be FUNDED",
+      "op": "assert // Escrow must be FUNDED",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "464": {
+      "op": "txn Sender",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0"
+      ]
+    },
+    "466": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "467": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "evidence_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "468": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "evidence_hash#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "469": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "470": {
+      "op": "==",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%2#0"
+      ]
+    },
+    "471": {
+      "op": "bnz store_move_in_hash_bool_true@3",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "474": {
+      "op": "txn Sender",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0"
+      ]
+    },
+    "476": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "477": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "0",
+        "evidence_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "478": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "evidence_hash#0",
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "479": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "480": {
+      "op": "==",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%4#0"
+      ]
+    },
+    "481": {
+      "op": "bz store_move_in_hash_bool_false@4",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "484": {
+      "block": "store_move_in_hash_bool_true@3",
+      "stack_in": [
+        "evidence_hash#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "or_result%0#0"
+      ]
+    },
+    "485": {
+      "error": "Only tenant or landlord can store move-in hash",
+      "block": "store_move_in_hash_bool_merge@5",
+      "stack_in": [
+        "evidence_hash#0",
+        "or_result%0#0"
+      ],
+      "op": "assert // Only tenant or landlord can store move-in hash",
+      "defined_out": [],
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "486": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "0"
+      ]
+    },
+    "487": {
+      "op": "bytec 9 // \"move_in_hash\"",
+      "defined_out": [
+        "\"move_in_hash\"",
+        "0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "0",
+        "\"move_in_hash\""
+      ]
+    },
+    "489": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "existing_hash#0",
+        "exists#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "existing_hash#0",
+        "exists#0"
+      ]
+    },
+    "490": {
+      "op": "bury 1",
+      "stack_out": [
+        "evidence_hash#0",
+        "exists#0"
+      ]
+    },
+    "492": {
+      "op": "!",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%5#0"
+      ]
+    },
+    "493": {
+      "error": "Move-in hash already stored",
+      "op": "assert // Move-in hash already stored",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "494": {
+      "op": "bytec 9 // \"move_in_hash\"",
+      "stack_out": [
+        "evidence_hash#0",
+        "\"move_in_hash\""
+      ]
+    },
+    "496": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"move_in_hash\"",
+        "evidence_hash#0",
+        "evidence_hash#0 (copy)"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "\"move_in_hash\"",
+        "evidence_hash#0 (copy)"
+      ]
+    },
+    "498": {
+      "op": "app_global_put",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "499": {
+      "op": "txn Sender",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%6#0"
+      ]
+    },
+    "501": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%6#0",
+        "evidence_hash#0"
+      ]
+    },
+    "502": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%1#0"
+      ],
+      "stack_out": [
+        "aggregate%head%1#0"
+      ]
+    },
+    "503": {
+      "op": "pushbytes 0x2da733b9 // method \"MoveInHashStored(address,byte[32])\"",
+      "defined_out": [
+        "Method(MoveInHashStored(address,byte[32]))",
+        "aggregate%head%1#0"
+      ],
+      "stack_out": [
+        "aggregate%head%1#0",
+        "Method(MoveInHashStored(address,byte[32]))"
+      ]
+    },
+    "509": {
+      "op": "swap",
+      "stack_out": [
+        "Method(MoveInHashStored(address,byte[32]))",
+        "aggregate%head%1#0"
+      ]
+    },
+    "510": {
+      "op": "concat",
+      "defined_out": [
+        "event%0#0"
+      ],
+      "stack_out": [
+        "event%0#0"
+      ]
+    },
+    "511": {
+      "op": "log",
+      "stack_out": []
+    },
+    "512": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "513": {
+      "op": "return",
+      "stack_out": []
+    },
+    "514": {
+      "block": "store_move_in_hash_bool_false@4",
+      "stack_in": [
+        "evidence_hash#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "or_result%0#0"
+      ]
+    },
+    "515": {
+      "op": "b store_move_in_hash_bool_merge@5"
+    },
+    "518": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.release_full[routing]",
+      "params": {},
+      "block": "release_full",
       "stack_in": [],
       "op": "intc_0 // 0",
       "defined_out": [
@@ -1392,7 +2468,7 @@
         "0"
       ]
     },
-    "384": {
+    "519": {
       "op": "bytec_0 // \"status\"",
       "defined_out": [
         "\"status\"",
@@ -1403,7 +2479,7 @@
         "\"status\""
       ]
     },
-    "385": {
+    "520": {
       "op": "app_global_get_ex",
       "defined_out": [
         "maybe_exists%0#0",
@@ -1414,14 +2490,14 @@
         "maybe_exists%0#0"
       ]
     },
-    "386": {
+    "521": {
       "error": "check self.status exists",
       "op": "assert // check self.status exists",
       "stack_out": [
         "maybe_value%0#0"
       ]
     },
-    "387": {
+    "522": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -1432,71 +2508,71 @@
         "1"
       ]
     },
-    "388": {
+    "523": {
       "op": "==",
       "defined_out": [
-        "tmp%0#1"
+        "tmp%0#0"
       ],
       "stack_out": [
-        "tmp%0#1"
+        "tmp%0#0"
       ]
     },
-    "389": {
+    "524": {
       "error": "Escrow must be FUNDED",
       "op": "assert // Escrow must be FUNDED",
       "stack_out": []
     },
-    "390": {
+    "525": {
       "op": "txn Sender",
       "defined_out": [
-        "tmp%1#1"
+        "tmp%1#0"
       ],
       "stack_out": [
-        "tmp%1#1"
+        "tmp%1#0"
       ]
     },
-    "392": {
+    "527": {
       "op": "intc_0 // 0",
       "stack_out": [
-        "tmp%1#1",
+        "tmp%1#0",
         "0"
       ]
     },
-    "393": {
-      "op": "bytec_2 // \"landlord\"",
+    "528": {
+      "op": "bytec_3 // \"landlord\"",
       "defined_out": [
         "\"landlord\"",
         "0",
-        "tmp%1#1"
+        "tmp%1#0"
       ],
       "stack_out": [
-        "tmp%1#1",
+        "tmp%1#0",
         "0",
         "\"landlord\""
       ]
     },
-    "394": {
+    "529": {
       "op": "app_global_get_ex",
       "defined_out": [
         "maybe_exists%1#0",
         "maybe_value%1#0",
-        "tmp%1#1"
+        "tmp%1#0"
       ],
       "stack_out": [
-        "tmp%1#1",
+        "tmp%1#0",
         "maybe_value%1#0",
         "maybe_exists%1#0"
       ]
     },
-    "395": {
+    "530": {
       "error": "check self.landlord exists",
       "op": "assert // check self.landlord exists",
       "stack_out": [
-        "tmp%1#1",
+        "tmp%1#0",
         "maybe_value%1#0"
       ]
     },
-    "396": {
+    "531": {
       "op": "==",
       "defined_out": [
         "tmp%2#0"
@@ -1505,56 +2581,3781 @@
         "tmp%2#0"
       ]
     },
-    "397": {
-      "error": "Only landlord can raise dispute",
-      "op": "assert // Only landlord can raise dispute",
+    "532": {
+      "error": "Only landlord can release deposit",
+      "op": "assert // Only landlord can release deposit",
       "stack_out": []
     },
-    "398": {
+    "533": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "534": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "535": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%2#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "536": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "537": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "stack_out": [
+        "amount#0",
+        "\"funded_amount\""
+      ]
+    },
+    "538": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "amount#0",
+        "\"funded_amount\"",
+        "0"
+      ]
+    },
+    "539": {
+      "op": "app_global_put",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "540": {
       "op": "bytec_0 // \"status\"",
       "stack_out": [
+        "amount#0",
         "\"status\""
       ]
     },
-    "399": {
-      "op": "intc_2 // 2",
+    "541": {
+      "op": "pushint 4",
       "defined_out": [
         "\"status\"",
-        "2"
+        "4",
+        "amount#0"
       ],
       "stack_out": [
+        "amount#0",
         "\"status\"",
-        "2"
+        "4"
       ]
     },
-    "400": {
+    "543": {
       "op": "app_global_put",
-      "stack_out": []
-    },
-    "401": {
-      "op": "pushbytes 0x151f7c7500084449535055544544",
-      "defined_out": [
-        "0x151f7c7500084449535055544544"
-      ],
       "stack_out": [
-        "0x151f7c7500084449535055544544"
+        "amount#0"
       ]
     },
-    "417": {
-      "op": "log",
+    "544": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "amount#0",
+        "0"
+      ]
+    },
+    "545": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "amount#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "546": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "547": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "amount#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "548": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%3#0",
+        "amount#0"
+      ]
+    },
+    "549": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
       "stack_out": []
     },
-    "418": {
+    "552": {
       "op": "intc_1 // 1",
       "stack_out": [
         "1"
       ]
     },
-    "419": {
+    "553": {
       "op": "return",
       "stack_out": []
     },
-    "420": {
+    "554": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.propose_settlement[routing]",
+      "params": {},
+      "block": "propose_settlement",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "557": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "558": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "559": {
+      "op": "pushint 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "561": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "562": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "563": {
+      "op": "dup",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "564": {
+      "op": "btoi",
+      "defined_out": [
+        "deduction#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0"
+      ]
+    },
+    "565": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0"
+      ]
+    },
+    "568": {
+      "op": "dup",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "evidence_hash#0 (copy)",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "evidence_hash#0 (copy)"
+      ]
+    },
+    "569": {
+      "op": "len",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "len%1#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "len%1#0"
+      ]
+    },
+    "570": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "deduction#0",
+        "evidence_hash#0",
+        "len%1#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "len%1#0",
+        "32"
+      ]
+    },
+    "571": {
+      "op": "==",
+      "defined_out": [
+        "deduction#0",
+        "eq%1#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "eq%1#0"
+      ]
+    },
+    "572": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0"
+      ]
+    },
+    "573": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "0"
+      ]
+    },
+    "574": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "575": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "576": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "577": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "1"
+      ]
+    },
+    "578": {
+      "op": "==",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#1"
+      ]
+    },
+    "579": {
+      "error": "Escrow must be FUNDED",
+      "op": "assert // Escrow must be FUNDED",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0"
+      ]
+    },
+    "580": {
+      "op": "txn Sender",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%1#1"
+      ]
+    },
+    "582": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%1#1",
+        "0"
+      ]
+    },
+    "583": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%1#1",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "584": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%0#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%1#1",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "585": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%1#1",
+        "maybe_value%1#0"
+      ]
+    },
+    "586": {
+      "op": "==",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%2#1"
+      ]
+    },
+    "587": {
+      "error": "Only landlord can propose settlement",
+      "op": "assert // Only landlord can propose settlement",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0"
+      ]
+    },
+    "588": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%3#0"
+      ]
+    },
+    "590": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "591": {
+      "op": "bytec 6 // \"lease_end\"",
+      "defined_out": [
+        "\"lease_end\"",
+        "0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%3#0",
+        "0",
+        "\"lease_end\""
+      ]
+    },
+    "593": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "tmp%0#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "594": {
+      "error": "check self.lease_end exists",
+      "op": "assert // check self.lease_end exists",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "595": {
+      "op": ">=",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%4#0"
+      ]
+    },
+    "596": {
+      "error": "Lease has not ended",
+      "op": "assert // Lease has not ended",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0"
+      ]
+    },
+    "597": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "0"
+      ]
+    },
+    "598": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "599": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "600": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "601": {
+      "op": "dig 2",
+      "defined_out": [
+        "deduction#0",
+        "deduction#0 (copy)",
+        "evidence_hash#0",
+        "maybe_value%3#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "maybe_value%3#0",
+        "deduction#0 (copy)"
+      ]
+    },
+    "603": {
+      "op": ">=",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%5#0"
+      ]
+    },
+    "604": {
+      "error": "Deduction exceeds funded amount",
+      "op": "assert // Deduction exceeds funded amount",
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0"
+      ]
+    },
+    "605": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%6#0"
+      ]
+    },
+    "607": {
+      "op": "pushint 604800",
+      "defined_out": [
+        "604800",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%6#0",
+        "604800"
+      ]
+    },
+    "611": {
+      "op": "+",
+      "defined_out": [
+        "deadline#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "612": {
+      "op": "bytec 5 // \"deduction\"",
+      "defined_out": [
+        "\"deduction\"",
+        "deadline#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "deduction#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"deduction\""
+      ]
+    },
+    "614": {
+      "op": "uncover 3",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"deduction\"",
+        "deduction#0"
+      ]
+    },
+    "616": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "617": {
+      "op": "pushbytes \"landlord_evidence_hash\"",
+      "defined_out": [
+        "\"landlord_evidence_hash\"",
+        "deadline#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"landlord_evidence_hash\""
+      ]
+    },
+    "641": {
+      "op": "dig 2",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"landlord_evidence_hash\"",
+        "evidence_hash#0 (copy)"
+      ]
+    },
+    "643": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "644": {
+      "op": "bytec 4 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "deadline#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"deadline\""
+      ]
+    },
+    "646": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"deadline\"",
+        "deadline#0",
+        "deadline#0 (copy)",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"deadline\"",
+        "deadline#0 (copy)"
+      ]
+    },
+    "648": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "649": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"status\""
+      ]
+    },
+    "650": {
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "\"status\"",
+        "2",
+        "deadline#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0",
+        "\"status\"",
+        "2"
+      ]
+    },
+    "651": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "652": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "evidence_hash#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "evidence_hash#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "653": {
+      "op": "uncover 2",
+      "stack_out": [
+        "evidence_hash#0",
+        "aggregate%val_as_bytes%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "655": {
+      "op": "swap",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%0#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "656": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%1#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "aggregate%head%1#0"
+      ]
+    },
+    "657": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%head%1#0",
+        "evidence_hash#0"
+      ]
+    },
+    "658": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%2#0"
+      ],
+      "stack_out": [
+        "aggregate%head%2#0"
+      ]
+    },
+    "659": {
+      "op": "pushbytes 0x04b82f3a // method \"SettlementProposed(uint64,uint64,byte[32])\"",
+      "defined_out": [
+        "Method(SettlementProposed(uint64,uint64,byte[32]))",
+        "aggregate%head%2#0"
+      ],
+      "stack_out": [
+        "aggregate%head%2#0",
+        "Method(SettlementProposed(uint64,uint64,byte[32]))"
+      ]
+    },
+    "665": {
+      "op": "swap",
+      "stack_out": [
+        "Method(SettlementProposed(uint64,uint64,byte[32]))",
+        "aggregate%head%2#0"
+      ]
+    },
+    "666": {
+      "op": "concat",
+      "defined_out": [
+        "event%0#0"
+      ],
+      "stack_out": [
+        "event%0#0"
+      ]
+    },
+    "667": {
+      "op": "log",
+      "stack_out": []
+    },
+    "668": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "669": {
+      "op": "return",
+      "stack_out": []
+    },
+    "670": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.accept_settlement[routing]",
+      "params": {},
+      "block": "accept_settlement",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "671": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "672": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "673": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "674": {
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "2",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "2"
+      ]
+    },
+    "675": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "676": {
+      "error": "No pending settlement",
+      "op": "assert // No pending settlement",
+      "stack_out": []
+    },
+    "677": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "679": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "680": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "681": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "682": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "683": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "684": {
+      "error": "Only tenant can accept settlement",
+      "op": "assert // Only tenant can accept settlement",
+      "stack_out": []
+    },
+    "685": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "686": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "687": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%2#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "688": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "689": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "amount#0",
+        "0"
+      ]
+    },
+    "690": {
+      "op": "bytec 5 // \"deduction\"",
+      "defined_out": [
+        "\"deduction\"",
+        "0",
+        "amount#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "0",
+        "\"deduction\""
+      ]
+    },
+    "692": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%3#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "693": {
+      "op": "swap",
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%3#0",
+        "deduction#0"
+      ]
+    },
+    "694": {
+      "op": "dup",
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%3#0",
+        "deduction#0",
+        "deduction#0 (copy)"
+      ]
+    },
+    "695": {
+      "op": "cover 2",
+      "stack_out": [
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%3#0",
+        "deduction#0"
+      ]
+    },
+    "697": {
+      "op": "cover 3",
+      "defined_out": [
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%3#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "699": {
+      "error": "check self.deduction exists",
+      "op": "assert // check self.deduction exists",
+      "stack_out": [
+        "deduction#0",
+        "amount#0",
+        "deduction#0"
+      ]
+    },
+    "700": {
+      "op": "swap",
+      "stack_out": [
+        "deduction#0",
+        "deduction#0",
+        "amount#0"
+      ]
+    },
+    "701": {
+      "op": "dig 1",
+      "defined_out": [
+        "amount#0",
+        "deduction#0",
+        "deduction#0 (copy)"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "deduction#0",
+        "amount#0",
+        "deduction#0 (copy)"
+      ]
+    },
+    "703": {
+      "op": "-",
+      "defined_out": [
+        "deduction#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "704": {
+      "op": "swap",
+      "defined_out": [
+        "deduction#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "deduction#0"
+      ]
+    },
+    "705": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "deduction#0",
+        "\"funded_amount\""
+      ]
+    },
+    "706": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "deduction#0",
+        "\"funded_amount\"",
+        "0"
+      ]
+    },
+    "707": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "deduction#0"
+      ]
+    },
+    "708": {
+      "op": "bnz accept_settlement_else_body@3",
+      "stack_out": [
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "711": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"status\""
+      ]
+    },
+    "712": {
+      "op": "pushint 4",
+      "defined_out": [
+        "\"status\"",
+        "4",
+        "deduction#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"status\"",
+        "4"
+      ]
+    },
+    "714": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "715": {
+      "block": "accept_settlement_after_if_else@4",
+      "stack_in": [
+        "deduction#0",
+        "refund#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "0"
+      ]
+    },
+    "716": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "717": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "718": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "719": {
+      "op": "uncover 2",
+      "defined_out": [
+        "deduction#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "refund#0",
+        "maybe_value%4#0",
+        "deduction#0"
+      ]
+    },
+    "721": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": [
+        "refund#0"
+      ]
+    },
+    "724": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "refund#0",
+        "0"
+      ]
+    },
+    "725": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0"
+      ],
+      "stack_out": [
+        "refund#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "726": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%5#0",
+        "maybe_value%5#0"
+      ],
+      "stack_out": [
+        "refund#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "727": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "refund#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "728": {
+      "op": "swap",
+      "defined_out": [
+        "maybe_value%5#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "maybe_value%5#0",
+        "refund#0"
+      ]
+    },
+    "729": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": []
+    },
+    "732": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "733": {
+      "op": "return",
+      "stack_out": []
+    },
+    "734": {
+      "block": "accept_settlement_else_body@3",
+      "stack_in": [
+        "deduction#0",
+        "refund#0"
+      ],
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\""
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"status\""
+      ]
+    },
+    "735": {
+      "op": "pushint 5",
+      "defined_out": [
+        "\"status\"",
+        "5"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"status\"",
+        "5"
+      ]
+    },
+    "737": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "738": {
+      "op": "b accept_settlement_after_if_else@4"
+    },
+    "741": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.dispute_settlement[routing]",
+      "params": {},
+      "block": "dispute_settlement",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "744": {
+      "op": "dup",
+      "defined_out": [
+        "evidence_hash#0",
+        "evidence_hash#0 (copy)"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "evidence_hash#0 (copy)"
+      ]
+    },
+    "745": {
+      "op": "len",
+      "defined_out": [
+        "evidence_hash#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "len%0#0"
+      ]
+    },
+    "746": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "evidence_hash#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "747": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "eq%0#0"
+      ]
+    },
+    "748": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "749": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "0"
+      ]
+    },
+    "750": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "751": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "evidence_hash#0",
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "752": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "evidence_hash#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "753": {
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "2",
+        "evidence_hash#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "maybe_value%0#0",
+        "2"
+      ]
+    },
+    "754": {
+      "op": "==",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%0#1"
+      ]
+    },
+    "755": {
+      "error": "No pending settlement",
+      "op": "assert // No pending settlement",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "756": {
+      "op": "txn Sender",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0"
+      ]
+    },
+    "758": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "759": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "evidence_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "760": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "evidence_hash#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "761": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "762": {
+      "op": "==",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%2#0"
+      ]
+    },
+    "763": {
+      "error": "Only tenant can dispute settlement",
+      "op": "assert // Only tenant can dispute settlement",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "764": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0"
+      ]
+    },
+    "766": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "767": {
+      "op": "bytec 4 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "0",
+        "evidence_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "0",
+        "\"deadline\""
+      ]
+    },
+    "769": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "evidence_hash#0",
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "770": {
+      "error": "check self.deadline exists",
+      "op": "assert // check self.deadline exists",
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "771": {
+      "op": "<=",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%4#0"
+      ]
+    },
+    "772": {
+      "error": "Settlement response deadline passed",
+      "op": "assert // Settlement response deadline passed",
+      "stack_out": [
+        "evidence_hash#0"
+      ]
+    },
+    "773": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "evidence_hash#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%5#0"
+      ]
+    },
+    "775": {
+      "op": "intc 4 // 2592000",
+      "defined_out": [
+        "2592000",
+        "evidence_hash#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "tmp%5#0",
+        "2592000"
+      ]
+    },
+    "777": {
+      "op": "+",
+      "defined_out": [
+        "deadline#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "778": {
+      "op": "pushbytes \"tenant_evidence_hash\"",
+      "defined_out": [
+        "\"tenant_evidence_hash\"",
+        "deadline#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0",
+        "\"tenant_evidence_hash\""
+      ]
+    },
+    "800": {
+      "op": "dig 2",
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0",
+        "\"tenant_evidence_hash\"",
+        "evidence_hash#0 (copy)"
+      ]
+    },
+    "802": {
+      "op": "app_global_put",
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "803": {
+      "op": "bytec 4 // \"deadline\"",
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0",
+        "\"deadline\""
+      ]
+    },
+    "805": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"deadline\"",
+        "deadline#0",
+        "deadline#0 (copy)",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0",
+        "\"deadline\"",
+        "deadline#0 (copy)"
+      ]
+    },
+    "807": {
+      "op": "app_global_put",
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "808": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0",
+        "\"status\""
+      ]
+    },
+    "809": {
+      "op": "pushint 3",
+      "defined_out": [
+        "\"status\"",
+        "3",
+        "deadline#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0",
+        "\"status\"",
+        "3"
+      ]
+    },
+    "811": {
+      "op": "app_global_put",
+      "stack_out": [
+        "evidence_hash#0",
+        "deadline#0"
+      ]
+    },
+    "812": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "evidence_hash#0"
+      ],
+      "stack_out": [
+        "evidence_hash#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "813": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "evidence_hash#0"
+      ]
+    },
+    "814": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%1#0"
+      ],
+      "stack_out": [
+        "aggregate%head%1#0"
+      ]
+    },
+    "815": {
+      "op": "pushbytes 0x991c5332 // method \"SettlementDisputed(uint64,byte[32])\"",
+      "defined_out": [
+        "Method(SettlementDisputed(uint64,byte[32]))",
+        "aggregate%head%1#0"
+      ],
+      "stack_out": [
+        "aggregate%head%1#0",
+        "Method(SettlementDisputed(uint64,byte[32]))"
+      ]
+    },
+    "821": {
+      "op": "swap",
+      "stack_out": [
+        "Method(SettlementDisputed(uint64,byte[32]))",
+        "aggregate%head%1#0"
+      ]
+    },
+    "822": {
+      "op": "concat",
+      "defined_out": [
+        "event%0#0"
+      ],
+      "stack_out": [
+        "event%0#0"
+      ]
+    },
+    "823": {
+      "op": "log",
+      "stack_out": []
+    },
+    "824": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "825": {
+      "op": "return",
+      "stack_out": []
+    },
+    "826": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.claim_unanswered[routing]",
+      "params": {},
+      "block": "claim_unanswered",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "827": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "828": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "829": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "830": {
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "2",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "2"
+      ]
+    },
+    "831": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "832": {
+      "error": "No pending settlement",
+      "op": "assert // No pending settlement",
+      "stack_out": []
+    },
+    "833": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "835": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "836": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "837": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "838": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "839": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "840": {
+      "error": "Only landlord can claim unanswered settlement",
+      "op": "assert // Only landlord can claim unanswered settlement",
+      "stack_out": []
+    },
+    "841": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "843": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "844": {
+      "op": "bytec 4 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0",
+        "0",
+        "\"deadline\""
+      ]
+    },
+    "846": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "847": {
+      "error": "check self.deadline exists",
+      "op": "assert // check self.deadline exists",
+      "stack_out": [
+        "tmp%3#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "848": {
+      "op": ">",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "849": {
+      "error": "Settlement response window still open",
+      "op": "assert // Settlement response window still open",
+      "stack_out": []
+    },
+    "850": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "851": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "852": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%3#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "853": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "854": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "amount#0",
+        "0"
+      ]
+    },
+    "855": {
+      "op": "bytec 5 // \"deduction\"",
+      "defined_out": [
+        "\"deduction\"",
+        "0",
+        "amount#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "0",
+        "\"deduction\""
+      ]
+    },
+    "857": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%4#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "deduction#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "858": {
+      "error": "check self.deduction exists",
+      "op": "assert // check self.deduction exists",
+      "stack_out": [
+        "amount#0",
+        "deduction#0"
+      ]
+    },
+    "859": {
+      "op": "swap",
+      "stack_out": [
+        "deduction#0",
+        "amount#0"
+      ]
+    },
+    "860": {
+      "op": "dig 1",
+      "defined_out": [
+        "amount#0",
+        "deduction#0",
+        "deduction#0 (copy)"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "amount#0",
+        "deduction#0 (copy)"
+      ]
+    },
+    "862": {
+      "op": "-",
+      "defined_out": [
+        "deduction#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "863": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"funded_amount\""
+      ]
+    },
+    "864": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"funded_amount\"",
+        "0"
+      ]
+    },
+    "865": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "866": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"status\""
+      ]
+    },
+    "867": {
+      "op": "pushint 7",
+      "defined_out": [
+        "\"status\"",
+        "7",
+        "deduction#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "\"status\"",
+        "7"
+      ]
+    },
+    "869": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deduction#0",
+        "refund#0"
+      ]
+    },
+    "870": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "0"
+      ]
+    },
+    "871": {
+      "op": "bytec_3 // \"landlord\"",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "872": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "deduction#0",
+        "maybe_exists%5#0",
+        "maybe_value%5#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "873": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "deduction#0",
+        "refund#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "874": {
+      "op": "uncover 2",
+      "stack_out": [
+        "refund#0",
+        "maybe_value%5#0",
+        "deduction#0"
+      ]
+    },
+    "876": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": [
+        "refund#0"
+      ]
+    },
+    "879": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "refund#0",
+        "0"
+      ]
+    },
+    "880": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "refund#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "881": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%6#0",
+        "maybe_value%6#0",
+        "refund#0"
+      ],
+      "stack_out": [
+        "refund#0",
+        "maybe_value%6#0",
+        "maybe_exists%6#0"
+      ]
+    },
+    "882": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "refund#0",
+        "maybe_value%6#0"
+      ]
+    },
+    "883": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%6#0",
+        "refund#0"
+      ]
+    },
+    "884": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": []
+    },
+    "887": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "888": {
+      "op": "return",
+      "stack_out": []
+    },
+    "889": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.claim_after_grace[routing]",
+      "params": {},
+      "block": "claim_after_grace",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "890": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "891": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "892": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "893": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "1"
+      ]
+    },
+    "894": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "895": {
+      "error": "Escrow must be FUNDED",
+      "op": "assert // Escrow must be FUNDED",
+      "stack_out": []
+    },
+    "896": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "898": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "899": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "900": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "901": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "902": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "903": {
+      "error": "Only tenant can claim after grace",
+      "op": "assert // Only tenant can claim after grace",
+      "stack_out": []
+    },
+    "904": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "906": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "907": {
+      "op": "bytec 6 // \"lease_end\"",
+      "defined_out": [
+        "\"lease_end\"",
+        "0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0",
+        "0",
+        "\"lease_end\""
+      ]
+    },
+    "909": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "910": {
+      "error": "check self.lease_end exists",
+      "op": "assert // check self.lease_end exists",
+      "stack_out": [
+        "tmp%3#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "911": {
+      "op": "intc 4 // 2592000",
+      "defined_out": [
+        "2592000",
+        "maybe_value%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "2592000"
+      ]
+    },
+    "913": {
+      "op": "+",
+      "defined_out": [
+        "tmp%3#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%3#0",
+        "tmp%4#0"
+      ]
+    },
+    "914": {
+      "op": ">=",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%5#0"
+      ]
+    },
+    "915": {
+      "error": "Grace period has not elapsed",
+      "op": "assert // Grace period has not elapsed",
+      "stack_out": []
+    },
+    "916": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "917": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "918": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%3#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "919": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "920": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "stack_out": [
+        "amount#0",
+        "\"funded_amount\""
+      ]
+    },
+    "921": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "amount#0",
+        "\"funded_amount\"",
+        "0"
+      ]
+    },
+    "922": {
+      "op": "app_global_put",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "923": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "amount#0",
+        "\"status\""
+      ]
+    },
+    "924": {
+      "op": "pushint 7",
+      "defined_out": [
+        "\"status\"",
+        "7",
+        "amount#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "\"status\"",
+        "7"
+      ]
+    },
+    "926": {
+      "op": "app_global_put",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "927": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "amount#0",
+        "0"
+      ]
+    },
+    "928": {
+      "op": "bytec_2 // \"tenant\"",
+      "stack_out": [
+        "amount#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "929": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "930": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "amount#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "931": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%4#0",
+        "amount#0"
+      ]
+    },
+    "932": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": []
+    },
+    "935": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "936": {
+      "op": "return",
+      "stack_out": []
+    },
+    "937": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.arbiter_resolve[routing]",
+      "params": {},
+      "block": "arbiter_resolve",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "940": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "941": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "942": {
+      "op": "pushint 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "944": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "945": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "946": {
+      "op": "btoi",
+      "defined_out": [
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0"
+      ]
+    },
+    "947": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "0"
+      ]
+    },
+    "948": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "949": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "950": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "tenant_amount#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "951": {
+      "op": "pushint 3",
+      "defined_out": [
+        "3",
+        "maybe_value%0#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "maybe_value%0#0",
+        "3"
+      ]
+    },
+    "953": {
+      "op": "==",
+      "defined_out": [
+        "tenant_amount#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%0#1"
+      ]
+    },
+    "954": {
+      "error": "Escrow is not DISPUTED",
+      "op": "assert // Escrow is not DISPUTED",
+      "stack_out": [
+        "tenant_amount#0"
+      ]
+    },
+    "955": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tenant_amount#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%1#1"
+      ]
+    },
+    "957": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%1#1",
+        "0"
+      ]
+    },
+    "958": {
+      "op": "bytec 7 // \"arbiter\"",
+      "defined_out": [
+        "\"arbiter\"",
+        "0",
+        "tenant_amount#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%1#1",
+        "0",
+        "\"arbiter\""
+      ]
+    },
+    "960": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tenant_amount#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%1#1",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "961": {
+      "error": "check self.arbiter exists",
+      "op": "assert // check self.arbiter exists",
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%1#1",
+        "maybe_value%1#0"
+      ]
+    },
+    "962": {
+      "op": "==",
+      "defined_out": [
+        "tenant_amount#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "tmp%2#0"
+      ]
+    },
+    "963": {
+      "error": "Only arbiter can resolve dispute",
+      "op": "assert // Only arbiter can resolve dispute",
+      "stack_out": [
+        "tenant_amount#0"
+      ]
+    },
+    "964": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tenant_amount#0",
+        "0"
+      ]
+    },
+    "965": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "966": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%2#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "967": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0"
+      ]
+    },
+    "968": {
+      "op": "dup2",
+      "defined_out": [
+        "amount#0",
+        "amount#0 (copy)",
+        "tenant_amount#0",
+        "tenant_amount#0 (copy)"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0",
+        "tenant_amount#0 (copy)",
+        "amount#0 (copy)"
+      ]
+    },
+    "969": {
+      "op": "<=",
+      "defined_out": [
+        "amount#0",
+        "tenant_amount#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0",
+        "tmp%3#0"
+      ]
+    },
+    "970": {
+      "error": "Tenant amount exceeds funded amount",
+      "op": "assert // Tenant amount exceeds funded amount",
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0"
+      ]
+    },
+    "971": {
+      "op": "dig 1",
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0",
+        "tenant_amount#0 (copy)"
+      ]
+    },
+    "973": {
+      "op": "-",
+      "defined_out": [
+        "landlord_amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0"
+      ]
+    },
+    "974": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"funded_amount\""
+      ]
+    },
+    "975": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"funded_amount\"",
+        "0"
+      ]
+    },
+    "976": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0"
+      ]
+    },
+    "977": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"status\""
+      ]
+    },
+    "978": {
+      "op": "pushint 6",
+      "defined_out": [
+        "\"status\"",
+        "6",
+        "landlord_amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"status\"",
+        "6"
+      ]
+    },
+    "980": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0"
+      ]
+    },
+    "981": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "0"
+      ]
+    },
+    "982": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "landlord_amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "983": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "landlord_amount#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "984": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "985": {
+      "op": "uncover 2",
+      "stack_out": [
+        "landlord_amount#0",
+        "maybe_value%3#0",
+        "tenant_amount#0"
+      ]
+    },
+    "987": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": [
+        "landlord_amount#0"
+      ]
+    },
+    "990": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "landlord_amount#0",
+        "0"
+      ]
+    },
+    "991": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "0",
+        "landlord_amount#0"
+      ],
+      "stack_out": [
+        "landlord_amount#0",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "992": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "landlord_amount#0",
+        "maybe_exists%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "landlord_amount#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "993": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "landlord_amount#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "994": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%4#0",
+        "landlord_amount#0"
+      ]
+    },
+    "995": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": []
+    },
+    "998": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "999": {
+      "op": "return",
+      "stack_out": []
+    },
+    "1000": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.resolve_stalled_dispute[routing]",
+      "params": {},
+      "block": "resolve_stalled_dispute",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "1001": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "1002": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "1003": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "1004": {
+      "op": "pushint 3",
+      "defined_out": [
+        "3",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "3"
+      ]
+    },
+    "1006": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1007": {
+      "error": "Escrow is not DISPUTED",
+      "op": "assert // Escrow is not DISPUTED",
+      "stack_out": []
+    },
+    "1008": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "1010": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "1011": {
+      "op": "bytec 4 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "0",
+        "\"deadline\""
+      ]
+    },
+    "1013": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "1014": {
+      "error": "check self.deadline exists",
+      "op": "assert // check self.deadline exists",
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "1015": {
+      "op": ">",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "1016": {
+      "error": "Dispute resolution window still open",
+      "op": "assert // Dispute resolution window still open",
+      "stack_out": []
+    },
+    "1017": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "1018": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "1019": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "amount#0",
+        "maybe_exists%2#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "1020": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "1021": {
+      "op": "dup",
+      "defined_out": [
+        "amount#0",
+        "amount#0 (copy)"
+      ],
+      "stack_out": [
+        "amount#0",
+        "amount#0 (copy)"
+      ]
+    },
+    "1022": {
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "2",
+        "amount#0",
+        "amount#0 (copy)"
+      ],
+      "stack_out": [
+        "amount#0",
+        "amount#0 (copy)",
+        "2"
+      ]
+    },
+    "1023": {
+      "op": "/",
+      "defined_out": [
+        "amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "tenant_amount#0"
+      ]
+    },
+    "1024": {
+      "op": "swap",
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0"
+      ]
+    },
+    "1025": {
+      "op": "dig 1",
+      "defined_out": [
+        "amount#0",
+        "tenant_amount#0",
+        "tenant_amount#0 (copy)"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "amount#0",
+        "tenant_amount#0 (copy)"
+      ]
+    },
+    "1027": {
+      "op": "-",
+      "defined_out": [
+        "landlord_amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0"
+      ]
+    },
+    "1028": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"funded_amount\""
+      ]
+    },
+    "1029": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"funded_amount\"",
+        "0"
+      ]
+    },
+    "1030": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0"
+      ]
+    },
+    "1031": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"status\""
+      ]
+    },
+    "1032": {
+      "op": "pushint 6",
+      "defined_out": [
+        "\"status\"",
+        "6",
+        "landlord_amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "\"status\"",
+        "6"
+      ]
+    },
+    "1034": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0"
+      ]
+    },
+    "1035": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "0"
+      ]
+    },
+    "1036": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "landlord_amount#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "1037": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "landlord_amount#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0",
+        "tenant_amount#0"
+      ],
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "1038": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "tenant_amount#0",
+        "landlord_amount#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "1039": {
+      "op": "uncover 2",
+      "stack_out": [
+        "landlord_amount#0",
+        "maybe_value%3#0",
+        "tenant_amount#0"
+      ]
+    },
+    "1041": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": [
+        "landlord_amount#0"
+      ]
+    },
+    "1044": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "landlord_amount#0",
+        "0"
+      ]
+    },
+    "1045": {
+      "op": "bytec_3 // \"landlord\"",
+      "defined_out": [
+        "\"landlord\"",
+        "0",
+        "landlord_amount#0"
+      ],
+      "stack_out": [
+        "landlord_amount#0",
+        "0",
+        "\"landlord\""
+      ]
+    },
+    "1046": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "landlord_amount#0",
+        "maybe_exists%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "landlord_amount#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "1047": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "landlord_amount#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "1048": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%4#0",
+        "landlord_amount#0"
+      ]
+    },
+    "1049": {
+      "callsub": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "op": "callsub _pay",
+      "stack_out": []
+    },
+    "1052": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "1053": {
+      "op": "return",
+      "stack_out": []
+    },
+    "1054": {
       "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.get_status[routing]",
       "params": {},
       "block": "get_status",
@@ -1567,7 +6368,7 @@
         "0"
       ]
     },
-    "421": {
+    "1055": {
       "op": "bytec_0 // \"status\"",
       "defined_out": [
         "\"status\"",
@@ -1578,365 +6379,81 @@
         "\"status\""
       ]
     },
-    "422": {
+    "1056": {
       "op": "app_global_get_ex",
       "defined_out": [
-        "exists#0",
-        "status#0"
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
       ],
       "stack_out": [
-        "status#0",
-        "exists#0"
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
       ]
     },
-    "423": {
-      "op": "bnz get_status_after_if_else@3",
+    "1057": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
       "stack_out": [
-        "status#0"
+        "maybe_value%0#0"
       ]
     },
-    "426": {
-      "op": "bytec 7 // 0x0008554e46554e444544",
-      "defined_out": [
-        "status#0",
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%0#0"
-      ]
-    },
-    "428": {
-      "block": "get_status_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_status@8",
-      "stack_in": [
-        "status#0",
-        "tmp%0#0"
-      ],
-      "op": "bytec 5 // 0x151f7c75",
-      "defined_out": [
-        "0x151f7c75"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%0#0",
-        "0x151f7c75"
-      ]
-    },
-    "430": {
-      "op": "swap",
-      "defined_out": [
-        "0x151f7c75",
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "0x151f7c75",
-        "tmp%0#0"
-      ]
-    },
-    "431": {
-      "op": "concat",
-      "defined_out": [
-        "tmp%1#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%1#0"
-      ]
-    },
-    "432": {
-      "op": "log",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "433": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "1"
-      ],
-      "stack_out": [
-        "status#0",
-        "1"
-      ]
-    },
-    "434": {
-      "op": "return",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "435": {
-      "block": "get_status_after_if_else@3",
-      "stack_in": [
-        "status#0"
-      ],
-      "op": "dup",
-      "defined_out": [
-        "status#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "status#0"
-      ]
-    },
-    "436": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "1",
-        "status#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "status#0",
-        "1"
-      ]
-    },
-    "437": {
-      "op": "==",
-      "defined_out": [
-        "status#0",
-        "tmp%1#1"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%1#1"
-      ]
-    },
-    "438": {
-      "op": "bz get_status_after_if_else@5",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "441": {
-      "op": "pushbytes 0x000646554e444544",
-      "defined_out": [
-        "status#0",
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%0#0"
-      ]
-    },
-    "451": {
-      "op": "b get_status_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_status@8"
-    },
-    "454": {
-      "block": "get_status_after_if_else@5",
-      "stack_in": [
-        "status#0"
-      ],
-      "op": "dup",
-      "defined_out": [
-        "status#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "status#0"
-      ]
-    },
-    "455": {
-      "op": "intc_2 // 2",
-      "defined_out": [
-        "2",
-        "status#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "status#0",
-        "2"
-      ]
-    },
-    "456": {
-      "op": "==",
-      "defined_out": [
-        "status#0",
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%3#0"
-      ]
-    },
-    "457": {
-      "op": "bz get_status_after_if_else@7",
-      "stack_out": [
-        "status#0"
-      ]
-    },
-    "460": {
-      "op": "pushbytes 0x00084449535055544544",
-      "defined_out": [
-        "status#0",
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%0#0"
-      ]
-    },
-    "472": {
-      "op": "b get_status_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_status@8"
-    },
-    "475": {
-      "block": "get_status_after_if_else@7",
-      "stack_in": [
-        "status#0"
-      ],
-      "op": "bytec 7 // 0x0008554e46554e444544",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "status#0",
-        "tmp%0#0"
-      ]
-    },
-    "477": {
-      "op": "b get_status_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_status@8"
-    },
-    "480": {
-      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.get_deposit_amount[routing]",
-      "params": {},
-      "block": "get_deposit_amount",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0"
-      ],
-      "stack_out": [
-        "0"
-      ]
-    },
-    "481": {
-      "op": "bytec_1 // \"deposit_amount\"",
-      "defined_out": [
-        "\"deposit_amount\"",
-        "0"
-      ],
-      "stack_out": [
-        "0",
-        "\"deposit_amount\""
-      ]
-    },
-    "482": {
-      "op": "app_global_get_ex",
-      "defined_out": [
-        "amount#0",
-        "exists#0"
-      ],
-      "stack_out": [
-        "amount#0",
-        "exists#0"
-      ]
-    },
-    "483": {
-      "op": "bnz get_deposit_amount_after_if_else@3",
-      "stack_out": [
-        "amount#0"
-      ]
-    },
-    "486": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "amount#0",
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "amount#0",
-        "tmp%0#0"
-      ]
-    },
-    "487": {
-      "block": "get_deposit_amount_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_deposit_amount@4",
-      "stack_in": [
-        "amount#0",
-        "tmp%0#0"
-      ],
+    "1058": {
       "op": "itob",
       "defined_out": [
         "aggregate%val_as_bytes%0#0"
       ],
       "stack_out": [
-        "amount#0",
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "488": {
-      "op": "bytec 5 // 0x151f7c75",
+    "1059": {
+      "op": "bytec 10 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "aggregate%val_as_bytes%0#0"
       ],
       "stack_out": [
-        "amount#0",
         "aggregate%val_as_bytes%0#0",
         "0x151f7c75"
       ]
     },
-    "490": {
+    "1061": {
       "op": "swap",
       "stack_out": [
-        "amount#0",
         "0x151f7c75",
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "491": {
+    "1062": {
       "op": "concat",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
-        "amount#0",
         "tmp%2#0"
       ]
     },
-    "492": {
+    "1063": {
       "op": "log",
-      "stack_out": [
-        "amount#0"
-      ]
+      "stack_out": []
     },
-    "493": {
+    "1064": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
       ],
       "stack_out": [
-        "amount#0",
         "1"
       ]
     },
-    "494": {
+    "1065": {
       "op": "return",
-      "stack_out": [
-        "amount#0"
-      ]
+      "stack_out": []
     },
-    "495": {
-      "block": "get_deposit_amount_after_if_else@3",
-      "stack_in": [
-        "amount#0"
-      ],
-      "op": "dup",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "amount#0",
-        "tmp%0#0"
-      ]
-    },
-    "496": {
-      "op": "b get_deposit_amount_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_deposit_amount@4"
-    },
-    "499": {
-      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.get_cid[routing]",
+    "1066": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow.get_state_summary[routing]",
       "params": {},
-      "block": "get_cid",
+      "block": "get_state_summary",
       "stack_in": [],
       "op": "intc_0 // 0",
       "defined_out": [
@@ -1946,121 +6463,998 @@
         "0"
       ]
     },
-    "500": {
-      "op": "bytec_3 // \"move_in_cid\"",
+    "1067": {
+      "op": "bytec_0 // \"status\"",
       "defined_out": [
-        "\"move_in_cid\"",
+        "\"status\"",
         "0"
       ],
       "stack_out": [
         "0",
-        "\"move_in_cid\""
+        "\"status\""
       ]
     },
-    "501": {
+    "1068": {
       "op": "app_global_get_ex",
       "defined_out": [
-        "cid#0",
-        "exists#0"
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
       ],
       "stack_out": [
-        "cid#0",
-        "exists#0"
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
       ]
     },
-    "502": {
-      "op": "bnz get_cid_after_if_else@3",
+    "1069": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
       "stack_out": [
-        "cid#0"
+        "maybe_value%0#0"
       ]
     },
-    "505": {
-      "op": "bytec 6 // 0x0000",
+    "1070": {
+      "op": "itob",
       "defined_out": [
-        "cid#0",
-        "tmp%0#0"
+        "aggregate%val_as_bytes%0#0"
       ],
       "stack_out": [
-        "cid#0",
-        "tmp%0#0"
+        "aggregate%val_as_bytes%0#0"
       ]
     },
-    "507": {
-      "block": "get_cid_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_cid@4",
-      "stack_in": [
-        "cid#0",
-        "tmp%0#0"
-      ],
-      "op": "bytec 5 // 0x151f7c75",
+    "1071": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0"
+      ]
+    },
+    "1072": {
+      "op": "bytec_3 // \"landlord\"",
       "defined_out": [
-        "0x151f7c75"
+        "\"landlord\"",
+        "0",
+        "aggregate%val_as_bytes%0#0"
       ],
       "stack_out": [
-        "cid#0",
-        "tmp%0#0",
-        "0x151f7c75"
+        "aggregate%val_as_bytes%0#0",
+        "0",
+        "\"landlord\""
       ]
     },
-    "509": {
+    "1073": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "1074": {
+      "error": "check self.landlord exists",
+      "op": "assert // check self.landlord exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "1075": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "0"
+      ]
+    },
+    "1076": {
+      "op": "bytec_2 // \"tenant\"",
+      "defined_out": [
+        "\"tenant\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "0",
+        "\"tenant\""
+      ]
+    },
+    "1077": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_exists%2#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "1078": {
+      "error": "check self.tenant exists",
+      "op": "assert // check self.tenant exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "1079": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "0"
+      ]
+    },
+    "1080": {
+      "op": "bytec 7 // \"arbiter\"",
+      "defined_out": [
+        "\"arbiter\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "0",
+        "\"arbiter\""
+      ]
+    },
+    "1082": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_exists%3#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "1083": {
+      "error": "check self.arbiter exists",
+      "op": "assert // check self.arbiter exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "1084": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "0"
+      ]
+    },
+    "1085": {
+      "op": "bytec 8 // \"deposit_amount\"",
+      "defined_out": [
+        "\"deposit_amount\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "0",
+        "\"deposit_amount\""
+      ]
+    },
+    "1087": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_exists%4#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "1088": {
+      "error": "check self.deposit_amount exists",
+      "op": "assert // check self.deposit_amount exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "1089": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "1090": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "0"
+      ]
+    },
+    "1091": {
+      "op": "bytec_1 // \"funded_amount\"",
+      "defined_out": [
+        "\"funded_amount\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "0",
+        "\"funded_amount\""
+      ]
+    },
+    "1092": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_exists%5#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%5#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "1093": {
+      "error": "check self.funded_amount exists",
+      "op": "assert // check self.funded_amount exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "1094": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "1095": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "0"
+      ]
+    },
+    "1096": {
+      "op": "bytec 6 // \"lease_end\"",
+      "defined_out": [
+        "\"lease_end\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "0",
+        "\"lease_end\""
+      ]
+    },
+    "1098": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_exists%6#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%6#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%6#0",
+        "maybe_exists%6#0"
+      ]
+    },
+    "1099": {
+      "error": "check self.lease_end exists",
+      "op": "assert // check self.lease_end exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%6#0"
+      ]
+    },
+    "1100": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ]
+    },
+    "1101": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "0"
+      ]
+    },
+    "1102": {
+      "op": "bytec 5 // \"deduction\"",
+      "defined_out": [
+        "\"deduction\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "0",
+        "\"deduction\""
+      ]
+    },
+    "1104": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "maybe_exists%7#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%7#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "maybe_value%7#0",
+        "maybe_exists%7#0"
+      ]
+    },
+    "1105": {
+      "error": "check self.deduction exists",
+      "op": "assert // check self.deduction exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "maybe_value%7#0"
+      ]
+    },
+    "1106": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0"
+      ]
+    },
+    "1107": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "0"
+      ]
+    },
+    "1108": {
+      "op": "bytec 4 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "0",
+        "\"deadline\""
+      ]
+    },
+    "1110": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "maybe_exists%8#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%8#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "maybe_value%8#0",
+        "maybe_exists%8#0"
+      ]
+    },
+    "1111": {
+      "error": "check self.deadline exists",
+      "op": "assert // check self.deadline exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "maybe_value%8#0"
+      ]
+    },
+    "1112": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0"
+      ]
+    },
+    "1113": {
+      "op": "uncover 8",
+      "stack_out": [
+        "maybe_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "1115": {
+      "op": "uncover 8",
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "1117": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%1#0"
+      ]
+    },
+    "1118": {
+      "op": "uncover 7",
+      "stack_out": [
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%1#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "1120": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "1121": {
+      "op": "uncover 6",
+      "stack_out": [
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "1123": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%3#0"
+      ]
+    },
+    "1124": {
+      "op": "uncover 5",
+      "stack_out": [
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "1126": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%4#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%4#0"
+      ]
+    },
+    "1127": {
+      "op": "uncover 4",
+      "stack_out": [
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%4#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "1129": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%5#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%5#0"
+      ]
+    },
+    "1130": {
+      "op": "uncover 3",
+      "stack_out": [
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%5#0",
+        "aggregate%val_as_bytes%3#0"
+      ]
+    },
+    "1132": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%6#0",
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%4#0",
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%6#0"
+      ]
+    },
+    "1133": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%6#0",
+        "aggregate%val_as_bytes%4#0"
+      ]
+    },
+    "1135": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%7#0",
+        "aggregate%val_as_bytes%5#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%5#0",
+        "aggregate%head%7#0"
+      ]
+    },
+    "1136": {
       "op": "swap",
-      "defined_out": [
-        "0x151f7c75",
-        "tmp%0#0"
-      ],
       "stack_out": [
-        "cid#0",
-        "0x151f7c75",
-        "tmp%0#0"
+        "aggregate%head%7#0",
+        "aggregate%val_as_bytes%5#0"
       ]
     },
-    "510": {
+    "1137": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%8#0"
+      ],
+      "stack_out": [
+        "aggregate%head%8#0"
+      ]
+    },
+    "1138": {
+      "op": "bytec 10 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%head%8#0"
+      ],
+      "stack_out": [
+        "aggregate%head%8#0",
+        "0x151f7c75"
+      ]
+    },
+    "1140": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%head%8#0"
+      ]
+    },
+    "1141": {
       "op": "concat",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
-        "cid#0",
         "tmp%1#0"
       ]
     },
-    "511": {
+    "1142": {
       "op": "log",
-      "stack_out": [
-        "cid#0"
-      ]
+      "stack_out": []
     },
-    "512": {
+    "1143": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
       ],
       "stack_out": [
-        "cid#0",
         "1"
       ]
     },
-    "513": {
+    "1144": {
       "op": "return",
-      "stack_out": [
-        "cid#0"
-      ]
+      "stack_out": []
     },
-    "514": {
-      "block": "get_cid_after_if_else@3",
-      "stack_in": [
-        "cid#0"
-      ],
-      "op": "dup",
+    "1145": {
+      "subroutine": "smart_contracts.fianza_escrow.contract.FianzaEscrow._pay",
+      "params": {
+        "receiver#0": "bytes",
+        "amount#0": "uint64"
+      },
+      "block": "_pay",
+      "stack_in": [],
+      "op": "proto 2 0"
+    },
+    "1148": {
+      "op": "frame_dig -1",
       "defined_out": [
-        "tmp%0#0"
+        "amount#0 (copy)"
       ],
       "stack_out": [
-        "cid#0",
-        "tmp%0#0"
+        "amount#0 (copy)"
       ]
     },
-    "515": {
-      "op": "b get_cid_after_inlined_smart_contracts.fianza_escrow.contract.FianzaEscrow.get_cid@4"
+    "1150": {
+      "op": "bz _pay_after_if_else@3",
+      "stack_out": []
+    },
+    "1153": {
+      "op": "itxn_begin"
+    },
+    "1154": {
+      "op": "frame_dig -1",
+      "stack_out": [
+        "amount#0 (copy)"
+      ]
+    },
+    "1156": {
+      "op": "itxn_field Amount",
+      "stack_out": []
+    },
+    "1158": {
+      "op": "frame_dig -2",
+      "defined_out": [
+        "receiver#0 (copy)"
+      ],
+      "stack_out": [
+        "receiver#0 (copy)"
+      ]
+    },
+    "1160": {
+      "op": "itxn_field Receiver",
+      "stack_out": []
+    },
+    "1162": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "pay"
+      ],
+      "stack_out": [
+        "pay"
+      ]
+    },
+    "1163": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "1165": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "1166": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "1168": {
+      "op": "itxn_submit"
+    },
+    "1169": {
+      "block": "_pay_after_if_else@3",
+      "stack_in": [],
+      "retsub": true,
+      "op": "retsub"
     }
   }
 }
