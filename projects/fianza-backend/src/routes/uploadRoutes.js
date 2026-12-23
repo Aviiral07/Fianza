@@ -1,6 +1,6 @@
 const express = require('express');
 const multer = require('multer');
-const cloudinary = require('../config/cloudinary');
+const { getCloudinary } = require('../config/cloudinary');
 const { protect } = require('../middleware/authMiddleware');
 const imageUpload = require('../middleware/imageUpload');
 
@@ -30,6 +30,7 @@ router.post(
     }
 
     try {
+      const cloudinary = getCloudinary();
       const image = await new Promise((resolve, reject) => {
         const stream = cloudinary.uploader.upload_stream(
           { folder: 'fianza/property-evidence', resource_type: 'image' },

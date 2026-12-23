@@ -1,19 +1,23 @@
 const cloudinary = require('cloudinary').v2;
+const AppError = require('../utils/AppError');
+const { getConfig } = require('./env');
 
-const credentials = {
-  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
-  api_key: process.env.CLOUDINARY_API_KEY,
-  api_secret: process.env.CLOUDINARY_API_SECRET,
-};
+let configured = false;
 
-const missingCredentials = Object.entries(credentials)
-  .filter(([, value]) => !value)
-  .map(([key]) => key);
-
-if (missingCredentials.length > 0) {
-  throw new Error(`Missing Cloudinary configuration: ${missingCredentials.join(', ')}`);
+function getCloudinary() {
+  const { cloudinary: cfg } = getConfig();
+  if (!cfg.cloudName || !cfg.apiKey || !cfg.apiSecret) {
+    throw new AppError(503, 'Image upload service is not configured');
+  }
+  if (!configured) {
+    cloudinary.config({
+      cloud_name: cfg.cloudName,
+      api_key: cfg.apiKey,
+      api_secret: cfg.apiSecret,
+    });
+    configured = true;
+  }
+  return cloudinary;
 }
 
-cloudinary.config(credentials);
-
-module.exports = cloudinary;
+module.exports = { getCloudinary };

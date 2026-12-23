@@ -1,6 +1,6 @@
 # Fianza Progress
 
-- Phase: 2 (Backend Core)
-- Done: Phase 1 complete (contract.py rewritten, orphan TEAL/arc56 & fianza_escrow_fixed.py removed, deploy_config.py fixed, 20 pytest tests passing, algokit build passing)
-- Next: Restructure backend, env validation, security middleware, auth, wallet link, node:test unit tests
+- Phase: 3 (Backend Domain)
+- Done: Phase 1 (contract + 20 pytest), Phase 2 (backend core, env, security, auth, wallet link, node --check + 5 node:test)
+- Next: Agreements, Evidence + image sniffing + digest, AI DamageReport, tests, .env.example, backend README
 - Blockers: None

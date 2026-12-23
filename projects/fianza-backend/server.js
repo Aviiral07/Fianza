@@ -1,43 +1,35 @@
 require('dotenv').config();
-const express = require('express');
-const cors = require('cors');
-const cookieParser = require('cookie-parser');
 const mongoose = require('mongoose');
-
-const authRoutes = require('./src/routes/authRoutes');
-const uploadRoutes = require('./src/routes/uploadRoutes');
-
-const app = express();
-const PORT = process.env.PORT || 5000;
-
-app.use(
-  cors({
-    origin: process.env.CORS_ORIGIN || 'http://localhost:5173',
-    credentials: true,
-  })
-);
-app.use(express.json());
-app.use(cookieParser());
-
-app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: 'Fianza backend is running' });
-});
-
-app.use('/api/auth', authRoutes);
-app.use('/api/uploads', uploadRoutes);
+const { getConfig } = require('./src/config/env');
+const { connectDB } = require('./src/config/db');
+const { createApp } = require('./src/app');
 
 const startServer = async () => {
-  try {
-    await mongoose.connect(process.env.MONGO_URI);
-    console.log('MongoDB connected successfully');
+  const config = getConfig();
+  await connectDB(config.mongoUri);
+  console.log('MongoDB connected successfully');
 
-    app.listen(PORT, () => {
-      console.log(`Server running on http://localhost:${PORT}`);
+  const app = createApp();
+  const server = app.listen(config.port, () => {
+    console.log(`Server running on http://localhost:${config.port}`);
+  });
+
+  const shutdown = (signal) => {
+    console.log(`Received ${signal}, shutting down gracefully...`);
+    server.close(async () => {
+      try {
+        await mongoose.connection.close();
+      } finally {
+        process.exit(0);
+      }
     });
-  } catch (error) {
-    console.error('MongoDB connection failed:', error.message);
-    process.exit(1);
-  }
+  };
+
+  process.on('SIGINT', () => shutdown('SIGINT'));
+  process.on('SIGTERM', () => shutdown('SIGTERM'));
 };
 
-startServer();
+startServer().catch((error) => {
+  console.error('Startup failed:', error.message);
+  process.exit(1);
+});

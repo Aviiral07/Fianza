@@ -1,27 +1,30 @@
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
+const { getConfig } = require('../config/env');
 
 const protect = async (req, res, next) => {
   try {
-    let token = req.cookies.token;
+    let token = req.cookies && req.cookies.token;
 
-    if (!token && req.headers.authorization) {
-      token = req.headers.authorization.split(' ')[1];
+    if (!token && req.headers.authorization && req.headers.authorization.startsWith('Bearer ')) {
+      token = req.headers.authorization.slice(7).trim();
     }
 
     if (!token) {
       return res.status(401).json({ message: 'Not authorized, no token' });
     }
 
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
-    req.user = await User.findById(decoded.id).select('-password');
+    const { jwtSecret } = getConfig();
+    const decoded = jwt.verify(token, jwtSecret);
+    const user = await User.findById(decoded.id).select('-password');
 
-    if (!req.user) {
-      return res.status(401).json({ message: 'User not found' });
+    if (!user || decoded.tokenVersion !== user.tokenVersion) {
+      return res.status(401).json({ message: 'Not authorized, token invalid' });
     }
 
-    next();
-  } catch (error) {
+    req.user = user;
+    return next();
+  } catch {
     return res.status(401).json({ message: 'Not authorized, token failed' });
   }
 };

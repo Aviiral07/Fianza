@@ -7,6 +7,7 @@ const userSchema = new mongoose.Schema(
       type: String,
       required: true,
       trim: true,
+      maxlength: 100,
     },
     email: {
       type: String,
@@ -18,7 +19,23 @@ const userSchema = new mongoose.Schema(
     password: {
       type: String,
       required: true,
-      minlength: 6,
+    },
+    role: {
+      type: String,
+      enum: ['tenant', 'landlord', 'arbiter'],
+      default: 'tenant',
+      required: true,
+    },
+    tokenVersion: {
+      type: Number,
+      default: 0,
+      required: true,
+    },
+    walletAddress: {
+      type: String,
+      unique: true,
+      sparse: true,
+      trim: true,
     },
   },
   {
@@ -30,14 +47,13 @@ userSchema.pre('save', async function (next) {
   if (!this.isModified('password')) {
     return next();
   }
-
   const salt = await bcrypt.genSalt(10);
   this.password = await bcrypt.hash(this.password, salt);
   next();
 });
 
 userSchema.methods.matchPassword = async function (inputPassword) {
-  return await bcrypt.compare(inputPassword, this.password);
+  return bcrypt.compare(inputPassword, this.password);
 };
 
 module.exports = mongoose.model('User', userSchema);
