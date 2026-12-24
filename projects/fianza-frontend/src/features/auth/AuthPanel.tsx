@@ -4,6 +4,8 @@ import { FianzaUser } from '../../types/fianza'
 
 interface AuthPanelProps {
   user: FianzaUser | null
+  sessionError?: boolean
+  onRetry?: () => void
   onAuthenticated: (user: FianzaUser) => void
   onLogout: () => void
   onNotify: (msg: string, variant?: 'success' | 'error' | 'info') => void
@@ -11,6 +13,8 @@ interface AuthPanelProps {
 
 export const AuthPanel: React.FC<AuthPanelProps> = ({
   user,
+  sessionError = false,
+  onRetry,
   onAuthenticated,
   onLogout,
   onNotify,
@@ -66,6 +70,16 @@ export const AuthPanel: React.FC<AuthPanelProps> = ({
 
   return (
     <div className="card bg-base-100 shadow-md border border-base-300 max-w-md mx-auto p-6">
+      {sessionError && (
+        <div role="alert" className="alert alert-error text-xs py-2 mb-4 flex justify-between items-center">
+          <span>Unable to reach backend server.</span>
+          {onRetry && (
+            <button type="button" className="btn btn-xs btn-outline" onClick={onRetry}>
+              Retry
+            </button>
+          )}
+        </div>
+      )}
       <div className="tabs tabs-boxed mb-4" role="tablist">
         <button
           type="button"

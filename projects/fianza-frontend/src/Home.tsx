@@ -8,12 +8,13 @@ import { EvidencePanel } from './features/evidence/EvidencePanel'
 import { EscrowPanel } from './features/escrow/EscrowPanel'
 import { SettlementPanel } from './features/settlement/SettlementPanel'
 import { Agreement, FianzaUser } from './types/fianza'
-import { apiFetch } from './utils/api'
+import { ApiError, apiFetch } from './utils/api'
 import { DashboardTab, getDefaultDashboardTab } from './utils/roles'
 
 export default function Home() {
   const [user, setUser] = useState<FianzaUser | null>(null)
   const [authChecked, setAuthChecked] = useState(false)
+  const [sessionError, setSessionError] = useState(false)
   const [agreements, setAgreements] = useState<Agreement[]>([])
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [activeTab, setActiveTab] = useState<DashboardTab>('tenant')
@@ -42,15 +43,25 @@ export default function Home() {
     }
   }
 
-  useEffect(() => {
+  const checkSession = () => {
+    setAuthChecked(false)
+    setSessionError(false)
     apiFetch<{ user: FianzaUser }>('/auth/me')
       .then((res) => {
         setUser(res.user)
         setActiveTab(getDefaultDashboardTab(res.user.role))
         return loadAgreements()
       })
-      .catch(() => {})
+      .catch((err) => {
+        if (!(err instanceof ApiError)) {
+          setSessionError(true)
+        }
+      })
       .finally(() => setAuthChecked(true))
+  }
+
+  useEffect(() => {
+    checkSession()
   }, [])
 
   const selectedAgreement = agreements.find((a) => a._id === selectedId) || null
@@ -137,8 +148,11 @@ export default function Home() {
         ) : (
           <AuthPanel
             user={user}
+            sessionError={sessionError}
+            onRetry={checkSession}
             onAuthenticated={(u) => {
               setUser(u)
+              setSessionError(false)
               setActiveTab(getDefaultDashboardTab(u.role))
               loadAgreements().catch(() => {})
             }}

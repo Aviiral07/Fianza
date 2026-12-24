@@ -1,6 +1,6 @@
-# Fianza Progress
+# Fianza Fix Pass
 
-- Phase: Complete (1-5)
-- Done: All 5 phases implemented, tested, and committed; all 3 CI gates verified locally
-- Next: Owner deploys new contract to TestNet and sets VITE_APP_ID / VITE_API_URL
+- Task: T2 (Wallet link signedTxn fallback)
+- Done: T1 (Home.tsx distinguishes fetch TypeError vs 401, AuthPanel sessionError+Retry, vitest 7/7)
+- Next: Add algosdk signedTxn fallback to backend & WalletLinkPanel.tsx
 - Blockers: None

@@ -1,5 +1,13 @@
 import { getFrontendEnv } from '../config/env'
 
+export class ApiError extends Error {
+  status: number
+  constructor(status: number, message: string) {
+    super(message)
+    this.status = status
+  }
+}
+
 export async function apiFetch<T = unknown>(
   path: string,
   options: RequestInit = {}
@@ -18,7 +26,7 @@ export async function apiFetch<T = unknown>(
 
   const data = await res.json().catch(() => ({}))
   if (!res.ok) {
-    throw new Error(data.message || `Request failed (${res.status})`)
+    throw new ApiError(res.status, data.message || `Request failed (${res.status})`)
   }
   return data as T
 }
