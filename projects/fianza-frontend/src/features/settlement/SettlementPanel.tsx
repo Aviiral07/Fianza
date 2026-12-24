@@ -227,7 +227,7 @@ export const SettlementPanel: React.FC<SettlementPanelProps> = ({
             )
           }
         >
-          Claim Unanswered (After 7-Day Window)
+          Claim Unanswered (After 14-Day Window)
         </button>
       )}
 

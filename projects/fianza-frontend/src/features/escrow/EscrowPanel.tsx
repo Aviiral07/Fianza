@@ -234,6 +234,56 @@ export const EscrowPanel: React.FC<EscrowPanelProps> = ({
             Claim After Grace
           </button>
         )}
+
+        {user.role === 'landlord' && statusNum === 0 && summary && (
+          <button
+            type="button"
+            disabled={busy || !activeAddress}
+            className="btn btn-sm btn-error btn-outline"
+            onClick={() =>
+              setConfirmAction({
+                title: 'Cancel Unfunded Escrow',
+                amountAlgo: '0',
+                recipient: `Escrow App #${appId.toString()}`,
+                run: async () => {
+                  const { client } = getClient()
+                  await client.send.cancelUnfunded({ args: {} })
+                  onNotify('Unfunded escrow cancelled', 'success')
+                },
+              })
+            }
+          >
+            Cancel Unfunded
+          </button>
+        )}
+
+        {user.role === 'landlord' &&
+          statusNum !== null &&
+          [4, 5, 6, 7, 8].includes(statusNum) &&
+          summary && (
+            <button
+              type="button"
+              disabled={busy || !activeAddress}
+              className="btn btn-sm btn-error"
+              onClick={() =>
+                setConfirmAction({
+                  title: 'Delete Closed Escrow App & Reclaim Reserve',
+                  amountAlgo: 'Remaining reserve balance',
+                  recipient: summary.landlord,
+                  run: async () => {
+                    const { client } = getClient()
+                    await client.send.delete.bare({
+                      extraFee: microAlgo(1000),
+                    })
+                    setSummary(null)
+                    onNotify('Escrow app deleted and remaining balance closed to landlord', 'success')
+                  },
+                })
+              }
+            >
+              Delete App &amp; Reclaim Reserve
+            </button>
+          )}
       </div>
 
       {confirmAction && (

@@ -74,4 +74,5 @@ export const ESCROW_STATUS_LABELS: Record<number, string> = {
   5: 'PARTIALLY_REFUNDED',
   6: 'RESOLVED',
   7: 'CLAIMED',
+  8: 'CANCELLED',
 }

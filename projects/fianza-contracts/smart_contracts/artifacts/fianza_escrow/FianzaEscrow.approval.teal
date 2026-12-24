@@ -3,148 +3,298 @@
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
-    intcblock 0 1 32 2 2592000
-    bytecblock "status" "funded_amount" "tenant" "landlord" "deadline" "deduction" "lease_end" "arbiter" "deposit_amount" "move_in_hash" 0x151f7c75
-    // smart_contracts/fianza_escrow/contract.py:60
+    intcblock 0 1 8 32 2592000
+    bytecblock "status" "funded_amount" "landlord" "tenant" "deadline" "deduction" "lease_end" "arbiter" "deposit_amount" "move_in_hash" 0x151f7c75
+    pushbytes ""
+    // smart_contracts/fianza_escrow/contract.py:61
     // class FianzaEscrow(ARC4Contract):
+    txn NumAppArgs
+    bz main_delete_application@24
     txn OnCompletion
     !
     assert
     txn ApplicationID
-    bz main_create_NoOp@18
-    pushbytess 0x8cf7e403 0xe3039691 0xb38b4eb2 0x2bb13302 0xdbfc86f9 0xb0600494 0x67bf007c 0x9bc3b860 0x1a426d90 0x70f84a75 0x29a2dd5a 0xbd65b495 // method "fund_deposit(pay)void", method "store_move_in_hash(byte[32])void", method "release_full()void", method "propose_settlement(uint64,byte[32])void", method "accept_settlement()void", method "dispute_settlement(byte[32])void", method "claim_unanswered()void", method "claim_after_grace()void", method "arbiter_resolve(uint64)void", method "resolve_stalled_dispute()void", method "get_status()uint64", method "get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64)"
+    bz main_create_NoOp@20
+    pushbytess 0x8cf7e403 0xf4e2e0d3 0xe3039691 0xb38b4eb2 0x2bb13302 0xdbfc86f9 0xb0600494 0x67bf007c 0x9bc3b860 0x1a426d90 0x70f84a75 0x29a2dd5a 0xbd65b495 // method "fund_deposit(pay)void", method "cancel_unfunded()void", method "store_move_in_hash(byte[32])void", method "release_full()void", method "propose_settlement(uint64,byte[32])void", method "accept_settlement()void", method "dispute_settlement(byte[32])void", method "claim_unanswered()void", method "claim_after_grace()void", method "arbiter_resolve(uint64)void", method "resolve_stalled_dispute()void", method "get_status()uint64", method "get_state_summary()(uint64,address,address,address,uint64,uint64,uint64,uint64,uint64)"
     txna ApplicationArgs 0
-    match fund_deposit store_move_in_hash release_full propose_settlement accept_settlement dispute_settlement claim_unanswered claim_after_grace arbiter_resolve resolve_stalled_dispute get_status get_state_summary
+    match fund_deposit cancel_unfunded store_move_in_hash release_full propose_settlement accept_settlement dispute_settlement claim_unanswered claim_after_grace arbiter_resolve resolve_stalled_dispute get_status get_state_summary
     err
 
-main_create_NoOp@18:
-    // smart_contracts/fianza_escrow/contract.py:60
+main_create_NoOp@20:
+    // smart_contracts/fianza_escrow/contract.py:61
     // class FianzaEscrow(ARC4Contract):
     pushbytes 0xaf090014 // method "create_agreement(address,address,uint64,uint64)void"
     txna ApplicationArgs 0
     match create_agreement
     err
 
+main_delete_application@24:
+    // smart_contracts/fianza_escrow/contract.py:134
+    // @arc4.baremethod(allow_actions=["DeleteApplication"])
+    txn OnCompletion
+    pushint 5 // DeleteApplication
+    ==
+    txn ApplicationID
+    &&
+    assert
+    // smart_contracts/fianza_escrow/contract.py:136
+    // assert Txn.sender == self.landlord.value, "Only landlord can delete escrow"
+    txn Sender
+    intc_0 // 0
+    bytec_2 // "landlord"
+    app_global_get_ex
+    assert // check self.landlord exists
+    ==
+    assert // Only landlord can delete escrow
+    // smart_contracts/fianza_escrow/contract.py:137
+    // s = self.status.value
+    intc_0 // 0
+    bytec_0 // "status"
+    app_global_get_ex
+    swap
+    dup
+    cover 2
+    bury 3
+    assert // check self.status exists
+    // smart_contracts/fianza_escrow/contract.py:139
+    // s == UInt64(CANCELLED)
+    intc_2 // 8
+    ==
+    // smart_contracts/fianza_escrow/contract.py:139-143
+    // s == UInt64(CANCELLED)
+    // or s == UInt64(RELEASED)
+    // or s == UInt64(PARTIALLY_REFUNDED)
+    // or s == UInt64(RESOLVED)
+    // or s == UInt64(CLAIMED)
+    bnz main_bool_true@30
+    // smart_contracts/fianza_escrow/contract.py:140
+    // or s == UInt64(RELEASED)
+    dup
+    pushint 4
+    ==
+    // smart_contracts/fianza_escrow/contract.py:139-143
+    // s == UInt64(CANCELLED)
+    // or s == UInt64(RELEASED)
+    // or s == UInt64(PARTIALLY_REFUNDED)
+    // or s == UInt64(RESOLVED)
+    // or s == UInt64(CLAIMED)
+    bnz main_bool_true@30
+    // smart_contracts/fianza_escrow/contract.py:141
+    // or s == UInt64(PARTIALLY_REFUNDED)
+    dup
+    pushint 5
+    ==
+    // smart_contracts/fianza_escrow/contract.py:139-143
+    // s == UInt64(CANCELLED)
+    // or s == UInt64(RELEASED)
+    // or s == UInt64(PARTIALLY_REFUNDED)
+    // or s == UInt64(RESOLVED)
+    // or s == UInt64(CLAIMED)
+    bnz main_bool_true@30
+    // smart_contracts/fianza_escrow/contract.py:142
+    // or s == UInt64(RESOLVED)
+    dup
+    pushint 6
+    ==
+    // smart_contracts/fianza_escrow/contract.py:139-143
+    // s == UInt64(CANCELLED)
+    // or s == UInt64(RELEASED)
+    // or s == UInt64(PARTIALLY_REFUNDED)
+    // or s == UInt64(RESOLVED)
+    // or s == UInt64(CLAIMED)
+    bnz main_bool_true@30
+    // smart_contracts/fianza_escrow/contract.py:143
+    // or s == UInt64(CLAIMED)
+    dup
+    pushint 7
+    ==
+    // smart_contracts/fianza_escrow/contract.py:139-143
+    // s == UInt64(CANCELLED)
+    // or s == UInt64(RELEASED)
+    // or s == UInt64(PARTIALLY_REFUNDED)
+    // or s == UInt64(RESOLVED)
+    // or s == UInt64(CLAIMED)
+    bz main_bool_false@31
+
+main_bool_true@30:
+    intc_1 // 1
+
+main_bool_merge@32:
+    // smart_contracts/fianza_escrow/contract.py:138-144
+    // assert (
+    //     s == UInt64(CANCELLED)
+    //     or s == UInt64(RELEASED)
+    //     or s == UInt64(PARTIALLY_REFUNDED)
+    //     or s == UInt64(RESOLVED)
+    //     or s == UInt64(CLAIMED)
+    // ), "Escrow cannot be deleted in current state"
+    assert // Escrow cannot be deleted in current state
+    // smart_contracts/fianza_escrow/contract.py:145-150
+    // itxn.Payment(
+    //     receiver=self.landlord.value,
+    //     amount=UInt64(0),
+    //     close_remainder_to=self.landlord.value,
+    //     fee=0,
+    // ).submit()
+    itxn_begin
+    // smart_contracts/fianza_escrow/contract.py:146
+    // receiver=self.landlord.value,
+    intc_0 // 0
+    bytec_2 // "landlord"
+    app_global_get_ex
+    assert // check self.landlord exists
+    dup
+    itxn_field CloseRemainderTo
+    // smart_contracts/fianza_escrow/contract.py:147
+    // amount=UInt64(0),
+    intc_0 // 0
+    itxn_field Amount
+    itxn_field Receiver
+    // smart_contracts/fianza_escrow/contract.py:145
+    // itxn.Payment(
+    intc_1 // pay
+    itxn_field TypeEnum
+    // smart_contracts/fianza_escrow/contract.py:149
+    // fee=0,
+    intc_0 // 0
+    itxn_field Fee
+    // smart_contracts/fianza_escrow/contract.py:145-150
+    // itxn.Payment(
+    //     receiver=self.landlord.value,
+    //     amount=UInt64(0),
+    //     close_remainder_to=self.landlord.value,
+    //     fee=0,
+    // ).submit()
+    itxn_submit
+    // smart_contracts/fianza_escrow/contract.py:134
+    // @arc4.baremethod(allow_actions=["DeleteApplication"])
+    intc_1 // 1
+    return
+
+main_bool_false@31:
+    intc_0 // 0
+    b main_bool_merge@32
+
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.create_agreement[routing]() -> void:
 create_agreement:
-    // smart_contracts/fianza_escrow/contract.py:77
+    // smart_contracts/fianza_escrow/contract.py:78
     // @arc4.abimethod(create="require")
     txna ApplicationArgs 1
     dup
     len
-    intc_2 // 32
+    intc_3 // 32
     ==
     assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>
     txna ApplicationArgs 2
     dup
     len
-    intc_2 // 32
+    intc_3 // 32
     ==
     assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>
     txna ApplicationArgs 3
     dup
     len
-    pushint 8
+    intc_2 // 8
     ==
     assert // invalid number of bytes for arc4.uint64
     btoi
     txna ApplicationArgs 4
     dup
     len
-    pushint 8
+    intc_2 // 8
     ==
     assert // invalid number of bytes for arc4.uint64
     btoi
-    // smart_contracts/fianza_escrow/contract.py:85
+    // smart_contracts/fianza_escrow/contract.py:86
     // landlord = Txn.sender
     txn Sender
-    // smart_contracts/fianza_escrow/contract.py:86
+    // smart_contracts/fianza_escrow/contract.py:87
     // assert tenant != Global.zero_address, "Tenant cannot be zero address"
     dig 4
     global ZeroAddress
     !=
     assert // Tenant cannot be zero address
-    // smart_contracts/fianza_escrow/contract.py:87
+    // smart_contracts/fianza_escrow/contract.py:88
     // assert arbiter != Global.zero_address, "Arbiter cannot be zero address"
     dig 3
     global ZeroAddress
     !=
     assert // Arbiter cannot be zero address
-    // smart_contracts/fianza_escrow/contract.py:88
+    // smart_contracts/fianza_escrow/contract.py:89
     // assert tenant != landlord, "Tenant must differ from landlord"
     dig 4
     dig 1
     !=
     assert // Tenant must differ from landlord
-    // smart_contracts/fianza_escrow/contract.py:89
+    // smart_contracts/fianza_escrow/contract.py:90
     // assert arbiter != landlord, "Arbiter must differ from landlord"
     dig 3
     dig 1
     !=
     assert // Arbiter must differ from landlord
-    // smart_contracts/fianza_escrow/contract.py:90
+    // smart_contracts/fianza_escrow/contract.py:91
     // assert arbiter != tenant, "Arbiter must differ from tenant"
     dig 3
     dig 5
     !=
     assert // Arbiter must differ from tenant
-    // smart_contracts/fianza_escrow/contract.py:91
+    // smart_contracts/fianza_escrow/contract.py:92
     // assert deposit_amount > UInt64(0), "Deposit amount must be positive"
     dig 2
     assert // Deposit amount must be positive
-    // smart_contracts/fianza_escrow/contract.py:92
+    // smart_contracts/fianza_escrow/contract.py:93
     // assert lease_end > Global.latest_timestamp, "Lease end must be in the future"
     dig 1
     global LatestTimestamp
     >
     assert // Lease end must be in the future
-    // smart_contracts/fianza_escrow/contract.py:94
+    // smart_contracts/fianza_escrow/contract.py:95
     // self.landlord.value = landlord
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     swap
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:95
+    // smart_contracts/fianza_escrow/contract.py:96
     // self.tenant.value = tenant
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     uncover 4
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:96
+    // smart_contracts/fianza_escrow/contract.py:97
     // self.arbiter.value = arbiter
     bytec 7 // "arbiter"
     uncover 3
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:97
+    // smart_contracts/fianza_escrow/contract.py:98
     // self.deposit_amount.value = deposit_amount
     bytec 8 // "deposit_amount"
     uncover 2
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:98
+    // smart_contracts/fianza_escrow/contract.py:99
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:99
+    // smart_contracts/fianza_escrow/contract.py:100
     // self.lease_end.value = lease_end
     bytec 6 // "lease_end"
     swap
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:100
+    // smart_contracts/fianza_escrow/contract.py:101
     // self.deduction.value = UInt64(0)
     bytec 5 // "deduction"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:101
+    // smart_contracts/fianza_escrow/contract.py:102
     // self.deadline.value = UInt64(0)
     bytec 4 // "deadline"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:102
+    // smart_contracts/fianza_escrow/contract.py:103
     // self.status.value = UInt64(CREATED)
     bytec_0 // "status"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:77
+    // smart_contracts/fianza_escrow/contract.py:78
     // @arc4.abimethod(create="require")
     intc_1 // 1
     return
@@ -152,7 +302,7 @@ create_agreement:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.fund_deposit[routing]() -> void:
 fund_deposit:
-    // smart_contracts/fianza_escrow/contract.py:104
+    // smart_contracts/fianza_escrow/contract.py:105
     // @arc4.abimethod
     txn GroupIndex
     intc_1 // 1
@@ -162,7 +312,7 @@ fund_deposit:
     intc_1 // pay
     ==
     assert // transaction type is pay
-    // smart_contracts/fianza_escrow/contract.py:106
+    // smart_contracts/fianza_escrow/contract.py:107
     // assert self.status.value == UInt64(CREATED), "Escrow is not in CREATED state"
     intc_0 // 0
     bytec_0 // "status"
@@ -170,18 +320,18 @@ fund_deposit:
     assert // check self.status exists
     !
     assert // Escrow is not in CREATED state
-    // smart_contracts/fianza_escrow/contract.py:107
+    // smart_contracts/fianza_escrow/contract.py:108
     // assert Txn.sender == self.tenant.value, "Only tenant can fund deposit"
     txn Sender
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     swap
     dig 1
     ==
     assert // Only tenant can fund deposit
-    // smart_contracts/fianza_escrow/contract.py:109
+    // smart_contracts/fianza_escrow/contract.py:110
     // payment.group_index + UInt64(1) == Txn.group_index
     dig 1
     gtxns GroupIndex
@@ -189,29 +339,29 @@ fund_deposit:
     +
     txn GroupIndex
     ==
-    // smart_contracts/fianza_escrow/contract.py:108-110
+    // smart_contracts/fianza_escrow/contract.py:109-111
     // assert (
     //     payment.group_index + UInt64(1) == Txn.group_index
     // ), "Payment must immediately precede app call"
     assert // Payment must immediately precede app call
-    // smart_contracts/fianza_escrow/contract.py:111
+    // smart_contracts/fianza_escrow/contract.py:112
     // assert payment.sender == self.tenant.value, "Payment sender must be tenant"
     dig 1
     gtxns Sender
     ==
     assert // Payment sender must be tenant
-    // smart_contracts/fianza_escrow/contract.py:113
+    // smart_contracts/fianza_escrow/contract.py:114
     // payment.receiver == Global.current_application_address
     dup
     gtxns Receiver
     global CurrentApplicationAddress
     ==
-    // smart_contracts/fianza_escrow/contract.py:112-114
+    // smart_contracts/fianza_escrow/contract.py:113-115
     // assert (
     //     payment.receiver == Global.current_application_address
     // ), "Payment receiver must be app address"
     assert // Payment receiver must be app address
-    // smart_contracts/fianza_escrow/contract.py:115
+    // smart_contracts/fianza_escrow/contract.py:116
     // assert payment.amount == self.deposit_amount.value, "Payment must match deposit_amount"
     dup
     gtxns Amount
@@ -222,24 +372,24 @@ fund_deposit:
     dup2
     ==
     assert // Payment must match deposit_amount
-    // smart_contracts/fianza_escrow/contract.py:116
+    // smart_contracts/fianza_escrow/contract.py:117
     // assert payment.close_remainder_to == Global.zero_address, "close_remainder_to must be zero"
     dig 2
     gtxns CloseRemainderTo
     global ZeroAddress
     ==
     assert // close_remainder_to must be zero
-    // smart_contracts/fianza_escrow/contract.py:117
+    // smart_contracts/fianza_escrow/contract.py:118
     // assert payment.rekey_to == Global.zero_address, "rekey_to must be zero"
     uncover 2
     gtxns RekeyTo
     global ZeroAddress
     ==
     assert // rekey_to must be zero
-    // smart_contracts/fianza_escrow/contract.py:119
+    // smart_contracts/fianza_escrow/contract.py:120
     // app = Global.current_application_address
     global CurrentApplicationAddress
-    // smart_contracts/fianza_escrow/contract.py:121
+    // smart_contracts/fianza_escrow/contract.py:122
     // app.balance >= app.min_balance + payment.amount
     dup
     acct_params_get AcctBalance
@@ -250,22 +400,52 @@ fund_deposit:
     uncover 3
     +
     >=
-    // smart_contracts/fianza_escrow/contract.py:120-122
+    // smart_contracts/fianza_escrow/contract.py:121-123
     // assert (
     //     app.balance >= app.min_balance + payment.amount
     // ), "Fund minimum balance reserve first"
     assert // Fund minimum balance reserve first
-    // smart_contracts/fianza_escrow/contract.py:124
+    // smart_contracts/fianza_escrow/contract.py:125
     // self.funded_amount.value = self.deposit_amount.value
     bytec_1 // "funded_amount"
     swap
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:125
+    // smart_contracts/fianza_escrow/contract.py:126
     // self.status.value = UInt64(FUNDED)
     bytec_0 // "status"
     intc_1 // 1
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:104
+    // smart_contracts/fianza_escrow/contract.py:105
+    // @arc4.abimethod
+    intc_1 // 1
+    return
+
+
+// smart_contracts.fianza_escrow.contract.FianzaEscrow.cancel_unfunded[routing]() -> void:
+cancel_unfunded:
+    // smart_contracts/fianza_escrow/contract.py:130
+    // assert self.status.value == UInt64(CREATED), "Escrow is not in CREATED state"
+    intc_0 // 0
+    bytec_0 // "status"
+    app_global_get_ex
+    assert // check self.status exists
+    !
+    assert // Escrow is not in CREATED state
+    // smart_contracts/fianza_escrow/contract.py:131
+    // assert Txn.sender == self.landlord.value, "Only landlord can cancel unfunded escrow"
+    txn Sender
+    intc_0 // 0
+    bytec_2 // "landlord"
+    app_global_get_ex
+    assert // check self.landlord exists
+    ==
+    assert // Only landlord can cancel unfunded escrow
+    // smart_contracts/fianza_escrow/contract.py:132
+    // self.status.value = UInt64(CANCELLED)
+    bytec_0 // "status"
+    intc_2 // 8
+    app_global_put
+    // smart_contracts/fianza_escrow/contract.py:128
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -273,15 +453,15 @@ fund_deposit:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.store_move_in_hash[routing]() -> void:
 store_move_in_hash:
-    // smart_contracts/fianza_escrow/contract.py:127
+    // smart_contracts/fianza_escrow/contract.py:152
     // @arc4.abimethod
     txna ApplicationArgs 1
     dup
     len
-    intc_2 // 32
+    intc_3 // 32
     ==
     assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>
-    // smart_contracts/fianza_escrow/contract.py:129
+    // smart_contracts/fianza_escrow/contract.py:154
     // assert self.status.value == UInt64(FUNDED), "Escrow must be FUNDED"
     intc_0 // 0
     bytec_0 // "status"
@@ -290,18 +470,18 @@ store_move_in_hash:
     intc_1 // 1
     ==
     assert // Escrow must be FUNDED
-    // smart_contracts/fianza_escrow/contract.py:131
+    // smart_contracts/fianza_escrow/contract.py:156
     // Txn.sender == self.tenant.value or Txn.sender == self.landlord.value
     txn Sender
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     ==
     bnz store_move_in_hash_bool_true@3
     txn Sender
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     ==
@@ -311,27 +491,27 @@ store_move_in_hash_bool_true@3:
     intc_1 // 1
 
 store_move_in_hash_bool_merge@5:
-    // smart_contracts/fianza_escrow/contract.py:130-132
+    // smart_contracts/fianza_escrow/contract.py:155-157
     // assert (
     //     Txn.sender == self.tenant.value or Txn.sender == self.landlord.value
     // ), "Only tenant or landlord can store move-in hash"
     assert // Only tenant or landlord can store move-in hash
-    // smart_contracts/fianza_escrow/contract.py:133
+    // smart_contracts/fianza_escrow/contract.py:158
     // existing_hash, exists = self.move_in_hash.maybe()
     intc_0 // 0
     bytec 9 // "move_in_hash"
     app_global_get_ex
     bury 1
-    // smart_contracts/fianza_escrow/contract.py:134
+    // smart_contracts/fianza_escrow/contract.py:159
     // assert not exists, "Move-in hash already stored"
     !
     assert // Move-in hash already stored
-    // smart_contracts/fianza_escrow/contract.py:136
+    // smart_contracts/fianza_escrow/contract.py:161
     // self.move_in_hash.value = evidence_hash.bytes
     bytec 9 // "move_in_hash"
     dig 1
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:137
+    // smart_contracts/fianza_escrow/contract.py:162
     // arc4.emit(MoveInHashStored(arc4.Address(Txn.sender), evidence_hash))
     txn Sender
     swap
@@ -340,7 +520,7 @@ store_move_in_hash_bool_merge@5:
     swap
     concat
     log
-    // smart_contracts/fianza_escrow/contract.py:127
+    // smart_contracts/fianza_escrow/contract.py:152
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -352,7 +532,7 @@ store_move_in_hash_bool_false@4:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.release_full[routing]() -> void:
 release_full:
-    // smart_contracts/fianza_escrow/contract.py:141
+    // smart_contracts/fianza_escrow/contract.py:166
     // assert self.status.value == UInt64(FUNDED), "Escrow must be FUNDED"
     intc_0 // 0
     bytec_0 // "status"
@@ -361,40 +541,40 @@ release_full:
     intc_1 // 1
     ==
     assert // Escrow must be FUNDED
-    // smart_contracts/fianza_escrow/contract.py:142
+    // smart_contracts/fianza_escrow/contract.py:167
     // assert Txn.sender == self.landlord.value, "Only landlord can release deposit"
     txn Sender
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     ==
     assert // Only landlord can release deposit
-    // smart_contracts/fianza_escrow/contract.py:144
+    // smart_contracts/fianza_escrow/contract.py:169
     // amount = self.funded_amount.value
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
-    // smart_contracts/fianza_escrow/contract.py:145
+    // smart_contracts/fianza_escrow/contract.py:170
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:146
+    // smart_contracts/fianza_escrow/contract.py:171
     // self.status.value = UInt64(RELEASED)
     bytec_0 // "status"
     pushint 4
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:147
+    // smart_contracts/fianza_escrow/contract.py:172
     // self._pay(self.tenant.value, amount)
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     swap
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:139
+    // smart_contracts/fianza_escrow/contract.py:164
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -402,12 +582,12 @@ release_full:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.propose_settlement[routing]() -> void:
 propose_settlement:
-    // smart_contracts/fianza_escrow/contract.py:149
+    // smart_contracts/fianza_escrow/contract.py:174
     // @arc4.abimethod
     txna ApplicationArgs 1
     dup
     len
-    pushint 8
+    intc_2 // 8
     ==
     assert // invalid number of bytes for arc4.uint64
     dup
@@ -415,10 +595,10 @@ propose_settlement:
     txna ApplicationArgs 2
     dup
     len
-    intc_2 // 32
+    intc_3 // 32
     ==
     assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>
-    // smart_contracts/fianza_escrow/contract.py:151
+    // smart_contracts/fianza_escrow/contract.py:176
     // assert self.status.value == UInt64(FUNDED), "Escrow must be FUNDED"
     intc_0 // 0
     bytec_0 // "status"
@@ -427,16 +607,16 @@ propose_settlement:
     intc_1 // 1
     ==
     assert // Escrow must be FUNDED
-    // smart_contracts/fianza_escrow/contract.py:152
+    // smart_contracts/fianza_escrow/contract.py:177
     // assert Txn.sender == self.landlord.value, "Only landlord can propose settlement"
     txn Sender
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     ==
     assert // Only landlord can propose settlement
-    // smart_contracts/fianza_escrow/contract.py:153
+    // smart_contracts/fianza_escrow/contract.py:178
     // assert Global.latest_timestamp >= self.lease_end.value, "Lease has not ended"
     global LatestTimestamp
     intc_0 // 0
@@ -445,7 +625,7 @@ propose_settlement:
     assert // check self.lease_end exists
     >=
     assert // Lease has not ended
-    // smart_contracts/fianza_escrow/contract.py:154
+    // smart_contracts/fianza_escrow/contract.py:179
     // assert deduction <= self.funded_amount.value, "Deduction exceeds funded amount"
     intc_0 // 0
     bytec_1 // "funded_amount"
@@ -454,32 +634,32 @@ propose_settlement:
     dig 2
     >=
     assert // Deduction exceeds funded amount
-    // smart_contracts/fianza_escrow/contract.py:156
+    // smart_contracts/fianza_escrow/contract.py:181
     // deadline = Global.latest_timestamp + UInt64(SETTLEMENT_WINDOW_SECONDS)
     global LatestTimestamp
-    pushint 604800
+    pushint 1209600
     +
-    // smart_contracts/fianza_escrow/contract.py:157
+    // smart_contracts/fianza_escrow/contract.py:182
     // self.deduction.value = deduction
     bytec 5 // "deduction"
     uncover 3
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:158
+    // smart_contracts/fianza_escrow/contract.py:183
     // self.landlord_evidence_hash.value = evidence_hash.bytes
     pushbytes "landlord_evidence_hash"
     dig 2
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:159
+    // smart_contracts/fianza_escrow/contract.py:184
     // self.deadline.value = deadline
     bytec 4 // "deadline"
     dig 1
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:160
+    // smart_contracts/fianza_escrow/contract.py:185
     // self.status.value = UInt64(SETTLEMENT_PENDING)
     bytec_0 // "status"
-    intc_3 // 2
+    pushint 2
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:161
+    // smart_contracts/fianza_escrow/contract.py:186
     // arc4.emit(SettlementProposed(arc4.UInt64(deduction), arc4.UInt64(deadline), evidence_hash))
     itob
     uncover 2
@@ -491,7 +671,7 @@ propose_settlement:
     swap
     concat
     log
-    // smart_contracts/fianza_escrow/contract.py:149
+    // smart_contracts/fianza_escrow/contract.py:174
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -499,31 +679,31 @@ propose_settlement:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.accept_settlement[routing]() -> void:
 accept_settlement:
-    // smart_contracts/fianza_escrow/contract.py:165
+    // smart_contracts/fianza_escrow/contract.py:190
     // assert self.status.value == UInt64(SETTLEMENT_PENDING), "No pending settlement"
     intc_0 // 0
     bytec_0 // "status"
     app_global_get_ex
     assert // check self.status exists
-    intc_3 // 2
+    pushint 2
     ==
     assert // No pending settlement
-    // smart_contracts/fianza_escrow/contract.py:166
+    // smart_contracts/fianza_escrow/contract.py:191
     // assert Txn.sender == self.tenant.value, "Only tenant can accept settlement"
     txn Sender
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     ==
     assert // Only tenant can accept settlement
-    // smart_contracts/fianza_escrow/contract.py:168
+    // smart_contracts/fianza_escrow/contract.py:193
     // amount = self.funded_amount.value
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
-    // smart_contracts/fianza_escrow/contract.py:169
+    // smart_contracts/fianza_escrow/contract.py:194
     // deduction = self.deduction.value
     intc_0 // 0
     bytec 5 // "deduction"
@@ -533,50 +713,50 @@ accept_settlement:
     cover 2
     cover 3
     assert // check self.deduction exists
-    // smart_contracts/fianza_escrow/contract.py:170
+    // smart_contracts/fianza_escrow/contract.py:195
     // refund = amount - deduction
     swap
     dig 1
     -
     swap
-    // smart_contracts/fianza_escrow/contract.py:172
+    // smart_contracts/fianza_escrow/contract.py:197
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:173
+    // smart_contracts/fianza_escrow/contract.py:198
     // if deduction == UInt64(0):
     bnz accept_settlement_else_body@3
-    // smart_contracts/fianza_escrow/contract.py:174
+    // smart_contracts/fianza_escrow/contract.py:199
     // self.status.value = UInt64(RELEASED)
     bytec_0 // "status"
     pushint 4
     app_global_put
 
 accept_settlement_after_if_else@4:
-    // smart_contracts/fianza_escrow/contract.py:178
+    // smart_contracts/fianza_escrow/contract.py:203
     // self._pay(self.landlord.value, deduction)
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     uncover 2
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:179
+    // smart_contracts/fianza_escrow/contract.py:204
     // self._pay(self.tenant.value, refund)
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     swap
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:163
+    // smart_contracts/fianza_escrow/contract.py:188
     // @arc4.abimethod
     intc_1 // 1
     return
 
 accept_settlement_else_body@3:
-    // smart_contracts/fianza_escrow/contract.py:176
+    // smart_contracts/fianza_escrow/contract.py:201
     // self.status.value = UInt64(PARTIALLY_REFUNDED)
     bytec_0 // "status"
     pushint 5
@@ -586,33 +766,33 @@ accept_settlement_else_body@3:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.dispute_settlement[routing]() -> void:
 dispute_settlement:
-    // smart_contracts/fianza_escrow/contract.py:181
+    // smart_contracts/fianza_escrow/contract.py:206
     // @arc4.abimethod
     txna ApplicationArgs 1
     dup
     len
-    intc_2 // 32
+    intc_3 // 32
     ==
     assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>
-    // smart_contracts/fianza_escrow/contract.py:183
+    // smart_contracts/fianza_escrow/contract.py:208
     // assert self.status.value == UInt64(SETTLEMENT_PENDING), "No pending settlement"
     intc_0 // 0
     bytec_0 // "status"
     app_global_get_ex
     assert // check self.status exists
-    intc_3 // 2
+    pushint 2
     ==
     assert // No pending settlement
-    // smart_contracts/fianza_escrow/contract.py:184
+    // smart_contracts/fianza_escrow/contract.py:209
     // assert Txn.sender == self.tenant.value, "Only tenant can dispute settlement"
     txn Sender
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     ==
     assert // Only tenant can dispute settlement
-    // smart_contracts/fianza_escrow/contract.py:185
+    // smart_contracts/fianza_escrow/contract.py:210
     // assert Global.latest_timestamp <= self.deadline.value, "Settlement response deadline passed"
     global LatestTimestamp
     intc_0 // 0
@@ -621,27 +801,27 @@ dispute_settlement:
     assert // check self.deadline exists
     <=
     assert // Settlement response deadline passed
-    // smart_contracts/fianza_escrow/contract.py:187
+    // smart_contracts/fianza_escrow/contract.py:212
     // deadline = Global.latest_timestamp + UInt64(DISPUTE_WINDOW_SECONDS)
     global LatestTimestamp
     intc 4 // 2592000
     +
-    // smart_contracts/fianza_escrow/contract.py:188
+    // smart_contracts/fianza_escrow/contract.py:213
     // self.tenant_evidence_hash.value = evidence_hash.bytes
     pushbytes "tenant_evidence_hash"
     dig 2
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:189
+    // smart_contracts/fianza_escrow/contract.py:214
     // self.deadline.value = deadline
     bytec 4 // "deadline"
     dig 1
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:190
+    // smart_contracts/fianza_escrow/contract.py:215
     // self.status.value = UInt64(DISPUTED)
     bytec_0 // "status"
     pushint 3
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:191
+    // smart_contracts/fianza_escrow/contract.py:216
     // arc4.emit(SettlementDisputed(arc4.UInt64(deadline), evidence_hash))
     itob
     swap
@@ -650,7 +830,7 @@ dispute_settlement:
     swap
     concat
     log
-    // smart_contracts/fianza_escrow/contract.py:181
+    // smart_contracts/fianza_escrow/contract.py:206
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -658,25 +838,25 @@ dispute_settlement:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.claim_unanswered[routing]() -> void:
 claim_unanswered:
-    // smart_contracts/fianza_escrow/contract.py:195
+    // smart_contracts/fianza_escrow/contract.py:220
     // assert self.status.value == UInt64(SETTLEMENT_PENDING), "No pending settlement"
     intc_0 // 0
     bytec_0 // "status"
     app_global_get_ex
     assert // check self.status exists
-    intc_3 // 2
+    pushint 2
     ==
     assert // No pending settlement
-    // smart_contracts/fianza_escrow/contract.py:196
+    // smart_contracts/fianza_escrow/contract.py:221
     // assert Txn.sender == self.landlord.value, "Only landlord can claim unanswered settlement"
     txn Sender
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     ==
     assert // Only landlord can claim unanswered settlement
-    // smart_contracts/fianza_escrow/contract.py:197
+    // smart_contracts/fianza_escrow/contract.py:222
     // assert Global.latest_timestamp > self.deadline.value, "Settlement response window still open"
     global LatestTimestamp
     intc_0 // 0
@@ -685,50 +865,50 @@ claim_unanswered:
     assert // check self.deadline exists
     >
     assert // Settlement response window still open
-    // smart_contracts/fianza_escrow/contract.py:199
+    // smart_contracts/fianza_escrow/contract.py:224
     // amount = self.funded_amount.value
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
-    // smart_contracts/fianza_escrow/contract.py:200
+    // smart_contracts/fianza_escrow/contract.py:225
     // deduction = self.deduction.value
     intc_0 // 0
     bytec 5 // "deduction"
     app_global_get_ex
     assert // check self.deduction exists
-    // smart_contracts/fianza_escrow/contract.py:201
+    // smart_contracts/fianza_escrow/contract.py:226
     // refund = amount - deduction
     swap
     dig 1
     -
-    // smart_contracts/fianza_escrow/contract.py:203
+    // smart_contracts/fianza_escrow/contract.py:228
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:204
+    // smart_contracts/fianza_escrow/contract.py:229
     // self.status.value = UInt64(CLAIMED)
     bytec_0 // "status"
     pushint 7
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:206
+    // smart_contracts/fianza_escrow/contract.py:231
     // self._pay(self.landlord.value, deduction)
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     uncover 2
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:207
+    // smart_contracts/fianza_escrow/contract.py:232
     // self._pay(self.tenant.value, refund)
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     swap
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:193
+    // smart_contracts/fianza_escrow/contract.py:218
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -736,7 +916,7 @@ claim_unanswered:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.claim_after_grace[routing]() -> void:
 claim_after_grace:
-    // smart_contracts/fianza_escrow/contract.py:211
+    // smart_contracts/fianza_escrow/contract.py:236
     // assert self.status.value == UInt64(FUNDED), "Escrow must be FUNDED"
     intc_0 // 0
     bytec_0 // "status"
@@ -745,16 +925,16 @@ claim_after_grace:
     intc_1 // 1
     ==
     assert // Escrow must be FUNDED
-    // smart_contracts/fianza_escrow/contract.py:212
+    // smart_contracts/fianza_escrow/contract.py:237
     // assert Txn.sender == self.tenant.value, "Only tenant can claim after grace"
     txn Sender
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     ==
     assert // Only tenant can claim after grace
-    // smart_contracts/fianza_escrow/contract.py:214
+    // smart_contracts/fianza_escrow/contract.py:239
     // Global.latest_timestamp >= self.lease_end.value + UInt64(GRACE_SECONDS)
     global LatestTimestamp
     intc_0 // 0
@@ -764,36 +944,36 @@ claim_after_grace:
     intc 4 // 2592000
     +
     >=
-    // smart_contracts/fianza_escrow/contract.py:213-215
+    // smart_contracts/fianza_escrow/contract.py:238-240
     // assert (
     //     Global.latest_timestamp >= self.lease_end.value + UInt64(GRACE_SECONDS)
     // ), "Grace period has not elapsed"
     assert // Grace period has not elapsed
-    // smart_contracts/fianza_escrow/contract.py:217
+    // smart_contracts/fianza_escrow/contract.py:242
     // amount = self.funded_amount.value
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
-    // smart_contracts/fianza_escrow/contract.py:218
+    // smart_contracts/fianza_escrow/contract.py:243
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:219
+    // smart_contracts/fianza_escrow/contract.py:244
     // self.status.value = UInt64(CLAIMED)
     bytec_0 // "status"
     pushint 7
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:220
+    // smart_contracts/fianza_escrow/contract.py:245
     // self._pay(self.tenant.value, amount)
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     swap
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:209
+    // smart_contracts/fianza_escrow/contract.py:234
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -801,16 +981,16 @@ claim_after_grace:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.arbiter_resolve[routing]() -> void:
 arbiter_resolve:
-    // smart_contracts/fianza_escrow/contract.py:222
+    // smart_contracts/fianza_escrow/contract.py:247
     // @arc4.abimethod
     txna ApplicationArgs 1
     dup
     len
-    pushint 8
+    intc_2 // 8
     ==
     assert // invalid number of bytes for arc4.uint64
     btoi
-    // smart_contracts/fianza_escrow/contract.py:224
+    // smart_contracts/fianza_escrow/contract.py:249
     // assert self.status.value == UInt64(DISPUTED), "Escrow is not DISPUTED"
     intc_0 // 0
     bytec_0 // "status"
@@ -819,7 +999,7 @@ arbiter_resolve:
     pushint 3
     ==
     assert // Escrow is not DISPUTED
-    // smart_contracts/fianza_escrow/contract.py:225
+    // smart_contracts/fianza_escrow/contract.py:250
     // assert Txn.sender == self.arbiter.value, "Only arbiter can resolve dispute"
     txn Sender
     intc_0 // 0
@@ -828,48 +1008,48 @@ arbiter_resolve:
     assert // check self.arbiter exists
     ==
     assert // Only arbiter can resolve dispute
-    // smart_contracts/fianza_escrow/contract.py:227
+    // smart_contracts/fianza_escrow/contract.py:252
     // amount = self.funded_amount.value
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
-    // smart_contracts/fianza_escrow/contract.py:228
+    // smart_contracts/fianza_escrow/contract.py:253
     // assert tenant_amount <= amount, "Tenant amount exceeds funded amount"
     dup2
     <=
     assert // Tenant amount exceeds funded amount
-    // smart_contracts/fianza_escrow/contract.py:229
+    // smart_contracts/fianza_escrow/contract.py:254
     // landlord_amount = amount - tenant_amount
     dig 1
     -
-    // smart_contracts/fianza_escrow/contract.py:231
+    // smart_contracts/fianza_escrow/contract.py:256
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:232
+    // smart_contracts/fianza_escrow/contract.py:257
     // self.status.value = UInt64(RESOLVED)
     bytec_0 // "status"
     pushint 6
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:234
+    // smart_contracts/fianza_escrow/contract.py:259
     // self._pay(self.tenant.value, tenant_amount)
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     uncover 2
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:235
+    // smart_contracts/fianza_escrow/contract.py:260
     // self._pay(self.landlord.value, landlord_amount)
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     swap
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:222
+    // smart_contracts/fianza_escrow/contract.py:247
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -877,7 +1057,7 @@ arbiter_resolve:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.resolve_stalled_dispute[routing]() -> void:
 resolve_stalled_dispute:
-    // smart_contracts/fianza_escrow/contract.py:239
+    // smart_contracts/fianza_escrow/contract.py:264
     // assert self.status.value == UInt64(DISPUTED), "Escrow is not DISPUTED"
     intc_0 // 0
     bytec_0 // "status"
@@ -886,7 +1066,7 @@ resolve_stalled_dispute:
     pushint 3
     ==
     assert // Escrow is not DISPUTED
-    // smart_contracts/fianza_escrow/contract.py:240
+    // smart_contracts/fianza_escrow/contract.py:265
     // assert Global.latest_timestamp > self.deadline.value, "Dispute resolution window still open"
     global LatestTimestamp
     intc_0 // 0
@@ -895,49 +1075,49 @@ resolve_stalled_dispute:
     assert // check self.deadline exists
     >
     assert // Dispute resolution window still open
-    // smart_contracts/fianza_escrow/contract.py:242
+    // smart_contracts/fianza_escrow/contract.py:267
     // amount = self.funded_amount.value
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
-    // smart_contracts/fianza_escrow/contract.py:243
+    // smart_contracts/fianza_escrow/contract.py:268
     // tenant_amount = amount // UInt64(2)
     dup
-    intc_3 // 2
+    pushint 2
     /
-    // smart_contracts/fianza_escrow/contract.py:244
+    // smart_contracts/fianza_escrow/contract.py:269
     // landlord_amount = amount - tenant_amount
     swap
     dig 1
     -
-    // smart_contracts/fianza_escrow/contract.py:246
+    // smart_contracts/fianza_escrow/contract.py:271
     // self.funded_amount.value = UInt64(0)
     bytec_1 // "funded_amount"
     intc_0 // 0
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:247
+    // smart_contracts/fianza_escrow/contract.py:272
     // self.status.value = UInt64(RESOLVED)
     bytec_0 // "status"
     pushint 6
     app_global_put
-    // smart_contracts/fianza_escrow/contract.py:249
+    // smart_contracts/fianza_escrow/contract.py:274
     // self._pay(self.tenant.value, tenant_amount)
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
     uncover 2
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:250
+    // smart_contracts/fianza_escrow/contract.py:275
     // self._pay(self.landlord.value, landlord_amount)
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
     swap
     callsub _pay
-    // smart_contracts/fianza_escrow/contract.py:237
+    // smart_contracts/fianza_escrow/contract.py:262
     // @arc4.abimethod
     intc_1 // 1
     return
@@ -945,13 +1125,13 @@ resolve_stalled_dispute:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.get_status[routing]() -> void:
 get_status:
-    // smart_contracts/fianza_escrow/contract.py:254
+    // smart_contracts/fianza_escrow/contract.py:279
     // return self.status.value
     intc_0 // 0
     bytec_0 // "status"
     app_global_get_ex
     assert // check self.status exists
-    // smart_contracts/fianza_escrow/contract.py:252
+    // smart_contracts/fianza_escrow/contract.py:277
     // @arc4.abimethod(readonly=True)
     itob
     bytec 10 // 0x151f7c75
@@ -964,67 +1144,67 @@ get_status:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow.get_state_summary[routing]() -> void:
 get_state_summary:
-    // smart_contracts/fianza_escrow/contract.py:259
+    // smart_contracts/fianza_escrow/contract.py:284
     // status=arc4.UInt64(self.status.value),
     intc_0 // 0
     bytec_0 // "status"
     app_global_get_ex
     assert // check self.status exists
     itob
-    // smart_contracts/fianza_escrow/contract.py:260
+    // smart_contracts/fianza_escrow/contract.py:285
     // landlord=arc4.Address(self.landlord.value),
     intc_0 // 0
-    bytec_3 // "landlord"
+    bytec_2 // "landlord"
     app_global_get_ex
     assert // check self.landlord exists
-    // smart_contracts/fianza_escrow/contract.py:261
+    // smart_contracts/fianza_escrow/contract.py:286
     // tenant=arc4.Address(self.tenant.value),
     intc_0 // 0
-    bytec_2 // "tenant"
+    bytec_3 // "tenant"
     app_global_get_ex
     assert // check self.tenant exists
-    // smart_contracts/fianza_escrow/contract.py:262
+    // smart_contracts/fianza_escrow/contract.py:287
     // arbiter=arc4.Address(self.arbiter.value),
     intc_0 // 0
     bytec 7 // "arbiter"
     app_global_get_ex
     assert // check self.arbiter exists
-    // smart_contracts/fianza_escrow/contract.py:263
+    // smart_contracts/fianza_escrow/contract.py:288
     // deposit_amount=arc4.UInt64(self.deposit_amount.value),
     intc_0 // 0
     bytec 8 // "deposit_amount"
     app_global_get_ex
     assert // check self.deposit_amount exists
     itob
-    // smart_contracts/fianza_escrow/contract.py:264
+    // smart_contracts/fianza_escrow/contract.py:289
     // funded_amount=arc4.UInt64(self.funded_amount.value),
     intc_0 // 0
     bytec_1 // "funded_amount"
     app_global_get_ex
     assert // check self.funded_amount exists
     itob
-    // smart_contracts/fianza_escrow/contract.py:265
+    // smart_contracts/fianza_escrow/contract.py:290
     // lease_end=arc4.UInt64(self.lease_end.value),
     intc_0 // 0
     bytec 6 // "lease_end"
     app_global_get_ex
     assert // check self.lease_end exists
     itob
-    // smart_contracts/fianza_escrow/contract.py:266
+    // smart_contracts/fianza_escrow/contract.py:291
     // deduction=arc4.UInt64(self.deduction.value),
     intc_0 // 0
     bytec 5 // "deduction"
     app_global_get_ex
     assert // check self.deduction exists
     itob
-    // smart_contracts/fianza_escrow/contract.py:267
+    // smart_contracts/fianza_escrow/contract.py:292
     // deadline=arc4.UInt64(self.deadline.value),
     intc_0 // 0
     bytec 4 // "deadline"
     app_global_get_ex
     assert // check self.deadline exists
     itob
-    // smart_contracts/fianza_escrow/contract.py:258-268
+    // smart_contracts/fianza_escrow/contract.py:283-293
     // return StateSummary(
     //     status=arc4.UInt64(self.status.value),
     //     landlord=arc4.Address(self.landlord.value),
@@ -1053,7 +1233,7 @@ get_state_summary:
     concat
     swap
     concat
-    // smart_contracts/fianza_escrow/contract.py:256
+    // smart_contracts/fianza_escrow/contract.py:281
     // @arc4.abimethod(readonly=True)
     bytec 10 // 0x151f7c75
     swap
@@ -1065,14 +1245,14 @@ get_state_summary:
 
 // smart_contracts.fianza_escrow.contract.FianzaEscrow._pay(receiver: bytes, amount: uint64) -> void:
 _pay:
-    // smart_contracts/fianza_escrow/contract.py:270
+    // smart_contracts/fianza_escrow/contract.py:295
     // def _pay(self, receiver: Account, amount: UInt64) -> None:
     proto 2 0
-    // smart_contracts/fianza_escrow/contract.py:271
+    // smart_contracts/fianza_escrow/contract.py:296
     // if amount > UInt64(0):
     frame_dig -1
     bz _pay_after_if_else@3
-    // smart_contracts/fianza_escrow/contract.py:272
+    // smart_contracts/fianza_escrow/contract.py:297
     // itxn.Payment(receiver=receiver, amount=amount, fee=0).submit()
     itxn_begin
     frame_dig -1

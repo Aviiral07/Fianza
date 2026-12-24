@@ -1,9 +1,10 @@
 from collections.abc import Iterator
 import pytest
-from algopy import Account, UInt64, arc4
+from algopy import Account, OnCompleteAction, UInt64, arc4
 from algopy_testing import AlgopyTestContext, algopy_testing_context
 
 from smart_contracts.fianza_escrow.contract import (
+    CANCELLED,
     CLAIMED,
     CREATED,
     DISPUTE_WINDOW_SECONDS,
@@ -448,3 +449,121 @@ def test_resolve_stalled_dispute_odd_split(ctx: AlgopyTestContext) -> None:
     assert itxns[1].receiver == landlord and itxns[1].amount == 500_001 and itxns[1].fee == 0
 
     assert c.get_status() == RESOLVED
+
+
+# ---------------------------------------------------- cancel_unfunded / delete
+def test_settlement_window_is_14_days() -> None:
+    assert SETTLEMENT_WINDOW_SECONDS == 14 * 24 * 60 * 60
+
+
+def _delete_call(ctx: AlgopyTestContext, contract: FianzaEscrow, sender: Account) -> None:
+    app = ctx.ledger.get_app(contract)
+    txn = ctx.any.txn.application_call(
+        sender=sender,
+        app_id=app,
+        on_completion=OnCompleteAction.DeleteApplication,
+    )
+    with ctx.txn.create_group([txn], active_txn_index=0):
+        contract.delete_application()
+
+
+def test_cancel_unfunded_and_delete(ctx: AlgopyTestContext) -> None:
+    landlord, tenant, arbiter, stranger = _setup_roles(ctx)
+    c = _create_contract(ctx, landlord, tenant, arbiter)
+
+    # Cannot delete while CREATED
+    with pytest.raises(AssertionError):
+        _delete_call(ctx, c, landlord)
+
+    # Non-landlord cannot cancel
+    with ctx.txn.create_group(active_txn_overrides={"sender": tenant}), pytest.raises(AssertionError):
+        c.cancel_unfunded()
+    with ctx.txn.create_group(active_txn_overrides={"sender": stranger}), pytest.raises(AssertionError):
+        c.cancel_unfunded()
+
+    # Landlord cancels unfunded escrow
+    with ctx.txn.create_group(active_txn_overrides={"sender": landlord}):
+        c.cancel_unfunded()
+    assert c.get_status() == CANCELLED
+
+    # Cannot fund after CANCELLED
+    with pytest.raises(AssertionError, match="CREATED"):
+        _fund_contract(ctx, c, tenant)
+
+    # Non-landlord cannot delete
+    with pytest.raises(AssertionError):
+        _delete_call(ctx, c, tenant)
+
+    # Landlord deletes CANCELLED escrow and closes remaining balance to landlord
+    _delete_call(ctx, c, landlord)
+    itxn_close = ctx.txn.last_group.itxn_groups[0][0]
+    assert itxn_close.receiver == landlord
+    assert itxn_close.amount == 0
+    assert itxn_close.close_remainder_to == landlord
+    assert itxn_close.fee == 0
+
+
+def test_cancel_unfunded_fails_after_fund_and_delete_blocked_in_active_states(
+    ctx: AlgopyTestContext,
+) -> None:
+    landlord, tenant, arbiter, _ = _setup_roles(ctx)
+    c = _create_contract(ctx, landlord, tenant, arbiter)
+    _fund_contract(ctx, c, tenant)
+
+    # FUNDED: cancel_unfunded and delete blocked
+    with ctx.txn.create_group(active_txn_overrides={"sender": landlord}), pytest.raises(AssertionError):
+        c.cancel_unfunded()
+    with pytest.raises(AssertionError):
+        _delete_call(ctx, c, landlord)
+
+    # SETTLEMENT_PENDING: delete blocked
+    ctx.ledger.patch_global_fields(latest_timestamp=LEASE_END)
+    with ctx.txn.create_group(active_txn_overrides={"sender": landlord}):
+        c.propose_settlement(UInt64(1_000_000), _hash32(9))
+    with pytest.raises(AssertionError):
+        _delete_call(ctx, c, landlord)
+
+    # DISPUTED: delete blocked
+    with ctx.txn.create_group(active_txn_overrides={"sender": tenant}):
+        c.dispute_settlement(_hash32(10))
+    with pytest.raises(AssertionError):
+        _delete_call(ctx, c, landlord)
+
+    # RESOLVED: delete allowed
+    with ctx.txn.create_group(active_txn_overrides={"sender": arbiter}):
+        c.arbiter_resolve(UInt64(DEPOSIT // 2))
+    _delete_call(ctx, c, landlord)
+    itxn_close = ctx.txn.last_group.itxn_groups[0][0]
+    assert itxn_close.close_remainder_to == landlord
+    assert itxn_close.fee == 0
+
+
+def test_delete_allowed_after_release_partial_and_claimed(ctx: AlgopyTestContext) -> None:
+    # RELEASED
+    landlord, tenant, arbiter, _ = _setup_roles(ctx)
+    c1 = _create_contract(ctx, landlord, tenant, arbiter)
+    _fund_contract(ctx, c1, tenant)
+    with ctx.txn.create_group(active_txn_overrides={"sender": landlord}):
+        c1.release_full()
+    _delete_call(ctx, c1, landlord)
+
+    # PARTIALLY_REFUNDED
+    c2 = _create_contract(ctx, landlord, tenant, arbiter)
+    _fund_contract(ctx, c2, tenant)
+    ctx.ledger.patch_global_fields(latest_timestamp=LEASE_END)
+    with ctx.txn.create_group(active_txn_overrides={"sender": landlord}):
+        c2.propose_settlement(UInt64(500_000), _hash32(11))
+    with ctx.txn.create_group(active_txn_overrides={"sender": tenant}):
+        c2.accept_settlement()
+    assert c2.get_status() == PARTIALLY_REFUNDED
+    _delete_call(ctx, c2, landlord)
+
+    # CLAIMED
+    ctx.ledger.patch_global_fields(latest_timestamp=NOW)
+    c3 = _create_contract(ctx, landlord, tenant, arbiter)
+    _fund_contract(ctx, c3, tenant)
+    ctx.ledger.patch_global_fields(latest_timestamp=LEASE_END + GRACE_SECONDS)
+    with ctx.txn.create_group(active_txn_overrides={"sender": tenant}):
+        c3.claim_after_grace()
+    assert c3.get_status() == CLAIMED
+    _delete_call(ctx, c3, landlord)

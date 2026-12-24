@@ -21,8 +21,9 @@ RELEASED = 4
 PARTIALLY_REFUNDED = 5
 RESOLVED = 6
 CLAIMED = 7
+CANCELLED = 8
 
-SETTLEMENT_WINDOW_SECONDS = 7 * 24 * 60 * 60
+SETTLEMENT_WINDOW_SECONDS = 14 * 24 * 60 * 60
 DISPUTE_WINDOW_SECONDS = 30 * 24 * 60 * 60
 GRACE_SECONDS = 30 * 24 * 60 * 60
 
@@ -123,6 +124,30 @@ class FianzaEscrow(ARC4Contract):
 
         self.funded_amount.value = self.deposit_amount.value
         self.status.value = UInt64(FUNDED)
+
+    @arc4.abimethod
+    def cancel_unfunded(self) -> None:
+        assert self.status.value == UInt64(CREATED), "Escrow is not in CREATED state"
+        assert Txn.sender == self.landlord.value, "Only landlord can cancel unfunded escrow"
+        self.status.value = UInt64(CANCELLED)
+
+    @arc4.baremethod(allow_actions=["DeleteApplication"])
+    def delete_application(self) -> None:
+        assert Txn.sender == self.landlord.value, "Only landlord can delete escrow"
+        s = self.status.value
+        assert (
+            s == UInt64(CANCELLED)
+            or s == UInt64(RELEASED)
+            or s == UInt64(PARTIALLY_REFUNDED)
+            or s == UInt64(RESOLVED)
+            or s == UInt64(CLAIMED)
+        ), "Escrow cannot be deleted in current state"
+        itxn.Payment(
+            receiver=self.landlord.value,
+            amount=UInt64(0),
+            close_remainder_to=self.landlord.value,
+            fee=0,
+        ).submit()
 
     @arc4.abimethod
     def store_move_in_hash(self, evidence_hash: Bytes32) -> None:

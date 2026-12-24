@@ -25,15 +25,18 @@ const CONTRACT_ERROR_MAP: Array<[string, string]> = [
   ['No pending settlement', 'There is no pending settlement to respond to.'],
   ['Only tenant can accept settlement', 'Only the tenant can accept the proposed settlement.'],
   ['Only tenant can dispute settlement', 'Only the tenant can dispute the proposed settlement.'],
-  ['Settlement response deadline passed', 'The 7-day settlement response window has expired.'],
+  ['Settlement response deadline passed', 'The 14-day settlement response window has expired.'],
   ['Only landlord can claim unanswered settlement', 'Only the landlord can claim an unanswered settlement.'],
-  ['Settlement response window still open', 'The 7-day settlement response window is still open.'],
+  ['Settlement response window still open', 'The 14-day settlement response window is still open.'],
   ['Only tenant can claim after grace', 'Only the tenant can claim after the grace period.'],
   ['Grace period has not elapsed', 'The 30-day post-lease grace period has not elapsed yet.'],
   ['Escrow is not DISPUTED', 'This action requires the escrow to be in DISPUTED state.'],
   ['Only arbiter can resolve dispute', 'Only the registered arbiter wallet can resolve this dispute.'],
   ['Tenant amount exceeds funded amount', 'Tenant award cannot exceed the funded deposit.'],
   ['Dispute resolution window still open', 'The 30-day dispute resolution window is still open.'],
+  ['Only landlord can cancel unfunded escrow', 'Only the landlord can cancel an unfunded escrow.'],
+  ['Only landlord can delete escrow', 'Only the landlord can delete this escrow app.'],
+  ['Escrow cannot be deleted in current state', 'This escrow can only be deleted after it reaches a terminal state.'],
 ]
 
 export interface MappedError {
