@@ -8,6 +8,7 @@ name = "fianza-contracts"
 [project.run]
 build = { commands = ["python -m smart_contracts build"], description = "Build Fianza smart contracts" }
 test = { commands = ["pytest -q"], description = "Run smart contract unit tests" }
+test-localnet = { commands = ["pytest -q tests_localnet"], description = "Run real-chain LocalNet tests" }
 
 [project.deploy]
 command = "poetry run python -m smart_contracts deploy"
