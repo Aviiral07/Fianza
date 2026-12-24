@@ -1,6 +1,6 @@
 # Fianza Fix Pass
 
-- Task: T5 (Backend integration tests and CI step)
-- Done: T1 (d038655), T2 (0e81cf5), T3 (5b4f193), T4 (tests_localnet + CI job; 25 passed, 5 skipped)
-- Next: Write supertest + mongodb-memory-server integration tests, run backend npm test, commit T5
-- Blockers: None (no Docker locally for LocalNet execution)
+- Task: Complete (T1–T5)
+- Done: T1 (d038655), T2 (0e81cf5), T3 (5b4f193), T4 (a842c7f), T5 (integration suite + CI step + ipKeyGenerator fix)
+- Next: Push to origin if desired; run LocalNet & Mongo integration tests in CI or with Docker/binary cached
+- Blockers: LocalNet (no Docker) and Mongo binary download (timed out locally; both skip cleanly)

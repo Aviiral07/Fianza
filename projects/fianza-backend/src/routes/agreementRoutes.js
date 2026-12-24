@@ -1,5 +1,5 @@
 const express = require('express');
-const rateLimit = require('express-rate-limit');
+const { rateLimit, ipKeyGenerator } = require('express-rate-limit');
 const { protect } = require('../middleware/authMiddleware');
 const { requireRole } = require('../middleware/roleGuard');
 const imageUpload = require('../middleware/imageUpload');
@@ -35,7 +35,7 @@ const uploadLimiter = rateLimit({
 const aiLimiter = rateLimit({
   windowMs: 60 * 60 * 1000,
   max: 5,
-  keyGenerator: (req) => String(req.user?._id || req.ip),
+  keyGenerator: (req) => (req.user && req.user._id ? String(req.user._id) : ipKeyGenerator(req.ip)),
   standardHeaders: true,
   legacyHeaders: false,
   message: { message: 'AI damage report rate limit exceeded (5/hour)' },
