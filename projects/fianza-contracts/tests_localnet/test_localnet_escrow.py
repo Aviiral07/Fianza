@@ -1,4 +1,5 @@
 import pytest
+from algosdk.atomic_transaction_composer import TransactionWithSigner
 from algokit_utils import (
     AlgorandClient,
     AlgoAmount,
@@ -119,7 +120,7 @@ def _fund_escrow(
         )
     )
     client.send.fund_deposit(
-        args=FundDepositArgs(payment=pay),
+        args=FundDepositArgs(payment=TransactionWithSigner(txn=pay, signer=tenant.signer)),
         params=CommonAppCallParams(sender=tenant.address, signer=tenant.signer),
     )
 
@@ -176,7 +177,7 @@ def test_localnet_wrong_payment_rejected() -> None:
     )
     with pytest.raises(Exception):
         client.send.fund_deposit(
-            args=FundDepositArgs(payment=bad_pay),
+            args=FundDepositArgs(payment=TransactionWithSigner(txn=bad_pay, signer=tenant.signer)),
             params=CommonAppCallParams(sender=tenant.address, signer=tenant.signer),
         )
 
@@ -189,7 +190,7 @@ def test_localnet_wrong_payment_rejected() -> None:
     )
     with pytest.raises(Exception):
         client.send.fund_deposit(
-            args=FundDepositArgs(payment=short_pay),
+            args=FundDepositArgs(payment=TransactionWithSigner(txn=short_pay, signer=tenant.signer)),
             params=CommonAppCallParams(sender=tenant.address, signer=tenant.signer),
         )
 

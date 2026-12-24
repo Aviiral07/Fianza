@@ -43,4 +43,4 @@ jobs:
       - run: pip install algokit algokit-utils python-dotenv algorand-python algorand-python-testing puyapy algokit-client-generator pytest
       - run: python -m smart_contracts build
       - run: algokit localnet start
-      - run: pytest -q tests_localnet
+      - run: pytest -vv --tb=short tests_localnet
