@@ -44,14 +44,19 @@ def _latest_timestamp(algorand: AlgorandClient) -> int:
 
 def _advance_time(algorand: AlgorandClient, seconds: int) -> None:
     """Advance LocalNet dev-mode block timestamp offset."""
-    current_offset = 0
-    try:
-        resp = algorand.client.algod.algod_request("GET", "/devmode/blocks/offset")
-        current_offset = int(resp.get("time-offset", 0))
-    except Exception:
-        current_offset = 0
+    resp = algorand.client.algod.get_timestamp_offset()
+    current_offset = int(resp.get("offset", 0)) if isinstance(resp, dict) else 0
     new_offset = current_offset + seconds
-    algorand.client.algod.algod_request("POST", f"/devmode/blocks/offset/{new_offset}")
+    algorand.client.algod.set_timestamp_offset(new_offset)
+    dispenser = algorand.account.localnet_dispenser()
+    algorand.send.payment(
+        PaymentParams(
+            sender=dispenser.address,
+            receiver=dispenser.address,
+            amount=AlgoAmount.from_micro_algo(0),
+            note=f"tick-{new_offset}".encode(),
+        )
+    )
 
 
 def _new_funded_account(algorand: AlgorandClient, algo: int = 20) -> SigningAccount:

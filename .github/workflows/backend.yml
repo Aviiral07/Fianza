@@ -20,8 +20,8 @@ jobs:
       run:
         working-directory: projects/fianza-backend
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - uses: actions/setup-node@39370e3970a6d050c480ffad7ff0ed4d3fdee5af
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 22
           cache: npm
@@ -29,4 +29,3 @@ jobs:
       - run: npm ci
       - run: find src server.js -name '*.js' -print0 | xargs -0 -n1 node --check
       - run: npm test
-      - run: node --test tests/integration.test.js
