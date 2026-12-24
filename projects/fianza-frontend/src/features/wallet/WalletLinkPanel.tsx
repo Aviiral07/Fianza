@@ -1,9 +1,11 @@
 import React, { useState } from 'react'
 import { useNetwork, useWallet } from '@txnlab/use-wallet-react'
+import algosdk from 'algosdk'
 import { apiFetch } from '../../utils/api'
 import { getFrontendEnv } from '../../config/env'
 import { FianzaUser } from '../../types/fianza'
 import { ellipseAddress } from '../../utils/ellipseAddress'
+import { getAlgodConfigFromViteEnvironment } from '../../utils/network/getAlgoClientConfigs'
 
 interface WalletLinkPanelProps {
   user: FianzaUser
@@ -18,7 +20,7 @@ export const WalletLinkPanel: React.FC<WalletLinkPanelProps> = ({
   onUserUpdated,
   onNotify,
 }) => {
-  const { activeAddress, activeWallet } = useWallet()
+  const { activeAddress, activeWallet, transactionSigner } = useWallet()
   const { activeNetwork } = useNetwork()
   const [busy, setBusy] = useState(false)
   const [signLimitation, setSignLimitation] = useState<string | null>(null)
@@ -42,20 +44,40 @@ export const WalletLinkPanel: React.FC<WalletLinkPanelProps> = ({
         signBytes?: (data: Uint8Array) => Promise<Uint8Array>
       }
 
-      if (!walletWithSignBytes || typeof walletWithSignBytes.signBytes !== 'function') {
+      let linkBody: { address: string; signature?: string; signedTxn?: string }
+      if (walletWithSignBytes && typeof walletWithSignBytes.signBytes === 'function') {
+        const bytes = new TextEncoder().encode(challenge.message)
+        const sigBytes = await walletWithSignBytes.signBytes(bytes)
+        const signature = btoa(String.fromCharCode(...sigBytes))
+        linkBody = { address: activeAddress, signature }
+      } else if (transactionSigner) {
+        const algodCfg = getAlgodConfigFromViteEnvironment()
+        const algod = new algosdk.Algodv2(
+          String(algodCfg.token || ''),
+          algodCfg.server,
+          algodCfg.port
+        )
+        const suggestedParams = await algod.getTransactionParams().do()
+        const txn = algosdk.makePaymentTxnWithSuggestedParamsFromObject({
+          sender: activeAddress,
+          receiver: activeAddress,
+          amount: 0,
+          note: new TextEncoder().encode(challenge.message),
+          suggestedParams,
+        })
+        const signed = await transactionSigner([txn], [0])
+        const signedTxn = btoa(String.fromCharCode(...signed[0]))
+        linkBody = { address: activeAddress, signedTxn }
+      } else {
         setSignLimitation(
-          'Your connected wallet provider does not support raw byte signing (signBytes / ARC-0001). Switch to a wallet that supports signBytes (e.g. Pera/Defly/KMD) to link your address.'
+          'Your connected wallet provider cannot sign bytes or transactions. Switch to Pera, Defly, Exodus, or KMD.'
         )
         return
       }
 
-      const bytes = new TextEncoder().encode(challenge.message)
-      const sigBytes = await walletWithSignBytes.signBytes(bytes)
-      const signature = btoa(String.fromCharCode(...sigBytes))
-
       const res = await apiFetch<{ walletAddress: string }>('/wallet/link', {
         method: 'POST',
-        body: JSON.stringify({ address: activeAddress, signature }),
+        body: JSON.stringify(linkBody),
       })
       onUserUpdated({ ...user, walletAddress: res.walletAddress })
       onNotify('Wallet linked and verified', 'success')

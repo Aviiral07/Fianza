@@ -1,6 +1,6 @@
 # Fianza Fix Pass
 
-- Task: T2 (Wallet link signedTxn fallback)
-- Done: T1 (Home.tsx distinguishes fetch TypeError vs 401, AuthPanel sessionError+Retry, vitest 7/7)
-- Next: Add algosdk signedTxn fallback to backend & WalletLinkPanel.tsx
+- Task: T3 (Contract CANCELLED, DeleteApplication, 14d window)
+- Done: T1 (Home /auth/me retry), T2 (algosdk signedTxn fallback + tests)
+- Next: Update contract.py, regenerate clients, update frontend & pytest
 - Blockers: None

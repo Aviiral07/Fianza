@@ -1,4 +1,5 @@
 const crypto = require('crypto');
+const algosdk = require('algosdk');
 
 const BASE32_ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
 const ED25519_SPKI_PREFIX = Buffer.from('302a300506032b6570032100', 'hex');
@@ -70,8 +71,57 @@ function verifyAlgorandSignature(address, message, signatureBase64) {
   }
 }
 
+function verifySignedWalletTxn(address, expectedMessage, signedTxnBase64) {
+  if (typeof expectedMessage !== 'string' || typeof signedTxnBase64 !== 'string') {
+    return false;
+  }
+  const publicKey = decodeAlgorandAddress(address);
+  if (!publicKey) return false;
+
+  let signedBytes;
+  try {
+    signedBytes = Buffer.from(signedTxnBase64, 'base64');
+  } catch {
+    return false;
+  }
+
+  let decoded;
+  try {
+    decoded = algosdk.decodeSignedTransaction(new Uint8Array(signedBytes));
+  } catch {
+    return false;
+  }
+
+  const txn = decoded && decoded.txn;
+  const sig = decoded && decoded.sig;
+  if (!txn || !sig || sig.length !== 64) return false;
+  if (txn.type !== 'pay' || !txn.payment) return false;
+
+  const senderAddr = algosdk.encodeAddress(txn.sender.publicKey);
+  const receiverAddr = algosdk.encodeAddress(txn.payment.receiver.publicKey);
+  if (senderAddr !== address || receiverAddr !== address) return false;
+  if (BigInt(txn.payment.amount || 0n) !== 0n) return false;
+  if (txn.payment.closeRemainderTo || txn.rekeyTo) return false;
+
+  const noteStr = Buffer.from(txn.note || []).toString('utf8');
+  if (noteStr !== expectedMessage) return false;
+
+  try {
+    const spki = Buffer.concat([ED25519_SPKI_PREFIX, publicKey]);
+    const keyObj = crypto.createPublicKey({ key: spki, format: 'der', type: 'spki' });
+    const bytesToSign = Buffer.concat([
+      Buffer.from('TX', 'utf8'),
+      Buffer.from(algosdk.encodeUnsignedTransaction(txn)),
+    ]);
+    return crypto.verify(null, bytesToSign, keyObj, Buffer.from(sig));
+  } catch {
+    return false;
+  }
+}
+
 module.exports = {
   decodeAlgorandAddress,
   isValidAlgorandAddress,
   verifyAlgorandSignature,
+  verifySignedWalletTxn,
 };

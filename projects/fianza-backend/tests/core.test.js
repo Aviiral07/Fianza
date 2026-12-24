@@ -12,7 +12,9 @@ const {
 const {
   isValidAlgorandAddress,
   verifyAlgorandSignature,
+  verifySignedWalletTxn,
 } = require('../src/utils/algorand');
+const algosdk = require('algosdk');
 const { createOriginGuard } = require('../src/middleware/originGuard');
 const { requireRole } = require('../src/middleware/roleGuard');
 
@@ -88,6 +90,46 @@ test('algorand address checksum and Ed25519 MX signature verification', () => {
 
   assert.equal(verifyAlgorandSignature(address, message, sig), true);
   assert.equal(verifyAlgorandSignature(address, message + 'x', sig), false);
+});
+
+test('verifySignedWalletTxn validates 0-ALGO self-payment txn and rejects tampered/wrong cases', () => {
+  const acct = algosdk.generateAccount();
+  const other = algosdk.generateAccount();
+  const addr = acct.addr.toString();
+  const message = 'Fianza wallet link|nonce:txn123';
+  const params = {
+    fee: 1000,
+    flatFee: true,
+    firstValid: 1000,
+    lastValid: 2000,
+    genesisID: 'testnet-v1.0',
+    genesisHash: new Uint8Array(32).fill(1),
+  };
+
+  const makeSigned = (signerAcct, sender, receiver, noteStr) => {
+    const txn = algosdk.makePaymentTxnWithSuggestedParamsFromObject({
+      sender,
+      receiver,
+      amount: 0,
+      note: new TextEncoder().encode(noteStr),
+      suggestedParams: params,
+    });
+    return Buffer.from(txn.signTxn(signerAcct.sk)).toString('base64');
+  };
+
+  const validSigned = makeSigned(acct, addr, addr, message);
+  assert.equal(verifySignedWalletTxn(addr, message, validSigned), true);
+
+  // Tampered note
+  assert.equal(verifySignedWalletTxn(addr, message + 'tampered', validSigned), false);
+
+  // Wrong sender
+  const wrongSender = makeSigned(other, other.addr.toString(), addr, message);
+  assert.equal(verifySignedWalletTxn(addr, message, wrongSender), false);
+
+  // Wrong signature (signed by other key for addr)
+  const wrongSig = makeSigned(other, addr, addr, message);
+  assert.equal(verifySignedWalletTxn(addr, message, wrongSig), false);
 });
 
 test('originGuard blocks disallowed origins on non-GET requests', () => {

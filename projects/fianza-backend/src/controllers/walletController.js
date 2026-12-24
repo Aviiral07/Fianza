@@ -7,6 +7,7 @@ const asyncHandler = require('../utils/asyncHandler');
 const {
   isValidAlgorandAddress,
   verifyAlgorandSignature,
+  verifySignedWalletTxn,
 } = require('../utils/algorand');
 
 const CHALLENGE_TTL_MS = 5 * 60 * 1000;
@@ -56,12 +57,13 @@ const createChallenge = asyncHandler(async (req, res) => {
 const linkWallet = asyncHandler(async (req, res) => {
   const address = typeof req.body.address === 'string' ? req.body.address.trim() : '';
   const signature = typeof req.body.signature === 'string' ? req.body.signature.trim() : '';
+  const signedTxn = typeof req.body.signedTxn === 'string' ? req.body.signedTxn.trim() : '';
 
   if (!isValidAlgorandAddress(address)) {
     throw new AppError(400, 'Invalid Algorand address');
   }
-  if (!signature) {
-    throw new AppError(400, 'Signature is required');
+  if (!signature && !signedTxn) {
+    throw new AppError(400, 'Signature or signedTxn is required');
   }
 
   await assertNoActiveEscrow(req.user._id);
@@ -79,7 +81,9 @@ const linkWallet = asyncHandler(async (req, res) => {
     throw new AppError(400, 'Wallet challenge missing or expired');
   }
 
-  const verified = verifyAlgorandSignature(address, challenge.message, signature);
+  const verified = signedTxn
+    ? verifySignedWalletTxn(address, challenge.message, signedTxn)
+    : verifyAlgorandSignature(address, challenge.message, signature);
   if (!verified) {
     throw new AppError(401, 'Invalid wallet signature');
   }
