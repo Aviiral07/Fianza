@@ -43,4 +43,14 @@ jobs:
       - run: pip install algokit algokit-utils python-dotenv algorand-python algorand-python-testing puyapy algokit-client-generator pytest
       - run: python -m smart_contracts build
       - run: algokit localnet start
-      - run: pytest -vv --tb=short tests_localnet
+      - name: Run pytest -vv --tb=short tests_localnet
+        run: |
+          set +e
+          pytest -vv --tb=short tests_localnet > localnet.log 2>&1
+          code=$?
+          cat localnet.log
+          if [ $code -ne 0 ]; then
+            summary=$(grep -E "FAILED|ERROR|Exception:|AssertionError:" localnet.log | head -n 5 | tr '\n' ' ')
+            echo "::error::$summary"
+          fi
+          exit $code
