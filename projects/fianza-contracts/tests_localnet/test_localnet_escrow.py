@@ -45,8 +45,13 @@ def _latest_timestamp(algorand: AlgorandClient) -> int:
 
 def _advance_time(algorand: AlgorandClient, seconds: int) -> None:
     """Advance LocalNet dev-mode block timestamp offset."""
-    resp = algorand.client.algod.get_timestamp_offset()
-    current_offset = int(resp.get("offset", 0)) if isinstance(resp, dict) else 0
+    current_offset = 0
+    try:
+        resp = algorand.client.algod.get_timestamp_offset()
+        if isinstance(resp, dict):
+            current_offset = int(resp.get("offset", 0))
+    except Exception:
+        current_offset = 0
     new_offset = current_offset + seconds
     algorand.client.algod.set_timestamp_offset(new_offset)
     dispenser = algorand.account.localnet_dispenser()
