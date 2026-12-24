@@ -43,26 +43,24 @@ def _latest_timestamp(algorand: AlgorandClient) -> int:
     return int(block["block"]["ts"])
 
 
+_TICK_COUNTER = 0
+
+
 def _advance_time(algorand: AlgorandClient, seconds: int) -> None:
-    """Advance LocalNet dev-mode block timestamp offset."""
-    current_offset = 0
-    try:
-        resp = algorand.client.algod.get_timestamp_offset()
-        if isinstance(resp, dict):
-            current_offset = int(resp.get("offset", 0))
-    except Exception:
-        current_offset = 0
-    new_offset = current_offset + seconds
-    algorand.client.algod.set_timestamp_offset(new_offset)
+    """Advance LocalNet dev-mode block timestamp by `seconds` once, then reset step to 1s."""
+    global _TICK_COUNTER
+    _TICK_COUNTER += 1
+    algorand.client.algod.set_timestamp_offset(seconds)
     dispenser = algorand.account.localnet_dispenser()
     algorand.send.payment(
         PaymentParams(
             sender=dispenser.address,
             receiver=dispenser.address,
             amount=AlgoAmount.from_micro_algo(0),
-            note=f"tick-{new_offset}".encode(),
+            note=f"tick-{_TICK_COUNTER}-{seconds}".encode(),
         )
     )
+    algorand.client.algod.set_timestamp_offset(1)
 
 
 def _new_funded_account(algorand: AlgorandClient, algo: int = 20) -> SigningAccount:
